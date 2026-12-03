@@ -41,27 +41,27 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-02T12:30:29.831Z",
-      "asOf": "2026-12-02T12:30:11.751Z",
-      "nodesWithHeat": 4,
-      "nodesWithDirectHeat": 2,
-      "rawEventCount": 249,
+      "enrichedAt": "2026-12-03T16:40:16.218Z",
+      "asOf": "2026-12-03T16:39:56.071Z",
+      "nodesWithHeat": 3,
+      "nodesWithDirectHeat": 1,
+      "rawEventCount": 302,
       "matched": {
         "chamber": 0,
         "presidential": 0,
-        "publicInspection": 1,
+        "publicInspection": 0,
         "commentDeadlines": 1,
         "sunshine": 0,
         "hearings": 0,
         "scotus": 0
       },
-      "unmatchedPublicInspection": 70,
-      "unmatchedCommentDeadlines": 121,
-      "unmatchedSunshine": 8,
+      "unmatchedPublicInspection": 113,
+      "unmatchedCommentDeadlines": 119,
+      "unmatchedSunshine": 12,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 3,
+          "count": 2,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -76,52 +76,52 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 71,
+          "count": 113,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
-          "count": 6,
-          "since": "2026-11-18",
+          "count": 8,
+          "since": "2026-11-19",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 122,
-          "start": "2026-12-02",
-          "end": "2026-12-31",
+          "count": 120,
+          "start": "2026-12-03",
+          "end": "2027-01-01",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
-          "count": 8,
-          "start": "2026-12-02",
-          "end": "2026-12-31",
+          "count": 12,
+          "start": "2026-12-03",
+          "end": "2027-01-01",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
-          "count": 9,
-          "start": "2026-12-02",
-          "end": "2026-12-31",
+          "count": 11,
+          "start": "2026-12-03",
+          "end": "2027-01-01",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
-          "count": 7,
-          "start": "2026-12-02",
-          "end": "2026-12-31",
+          "count": 13,
+          "start": "2026-12-03",
+          "end": "2027-01-01",
           "congress": 119,
-          "calendarIds": 8,
+          "calendarIds": 13,
           "skipped404": [],
           "url": "https://api.congress.gov/v3/committee-meeting/119/house"
         },
         "scotus": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-02",
-          "end": "2026-12-31",
+          "start": "2026-12-03",
+          "end": "2027-01-01",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -141,8 +141,8 @@
       "note": "Second map (∞): federally chartered bodies and international orgs kept off the constitutional four-door map. State/local stay out."
     },
     "heat": {
-      "asOf": "2026-12-02T12:30:11.751Z",
-      "count": 2,
+      "asOf": "2026-12-03T16:39:56.071Z",
+      "count": 1,
       "rolledUp": true,
       "events": [
         {
@@ -157,21 +157,6 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22650.pdf",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-pi-2026-24439",
-          "kind": "public_inspection",
-          "when": "2026-12-02",
-          "until": null,
-          "filedAt": "2026-12-01T08:45:00.000-05:00",
-          "signedAt": null,
-          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: NEA Arts in Health Resource Hub",
-          "summary": "National Endowment for the Arts (from lower in the map)",
-          "url": "https://public-inspection.federalregister.gov/2026-24439.pdf",
-          "source": "Federal Register public inspection (PDF)",
-          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
           "urgency": "upcoming",
           "bill": null
         }
@@ -191,8 +176,8 @@
           "note": "∞ map door: Crosswalk Industry nonprofits / federally chartered bodies. GSEs live on the main map under Agencies → Corporations."
         },
         "heat": {
-          "asOf": "2026-12-02T12:30:11.751Z",
-          "count": 2,
+          "asOf": "2026-12-03T16:39:56.071Z",
+          "count": 1,
           "rolledUp": true,
           "events": [
             {
@@ -207,21 +192,6 @@
               "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22650.pdf",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-pi-2026-24439",
-              "kind": "public_inspection",
-              "when": "2026-12-02",
-              "until": null,
-              "filedAt": "2026-12-01T08:45:00.000-05:00",
-              "signedAt": null,
-              "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: NEA Arts in Health Resource Hub",
-              "summary": "National Endowment for the Arts (from lower in the map)",
-              "url": "https://public-inspection.federalregister.gov/2026-24439.pdf",
-              "source": "Federal Register public inspection (PDF)",
-              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
               "urgency": "upcoming",
               "bill": null
             }
@@ -1062,7 +1032,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-02T12:30:11.751Z",
+              "asOf": "2026-12-03T16:39:56.071Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -1108,28 +1078,7 @@
               "sam": null,
               "usgm": null
             },
-            "heat": {
-              "asOf": "2026-12-02T12:30:11.751Z",
-              "count": 1,
-              "rolledUp": false,
-              "events": [
-                {
-                  "id": "fr-pi-2026-24439",
-                  "kind": "public_inspection",
-                  "when": "2026-12-02",
-                  "until": null,
-                  "filedAt": "2026-12-01T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: NEA Arts in Health Resource Hub",
-                  "summary": "National Endowment for the Arts",
-                  "url": "https://public-inspection.federalregister.gov/2026-24439.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
-                }
-              ]
-            },
+            "heat": null,
             "children": []
           },
           {
