@@ -80,27 +80,27 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-04T22:02:23.814Z",
-      "asOf": "2026-12-04T22:02:09.331Z",
-      "nodesWithHeat": 93,
-      "nodesWithDirectHeat": 53,
-      "rawEventCount": 292,
+      "enrichedAt": "2026-12-05T21:57:50.177Z",
+      "asOf": "2026-12-05T21:56:15.741Z",
+      "nodesWithHeat": 97,
+      "nodesWithDirectHeat": 54,
+      "rawEventCount": 312,
       "matched": {
-        "chamber": 26,
+        "chamber": 42,
         "presidential": 8,
-        "publicInspection": 93,
-        "commentDeadlines": 110,
+        "publicInspection": 97,
+        "commentDeadlines": 109,
         "sunshine": 10,
-        "hearings": 26,
+        "hearings": 28,
         "scotus": 0
       },
       "unmatchedPublicInspection": 12,
-      "unmatchedCommentDeadlines": 7,
+      "unmatchedCommentDeadlines": 6,
       "unmatchedSunshine": 0,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 2,
+          "count": 1,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -110,47 +110,47 @@
         },
         "majorityLeader": {
           "ok": true,
-          "count": 23,
+          "count": 40,
           "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
         },
         "publicInspection": {
           "ok": true,
-          "count": 105,
+          "count": 109,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
           "count": 8,
-          "since": "2026-11-20",
+          "since": "2026-11-21",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 117,
-          "start": "2026-12-04",
-          "end": "2027-01-02",
+          "count": 115,
+          "start": "2026-12-05",
+          "end": "2027-01-03",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 10,
-          "start": "2026-12-04",
-          "end": "2027-01-02",
+          "start": "2026-12-05",
+          "end": "2027-01-03",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
-          "count": 11,
-          "start": "2026-12-04",
-          "end": "2027-01-02",
+          "count": 13,
+          "start": "2026-12-05",
+          "end": "2027-01-03",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 15,
-          "start": "2026-12-04",
-          "end": "2027-01-02",
+          "start": "2026-12-05",
+          "end": "2027-01-03",
           "congress": 119,
           "calendarIds": 15,
           "skipped404": [],
@@ -159,8 +159,8 @@
         "scotus": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-04",
-          "end": "2027-01-02",
+          "start": "2026-12-05",
+          "end": "2027-01-03",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -297,10 +297,25 @@
       "note": "Product root: curated for the citizen map. Full Crosswalk nest preserved in gov-tree-full.json."
     },
     "heat": {
-      "asOf": "2026-12-04T22:02:09.331Z",
-      "count": 217,
+      "asOf": "2026-12-05T21:56:15.741Z",
+      "count": 222,
       "rolledUp": true,
       "events": [
+        {
+          "id": "fr-comment-2026-24771",
+          "kind": "comment_deadline",
+          "when": "2026-12-31",
+          "until": "2026-12-31",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Horse Protection",
+          "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
         {
           "id": "fr-comment-2026-24348",
           "kind": "comment_deadline",
@@ -375,21 +390,6 @@
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
-        },
-        {
-          "id": "fr-comment-2026-24248",
-          "kind": "comment_deadline",
-          "when": "2026-12-30",
-          "until": "2026-12-30",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
-          "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-3301-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
         }
       ]
     },
@@ -418,10 +418,55 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-04T22:02:09.331Z",
+          "asOf": "2026-12-05T21:56:15.741Z",
           "count": 25,
           "rolledUp": true,
           "events": [
+            {
+              "id": "senate-hearing-338941",
+              "kind": "hearing",
+              "when": "2026-12-11",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Business meeting to consider the nominations of Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Kirsten Davies, of Tennessee, to be National Cyber Director, and Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security.",
+              "summary": "Homeland Security and Governmental Affairs · Open Business Meeting · 09:30 AM · SD-342 (from lower in the map)",
+              "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+              "source": "Senate.gov committee hearings XML",
+              "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "senate-hearing-338942",
+              "kind": "hearing",
+              "when": "2026-12-11",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Hearings to examine governing after Orban, focusing on how Hungary's new leadership is reforming, rebuilding, and navigating foreign relationships.",
+              "summary": "Commission on Security and Cooperation in Europe · Open Hearing · 11:30 AM · CHOB-210 (from lower in the map)",
+              "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+              "source": "Senate.gov committee hearings XML",
+              "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "house-hearing-119632",
+              "kind": "hearing",
+              "when": "2026-12-10T19:00:00Z",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+              "summary": "House Intelligence (Permanent Select) · Hearing · Rescheduled · Capitol ----- (from lower in the map)",
+              "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+              "source": "Congress.gov committee meeting API",
+              "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "house-hearing-119631",
               "kind": "hearing",
@@ -464,51 +509,6 @@
               "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606",
               "source": "Congress.gov committee meeting API",
               "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "house-hearing-119613",
-              "kind": "hearing",
-              "when": "2026-12-10T15:00:00Z",
-              "until": null,
-              "filedAt": null,
-              "signedAt": null,
-              "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
-              "summary": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection · Hearing · Scheduled · Cannon House Office Building 310 (from lower in the map)",
-              "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613",
-              "source": "Congress.gov committee meeting API",
-              "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "senate-hearing-338911",
-              "kind": "hearing",
-              "when": "2026-12-10",
-              "until": null,
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command, and Lieutenant General David N. Miller, Jr., USSF, to be general and Commander, United States Space Command, both of the Department of Defense.",
-              "summary": "Armed Services · Open Hearing · 09:30 AM · SD-G50 (from lower in the map)",
-              "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-              "source": "Senate.gov committee hearings XML",
-              "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "senate-hearing-338920",
-              "kind": "hearing",
-              "when": "2026-12-10",
-              "until": null,
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Hearings to examine the nomination of Kirsten Davies, of Tennessee, to be National Cyber Director.",
-              "summary": "Homeland Security and Governmental Affairs · Open Hearing · 09:45 AM · SD-342 (from lower in the map)",
-              "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-              "source": "Senate.gov committee hearings XML",
-              "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
               "urgency": "upcoming",
               "bill": null
             }
@@ -1091,10 +1091,55 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 24,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "senate-hearing-338941",
+                  "kind": "hearing",
+                  "when": "2026-12-11",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Business meeting to consider the nominations of Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Kirsten Davies, of Tennessee, to be National Cyber Director, and Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security.",
+                  "summary": "Homeland Security and Governmental Affairs · Open Business Meeting · 09:30 AM · SD-342 (from lower in the map)",
+                  "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+                  "source": "Senate.gov committee hearings XML",
+                  "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "senate-hearing-338942",
+                  "kind": "hearing",
+                  "when": "2026-12-11",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Hearings to examine governing after Orban, focusing on how Hungary's new leadership is reforming, rebuilding, and navigating foreign relationships.",
+                  "summary": "Commission on Security and Cooperation in Europe · Open Hearing · 11:30 AM · CHOB-210 (from lower in the map)",
+                  "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+                  "source": "Senate.gov committee hearings XML",
+                  "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "house-hearing-119632",
+                  "kind": "hearing",
+                  "when": "2026-12-10T19:00:00Z",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+                  "summary": "House Intelligence (Permanent Select) · Hearing · Rescheduled · Capitol ----- (from lower in the map)",
+                  "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+                  "source": "Congress.gov committee meeting API",
+                  "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "house-hearing-119631",
                   "kind": "hearing",
@@ -1137,51 +1182,6 @@
                   "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606",
                   "source": "Congress.gov committee meeting API",
                   "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "house-hearing-119613",
-                  "kind": "hearing",
-                  "when": "2026-12-10T15:00:00Z",
-                  "until": null,
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
-                  "summary": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection · Hearing · Scheduled · Cannon House Office Building 310 (from lower in the map)",
-                  "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613",
-                  "source": "Congress.gov committee meeting API",
-                  "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "senate-hearing-338911",
-                  "kind": "hearing",
-                  "when": "2026-12-10",
-                  "until": null,
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command, and Lieutenant General David N. Miller, Jr., USSF, to be general and Commander, United States Space Command, both of the Department of Defense.",
-                  "summary": "Armed Services · Open Hearing · 09:30 AM · SD-G50 (from lower in the map)",
-                  "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-                  "source": "Senate.gov committee hearings XML",
-                  "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "senate-hearing-338920",
-                  "kind": "hearing",
-                  "when": "2026-12-10",
-                  "until": null,
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Hearings to examine the nomination of Kirsten Davies, of Tennessee, to be National Cyber Director.",
-                  "summary": "Homeland Security and Governmental Affairs · Open Hearing · 09:45 AM · SD-342 (from lower in the map)",
-                  "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-                  "source": "Senate.gov committee hearings XML",
-                  "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
                   "urgency": "upcoming",
                   "bill": null
                 }
@@ -1322,10 +1322,25 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
+                    {
+                      "id": "house-hearing-119632",
+                      "kind": "hearing",
+                      "when": "2026-12-10T19:00:00Z",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+                      "summary": "House Intelligence (Permanent Select) · Hearing · Rescheduled · Capitol -----",
+                      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+                      "source": "Congress.gov committee meeting API",
+                      "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "house-hearing-119631",
                       "kind": "hearing",
@@ -1490,21 +1505,6 @@
                       "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "house-hearing-119625",
-                      "kind": "hearing",
-                      "when": "2026-12-09T15:00:00Z",
-                      "until": null,
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
-                      "summary": "House Foreign Affairs East Asia and Pacific Subcommittee · Hearing · Scheduled · Rayburn House Office Building 2172",
-                      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119625",
-                      "source": "Congress.gov committee meeting API",
-                      "sourceUrl": "https://api.congress.gov/v3/committee-meeting",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -1638,10 +1638,40 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
+                    {
+                      "id": "senate-hearing-338941",
+                      "kind": "hearing",
+                      "when": "2026-12-11",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Business meeting to consider the nominations of Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Kirsten Davies, of Tennessee, to be National Cyber Director, and Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security.",
+                      "summary": "Homeland Security and Governmental Affairs · Open Business Meeting · 09:30 AM · SD-342",
+                      "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+                      "source": "Senate.gov committee hearings XML",
+                      "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "senate-hearing-338942",
+                      "kind": "hearing",
+                      "when": "2026-12-11",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Hearings to examine governing after Orban, focusing on how Hungary's new leadership is reforming, rebuilding, and navigating foreign relationships.",
+                      "summary": "Commission on Security and Cooperation in Europe · Open Hearing · 11:30 AM · CHOB-210",
+                      "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+                      "source": "Senate.gov committee hearings XML",
+                      "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "senate-hearing-338911",
                       "kind": "hearing",
@@ -1786,36 +1816,6 @@
                       "signedAt": null,
                       "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
                       "summary": "Commerce, Science, and Transportation · Open Business Meeting · 10:00 AM · SR-253",
-                      "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-                      "source": "Senate.gov committee hearings XML",
-                      "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "senate-next-2026-12-07T15:00:00-05:00",
-                      "kind": "floor_session",
-                      "when": "2026-12-07T15:00:00-05:00",
-                      "until": null,
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Senate next convenes",
-                      "summary": "",
-                      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
-                      "source": "Senate.gov floor schedule XML",
-                      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "senate-hearing-338917",
-                      "kind": "hearing",
-                      "when": "2026-12-07",
-                      "until": null,
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "To receive a briefing on the war spillover into the Baltic States, focusing on drones, electronic warfare, and sabotage.",
-                      "summary": "Commission on Security and Cooperation in Europe · Open Hearing · 12:00 PM · RHOB-2247",
                       "url": "https://www.senate.gov/committees/hearings_meetings.htm",
                       "source": "Senate.gov committee hearings XML",
                       "sourceUrl": "https://www.senate.gov/general/committee_schedules/hearings.xml",
@@ -2645,7 +2645,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -2784,10 +2784,25 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-04T22:02:09.331Z",
-          "count": 110,
+          "asOf": "2026-12-05T21:56:15.741Z",
+          "count": 115,
           "rolledUp": true,
           "events": [
+            {
+              "id": "fr-comment-2026-24771",
+              "kind": "comment_deadline",
+              "when": "2026-12-31",
+              "until": "2026-12-31",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Horse Protection",
+              "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-comment-2026-24348",
               "kind": "comment_deadline",
@@ -2862,21 +2877,6 @@
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
-            },
-            {
-              "id": "fr-comment-2026-24248",
-              "kind": "comment_deadline",
-              "when": "2026-12-30",
-              "until": "2026-12-30",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
-              "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-3301-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
             }
           ]
         },
@@ -2905,7 +2905,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 8,
               "rolledUp": false,
               "events": [
@@ -3770,10 +3770,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
-              "count": 8,
+              "asOf": "2026-12-05T21:56:15.741Z",
+              "count": 9,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-24771",
+                  "kind": "comment_deadline",
+                  "when": "2026-12-31",
+                  "until": "2026-12-31",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Horse Protection",
+                  "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-21433",
                   "kind": "comment_deadline",
@@ -3848,21 +3863,6 @@
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
                   "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-24771",
-                  "kind": "public_inspection",
-                  "when": "2026-12-07",
-                  "until": null,
-                  "filedAt": "2026-12-04T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Horse Protection",
-                  "summary": "Animal and Plant Health Inspection Service (from lower in the map)",
-                  "url": "https://public-inspection.federalregister.gov/2026-24771.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
                 }
               ]
             },
@@ -3917,10 +3917,25 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
-                  "count": 8,
+                  "asOf": "2026-12-05T21:56:15.741Z",
+                  "count": 9,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-24771",
+                      "kind": "comment_deadline",
+                      "when": "2026-12-31",
+                      "until": "2026-12-31",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Horse Protection",
+                      "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+                      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-21433",
                       "kind": "comment_deadline",
@@ -3995,21 +4010,6 @@
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "fr-pi-2026-24771",
-                      "kind": "public_inspection",
-                      "when": "2026-12-07",
-                      "until": null,
-                      "filedAt": "2026-12-04T08:45:00.000-05:00",
-                      "signedAt": null,
-                      "title": "Horse Protection",
-                      "summary": "Animal and Plant Health Inspection Service (from lower in the map)",
-                      "url": "https://public-inspection.federalregister.gov/2026-24771.pdf",
-                      "source": "Federal Register public inspection (PDF)",
-                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -4038,10 +4038,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
-                      "count": 8,
+                      "asOf": "2026-12-05T21:56:15.741Z",
+                      "count": 9,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-24771",
+                          "kind": "comment_deadline",
+                          "when": "2026-12-31",
+                          "until": "2026-12-31",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Horse Protection",
+                          "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+                          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-21433",
                           "kind": "comment_deadline",
@@ -4114,21 +4129,6 @@
                           "url": "http://www.regulations.gov/commenton/AMS-SC-25-0881-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-pi-2026-24771",
-                          "kind": "public_inspection",
-                          "when": "2026-12-07",
-                          "until": null,
-                          "filedAt": "2026-12-04T08:45:00.000-05:00",
-                          "signedAt": null,
-                          "title": "Horse Protection",
-                          "summary": "Animal and Plant Health Inspection Service (from lower in the map)",
-                          "url": "https://public-inspection.federalregister.gov/2026-24771.pdf",
-                          "source": "Federal Register public inspection (PDF)",
-                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                           "urgency": "upcoming",
                           "bill": null
                         }
@@ -5407,10 +5407,25 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
-                          "count": 4,
+                          "asOf": "2026-12-05T21:56:15.741Z",
+                          "count": 5,
                           "rolledUp": true,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-24771",
+                              "kind": "comment_deadline",
+                              "when": "2026-12-31",
+                              "until": "2026-12-31",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Horse Protection",
+                              "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
+                              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-21433",
                               "kind": "comment_deadline",
@@ -5498,7 +5513,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -5598,10 +5613,25 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
-                              "count": 3,
+                              "asOf": "2026-12-05T21:56:15.741Z",
+                              "count": 4,
                               "rolledUp": false,
                               "events": [
+                                {
+                                  "id": "fr-comment-2026-24771",
+                                  "kind": "comment_deadline",
+                                  "when": "2026-12-31",
+                                  "until": "2026-12-31",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Horse Protection",
+                                  "summary": "Agriculture Department, Animal and Plant Health Inspection Service",
+                                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
                                 {
                                   "id": "fr-comment-2026-21433",
                                   "kind": "comment_deadline",
@@ -5755,7 +5785,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -5831,7 +5861,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -5919,7 +5949,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6334,7 +6364,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -6516,7 +6546,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6834,7 +6864,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 15,
               "rolledUp": true,
               "events": [
@@ -6955,7 +6985,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 15,
                   "rolledUp": true,
                   "events": [
@@ -7076,7 +7106,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 15,
                       "rolledUp": true,
                       "events": [
@@ -7197,7 +7227,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 15,
                           "rolledUp": true,
                           "events": [
@@ -8080,7 +8110,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 3,
                               "rolledUp": true,
                               "events": [
@@ -8208,7 +8238,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-04T22:02:09.331Z",
+                                  "asOf": "2026-12-05T21:56:15.741Z",
                                   "count": 3,
                                   "rolledUp": false,
                                   "events": [
@@ -8813,7 +8843,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
@@ -8904,7 +8934,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-04T22:02:09.331Z",
+                                  "asOf": "2026-12-05T21:56:15.741Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
@@ -9097,7 +9127,7 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-04T22:02:09.331Z",
+                                      "asOf": "2026-12-05T21:56:15.741Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
@@ -23507,7 +23537,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -23598,7 +23628,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -26234,7 +26264,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 7,
                       "rolledUp": false,
                       "events": [
@@ -26596,7 +26626,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 17,
               "rolledUp": false,
               "events": [
@@ -26658,7 +26688,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 15,
                   "rolledUp": true,
                   "events": [
@@ -26804,7 +26834,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -27140,7 +27170,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -28317,7 +28347,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28566,7 +28596,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 10,
                       "rolledUp": false,
                       "events": [
@@ -28973,7 +29003,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 10,
               "rolledUp": true,
               "events": [
@@ -29094,7 +29124,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 10,
                   "rolledUp": true,
                   "events": [
@@ -29215,7 +29245,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 10,
                       "rolledUp": true,
                       "events": [
@@ -30743,7 +30773,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -30876,7 +30906,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -31550,7 +31580,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -33298,7 +33328,73 @@
                 ]
               }
             },
-            "heat": null,
+            "heat": {
+              "asOf": "2026-12-05T21:56:15.741Z",
+              "count": 4,
+              "rolledUp": true,
+              "events": [
+                {
+                  "id": "fr-pi-2026-24913",
+                  "kind": "public_inspection",
+                  "when": "2026-12-09",
+                  "until": null,
+                  "filedAt": "2026-12-04T18:20:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I",
+                  "summary": "Drug Enforcement Administration (from lower in the map)",
+                  "url": "https://public-inspection.federalregister.gov/2026-24913.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-pi-2026-24914",
+                  "kind": "public_inspection",
+                  "when": "2026-12-09",
+                  "until": null,
+                  "filedAt": "2026-12-04T18:20:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+                  "summary": "Drug Enforcement Administration (from lower in the map)",
+                  "url": "https://public-inspection.federalregister.gov/2026-24914.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-pi-2026-24916",
+                  "kind": "public_inspection",
+                  "when": "2026-12-09",
+                  "until": null,
+                  "filedAt": "2026-12-04T18:20:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+                  "summary": "Drug Enforcement Administration (from lower in the map)",
+                  "url": "https://public-inspection.federalregister.gov/2026-24916.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-pi-2026-24915",
+                  "kind": "public_inspection",
+                  "when": "2026-12-09",
+                  "until": null,
+                  "filedAt": "2026-12-04T18:20:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+                  "summary": "Drug Enforcement Administration (from lower in the map)",
+                  "url": "https://public-inspection.federalregister.gov/2026-24915.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                }
+              ]
+            },
             "children": [
               {
                 "id": "gsa-654",
@@ -33359,7 +33455,73 @@
                   "sam": null,
                   "usgm": null
                 },
-                "heat": null,
+                "heat": {
+                  "asOf": "2026-12-05T21:56:15.741Z",
+                  "count": 4,
+                  "rolledUp": true,
+                  "events": [
+                    {
+                      "id": "fr-pi-2026-24913",
+                      "kind": "public_inspection",
+                      "when": "2026-12-09",
+                      "until": null,
+                      "filedAt": "2026-12-04T18:20:00.000-05:00",
+                      "signedAt": null,
+                      "title": "Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I",
+                      "summary": "Drug Enforcement Administration (from lower in the map)",
+                      "url": "https://public-inspection.federalregister.gov/2026-24913.pdf",
+                      "source": "Federal Register public inspection (PDF)",
+                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-pi-2026-24914",
+                      "kind": "public_inspection",
+                      "when": "2026-12-09",
+                      "until": null,
+                      "filedAt": "2026-12-04T18:20:00.000-05:00",
+                      "signedAt": null,
+                      "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+                      "summary": "Drug Enforcement Administration (from lower in the map)",
+                      "url": "https://public-inspection.federalregister.gov/2026-24914.pdf",
+                      "source": "Federal Register public inspection (PDF)",
+                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-pi-2026-24916",
+                      "kind": "public_inspection",
+                      "when": "2026-12-09",
+                      "until": null,
+                      "filedAt": "2026-12-04T18:20:00.000-05:00",
+                      "signedAt": null,
+                      "title": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+                      "summary": "Drug Enforcement Administration (from lower in the map)",
+                      "url": "https://public-inspection.federalregister.gov/2026-24916.pdf",
+                      "source": "Federal Register public inspection (PDF)",
+                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-pi-2026-24915",
+                      "kind": "public_inspection",
+                      "when": "2026-12-09",
+                      "until": null,
+                      "filedAt": "2026-12-04T18:20:00.000-05:00",
+                      "signedAt": null,
+                      "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+                      "summary": "Drug Enforcement Administration (from lower in the map)",
+                      "url": "https://public-inspection.federalregister.gov/2026-24915.pdf",
+                      "source": "Federal Register public inspection (PDF)",
+                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                      "urgency": "upcoming",
+                      "bill": null
+                    }
+                  ]
+                },
                 "children": [
                   {
                     "id": "gsa-656",
@@ -33384,7 +33546,73 @@
                       "sam": null,
                       "usgm": null
                     },
-                    "heat": null,
+                    "heat": {
+                      "asOf": "2026-12-05T21:56:15.741Z",
+                      "count": 4,
+                      "rolledUp": true,
+                      "events": [
+                        {
+                          "id": "fr-pi-2026-24913",
+                          "kind": "public_inspection",
+                          "when": "2026-12-09",
+                          "until": null,
+                          "filedAt": "2026-12-04T18:20:00.000-05:00",
+                          "signedAt": null,
+                          "title": "Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I",
+                          "summary": "Drug Enforcement Administration (from lower in the map)",
+                          "url": "https://public-inspection.federalregister.gov/2026-24913.pdf",
+                          "source": "Federal Register public inspection (PDF)",
+                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-pi-2026-24914",
+                          "kind": "public_inspection",
+                          "when": "2026-12-09",
+                          "until": null,
+                          "filedAt": "2026-12-04T18:20:00.000-05:00",
+                          "signedAt": null,
+                          "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+                          "summary": "Drug Enforcement Administration (from lower in the map)",
+                          "url": "https://public-inspection.federalregister.gov/2026-24914.pdf",
+                          "source": "Federal Register public inspection (PDF)",
+                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-pi-2026-24916",
+                          "kind": "public_inspection",
+                          "when": "2026-12-09",
+                          "until": null,
+                          "filedAt": "2026-12-04T18:20:00.000-05:00",
+                          "signedAt": null,
+                          "title": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+                          "summary": "Drug Enforcement Administration (from lower in the map)",
+                          "url": "https://public-inspection.federalregister.gov/2026-24916.pdf",
+                          "source": "Federal Register public inspection (PDF)",
+                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-pi-2026-24915",
+                          "kind": "public_inspection",
+                          "when": "2026-12-09",
+                          "until": null,
+                          "filedAt": "2026-12-04T18:20:00.000-05:00",
+                          "signedAt": null,
+                          "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+                          "summary": "Drug Enforcement Administration (from lower in the map)",
+                          "url": "https://public-inspection.federalregister.gov/2026-24915.pdf",
+                          "source": "Federal Register public inspection (PDF)",
+                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                          "urgency": "upcoming",
+                          "bill": null
+                        }
+                      ]
+                    },
                     "children": [
                       {
                         "id": "gsa-657",
@@ -34828,7 +35056,73 @@
                             "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                           }
                         },
-                        "heat": null,
+                        "heat": {
+                          "asOf": "2026-12-05T21:56:15.741Z",
+                          "count": 4,
+                          "rolledUp": false,
+                          "events": [
+                            {
+                              "id": "fr-pi-2026-24913",
+                              "kind": "public_inspection",
+                              "when": "2026-12-09",
+                              "until": null,
+                              "filedAt": "2026-12-04T18:20:00.000-05:00",
+                              "signedAt": null,
+                              "title": "Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I",
+                              "summary": "Drug Enforcement Administration",
+                              "url": "https://public-inspection.federalregister.gov/2026-24913.pdf",
+                              "source": "Federal Register public inspection (PDF)",
+                              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-pi-2026-24914",
+                              "kind": "public_inspection",
+                              "when": "2026-12-09",
+                              "until": null,
+                              "filedAt": "2026-12-04T18:20:00.000-05:00",
+                              "signedAt": null,
+                              "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+                              "summary": "Drug Enforcement Administration",
+                              "url": "https://public-inspection.federalregister.gov/2026-24914.pdf",
+                              "source": "Federal Register public inspection (PDF)",
+                              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-pi-2026-24916",
+                              "kind": "public_inspection",
+                              "when": "2026-12-09",
+                              "until": null,
+                              "filedAt": "2026-12-04T18:20:00.000-05:00",
+                              "signedAt": null,
+                              "title": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+                              "summary": "Drug Enforcement Administration",
+                              "url": "https://public-inspection.federalregister.gov/2026-24916.pdf",
+                              "source": "Federal Register public inspection (PDF)",
+                              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-pi-2026-24915",
+                              "kind": "public_inspection",
+                              "when": "2026-12-09",
+                              "until": null,
+                              "filedAt": "2026-12-04T18:20:00.000-05:00",
+                              "signedAt": null,
+                              "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+                              "summary": "Drug Enforcement Administration",
+                              "url": "https://public-inspection.federalregister.gov/2026-24915.pdf",
+                              "source": "Federal Register public inspection (PDF)",
+                              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                              "urgency": "upcoming",
+                              "bill": null
+                            }
+                          ]
+                        },
                         "children": [],
                         "spending": {
                           "obligatedAmount": 583468683.19,
@@ -35257,7 +35551,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": true,
               "events": [
@@ -35303,7 +35597,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 1,
                   "rolledUp": true,
                   "events": [
@@ -35349,7 +35643,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 1,
                       "rolledUp": true,
                       "events": [
@@ -35918,7 +36212,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -39429,7 +39723,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 6,
               "rolledUp": true,
               "events": [
@@ -39535,7 +39829,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 6,
                   "rolledUp": true,
                   "events": [
@@ -39641,7 +39935,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 6,
                       "rolledUp": true,
                       "events": [
@@ -39747,7 +40041,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -39905,7 +40199,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -40023,7 +40317,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40441,7 +40735,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -40598,7 +40892,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40683,7 +40977,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -41800,7 +42094,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -41887,7 +42181,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -42000,7 +42294,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -42212,7 +42506,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 2,
                           "rolledUp": true,
                           "events": [
@@ -42300,7 +42594,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-04T22:02:09.331Z",
+                              "asOf": "2026-12-05T21:56:15.741Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -43816,7 +44110,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 35,
               "rolledUp": true,
               "events": [
@@ -43937,7 +44231,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 35,
                   "rolledUp": true,
                   "events": [
@@ -44058,7 +44352,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-04T22:02:09.331Z",
+                      "asOf": "2026-12-05T21:56:15.741Z",
                       "count": 35,
                       "rolledUp": true,
                       "events": [
@@ -44510,7 +44804,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44772,7 +45066,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 4,
                           "rolledUp": false,
                           "events": [
@@ -45112,7 +45406,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -45294,7 +45588,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-04T22:02:09.331Z",
+                          "asOf": "2026-12-05T21:56:15.741Z",
                           "count": 29,
                           "rolledUp": false,
                           "events": [
@@ -49777,7 +50071,7 @@
           "note": "Product door: Crosswalk Independent Federal Agencies + major non-Cabinet agencies + government corporations shelf. Constitutionally many report through the Executive; shown separately for citizen clarity."
         },
         "heat": {
-          "asOf": "2026-12-04T22:02:09.331Z",
+          "asOf": "2026-12-05T21:56:15.741Z",
           "count": 82,
           "rolledUp": true,
           "events": [
@@ -50695,7 +50989,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -51142,7 +51436,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 5,
               "rolledUp": false,
               "events": [
@@ -51975,7 +52269,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -52139,7 +52433,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -52467,7 +52761,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -52903,7 +53197,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -52980,7 +53274,7 @@
               "note": "Product shelf: GSE / government corporation entities lifted from Crosswalk Industry bucket."
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 3,
               "rolledUp": true,
               "events": [
@@ -54625,7 +54919,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-04T22:02:09.331Z",
+                  "asOf": "2026-12-05T21:56:15.741Z",
                   "count": 3,
                   "rolledUp": false,
                   "events": [
@@ -57304,7 +57598,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -57914,7 +58208,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -58568,7 +58862,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60242,7 +60536,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60517,7 +60811,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60797,7 +61091,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -61479,7 +61773,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -61740,7 +62034,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 20,
               "rolledUp": false,
               "events": [
@@ -61844,6 +62138,21 @@
                   "title": "Approval and Promulgation of Air Quality Implementation Plans; Michigan; Withdrawal of the Federal Implementation Plan for the Detroit Sulfur Dioxide Area",
                   "summary": "Environmental Protection Agency",
                   "url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2026-4753-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24778",
+                  "kind": "comment_deadline",
+                  "when": "2026-12-18",
+                  "until": "2026-12-18",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+                  "summary": "Environmental Protection Agency",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24778.pdf",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -62024,21 +62333,6 @@
                   "title": "Utah Underground Injection Control Program; Class VI Primacy",
                   "summary": "Environmental Protection Agency",
                   "url": "http://www.regulations.gov/commenton/EPA-HQ-OW-2026-0496-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-21155",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-04",
-                  "until": "2026-12-04",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Renewable Fuel Standard (RFS) Program: Reallocation of Additional 2025 Small Refinery Exemptions",
-                  "summary": "Environmental Protection Agency",
-                  "url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2024-0505-0951",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -63036,7 +63330,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -64365,7 +64659,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -64854,7 +65148,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 5,
               "rolledUp": false,
               "events": [
@@ -65124,7 +65418,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -66774,7 +67068,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -67018,7 +67312,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -67262,7 +67556,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 12,
               "rolledUp": false,
               "events": [
@@ -67417,32 +67711,32 @@
                   "bill": null
                 },
                 {
-                  "id": "fr-comment-C1-2026-20360",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-04",
-                  "until": "2026-12-04",
-                  "filedAt": null,
+                  "id": "fr-pi-2026-24706",
+                  "kind": "public_inspection",
+                  "when": "2026-12-07",
+                  "until": null,
+                  "filedAt": "2026-12-04T08:45:00.000-05:00",
                   "signedAt": null,
-                  "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+                  "title": "Self-Regulatory Organizations; Proposed Rule Changes: The Nasdaq Stock Market LLC",
                   "summary": "Securities and Exchange Commission",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/C1-2026-20360.pdf",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
+                  "url": "https://public-inspection.federalregister.gov/2026-24706.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
                 },
                 {
-                  "id": "fr-comment-2026-20360",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-04",
-                  "until": "2026-12-04",
-                  "filedAt": null,
+                  "id": "fr-pi-2026-24707",
+                  "kind": "public_inspection",
+                  "when": "2026-12-07",
+                  "until": null,
+                  "filedAt": "2026-12-04T08:45:00.000-05:00",
                   "signedAt": null,
-                  "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+                  "title": "Self-Regulatory Organizations; Proposed Rule Changes: KalshiEX LLC",
                   "summary": "Securities and Exchange Commission",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/pdf/2026-20360.pdf",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
+                  "url": "https://public-inspection.federalregister.gov/2026-24707.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
                 }
@@ -67821,7 +68115,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-04T22:02:09.331Z",
+              "asOf": "2026-12-05T21:56:15.741Z",
               "count": 5,
               "rolledUp": false,
               "events": [
