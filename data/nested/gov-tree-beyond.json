@@ -41,11 +41,11 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-09T00:49:38.350Z",
-      "asOf": "2026-12-09T00:49:16.869Z",
+      "enrichedAt": "2026-12-10T05:04:46.078Z",
+      "asOf": "2026-12-10T05:04:26.470Z",
       "nodesWithHeat": 3,
       "nodesWithDirectHeat": 1,
-      "rawEventCount": 337,
+      "rawEventCount": 355,
       "matched": {
         "chamber": 0,
         "presidential": 0,
@@ -55,13 +55,13 @@
         "hearings": 0,
         "scotus": 0
       },
-      "unmatchedPublicInspection": 116,
-      "unmatchedCommentDeadlines": 124,
-      "unmatchedSunshine": 11,
+      "unmatchedPublicInspection": 135,
+      "unmatchedCommentDeadlines": 131,
+      "unmatchedSunshine": 7,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 1,
+          "count": 3,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -76,52 +76,52 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 116,
+          "count": 135,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
           "count": 10,
-          "since": "2026-11-25",
+          "since": "2026-11-26",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 125,
-          "start": "2026-12-08",
-          "end": "2027-01-06",
+          "count": 132,
+          "start": "2026-12-10",
+          "end": "2027-01-08",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
-          "count": 11,
-          "start": "2026-12-08",
-          "end": "2027-01-06",
+          "count": 7,
+          "start": "2026-12-10",
+          "end": "2027-01-08",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 15,
-          "start": "2026-12-08",
-          "end": "2027-01-06",
+          "start": "2026-12-10",
+          "end": "2027-01-08",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
-          "count": 19,
-          "start": "2026-12-08",
-          "end": "2027-01-06",
+          "count": 13,
+          "start": "2026-12-10",
+          "end": "2027-01-08",
           "congress": 119,
-          "calendarIds": 19,
+          "calendarIds": 13,
           "skipped404": [],
           "url": "https://api.congress.gov/v3/committee-meeting/119/house"
         },
         "scotus": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-08",
-          "end": "2027-01-06",
+          "start": "2026-12-10",
+          "end": "2027-01-08",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -141,7 +141,7 @@
       "note": "Second map (∞): federally chartered bodies and international orgs kept off the constitutional four-door map. State/local stay out."
     },
     "heat": {
-      "asOf": "2026-12-09T00:49:16.869Z",
+      "asOf": "2026-12-10T05:04:26.470Z",
       "count": 1,
       "rolledUp": true,
       "events": [
@@ -176,7 +176,7 @@
           "note": "∞ map door: Crosswalk Industry nonprofits / federally chartered bodies. GSEs live on the main map under Agencies → Corporations."
         },
         "heat": {
-          "asOf": "2026-12-09T00:49:16.869Z",
+          "asOf": "2026-12-10T05:04:26.470Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -1032,7 +1032,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-09T00:49:16.869Z",
+              "asOf": "2026-12-10T05:04:26.470Z",
               "count": 1,
               "rolledUp": false,
               "events": [
