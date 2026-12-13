@@ -80,19 +80,19 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-12T07:06:37.221Z",
-      "asOf": "2026-12-12T07:06:17.172Z",
-      "nodesWithHeat": 99,
-      "nodesWithDirectHeat": 61,
-      "rawEventCount": 332,
+      "enrichedAt": "2026-12-13T05:38:54.020Z",
+      "asOf": "2026-12-13T05:38:34.791Z",
+      "nodesWithHeat": 106,
+      "nodesWithDirectHeat": 65,
+      "rawEventCount": 353,
       "matched": {
-        "chamber": 43,
-        "presidential": 9,
+        "chamber": 42,
+        "presidential": 10,
         "publicInspection": 112,
-        "commentDeadlines": 123,
-        "sunshine": 4,
+        "commentDeadlines": 141,
+        "sunshine": 6,
         "hearings": 21,
-        "scotus": 0
+        "scotus": 1
       },
       "unmatchedPublicInspection": 16,
       "unmatchedCommentDeadlines": 4,
@@ -100,7 +100,7 @@
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 2,
+          "count": 1,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -120,37 +120,37 @@
         },
         "presidential": {
           "ok": true,
-          "count": 9,
-          "since": "2026-11-28",
+          "count": 10,
+          "since": "2026-11-29",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 127,
-          "start": "2026-12-12",
-          "end": "2027-01-10",
+          "count": 145,
+          "start": "2026-12-13",
+          "end": "2027-01-11",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
-          "count": 4,
-          "start": "2026-12-12",
-          "end": "2027-01-10",
+          "count": 6,
+          "start": "2026-12-13",
+          "end": "2027-01-11",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 14,
-          "start": "2026-12-12",
-          "end": "2027-01-10",
+          "start": "2026-12-13",
+          "end": "2027-01-11",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 7,
-          "start": "2026-12-12",
-          "end": "2027-01-10",
+          "start": "2026-12-13",
+          "end": "2027-01-11",
           "congress": 119,
           "calendarIds": 7,
           "skipped404": [],
@@ -158,9 +158,9 @@
         },
         "scotus": {
           "ok": true,
-          "count": 0,
-          "start": "2026-12-12",
-          "end": "2027-01-10",
+          "count": 1,
+          "start": "2026-12-13",
+          "end": "2027-01-11",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -208,95 +208,95 @@
       "note": "Synthetic root. Crosswalk branches attach under Parent=[Branch]."
     },
     "heat": {
-      "asOf": "2026-12-12T07:06:17.172Z",
-      "count": 260,
+      "asOf": "2026-12-13T05:38:34.791Z",
+      "count": 280,
       "rolledUp": true,
       "events": [
         {
-          "id": "fr-comment-2026-24946",
+          "id": "fr-comment-2026-25153",
           "kind": "comment_deadline",
-          "when": "2027-01-08",
-          "until": "2027-01-08",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
           "filedAt": null,
           "signedAt": null,
-          "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+          "title": "Olives Grown in California; Decreased Assessment Rate",
           "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
+          "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-23880",
+          "id": "fr-comment-2026-25215",
           "kind": "comment_deadline",
-          "when": "2027-01-08",
-          "until": "2027-01-08",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
           "filedAt": null,
           "signedAt": null,
-          "title": "Airworthiness Directives; Airbus Helicopters",
-          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/FAA-2026-13832-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-comment-2026-23874",
-          "kind": "comment_deadline",
-          "when": "2027-01-08",
-          "until": "2027-01-08",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
-          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/FAA-2026-13831-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-comment-2026-24003",
-          "kind": "comment_deadline",
-          "when": "2027-01-08",
-          "until": "2027-01-08",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails",
-          "summary": "Surface Transportation Board (from lower in the map)",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24003.pdf",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-comment-2026-24976",
-          "kind": "comment_deadline",
-          "when": "2027-01-08",
-          "until": "2027-01-08",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Petition for Rulemaking of Matheus Garcia Pereira",
-          "summary": "Federal Trade Commission (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/FTC-2026-2014-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-comment-2026-24858",
-          "kind": "comment_deadline",
-          "when": "2027-01-07",
-          "until": "2027-01-07",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Fisheries of the Exclusive Economic Zone off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small sablefish release",
+          "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
           "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2542-0008",
+          "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-comment-2026-22903",
+          "kind": "comment_deadline",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+          "summary": "Labor Department, Employment and Training Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-comment-2026-23048",
+          "kind": "comment_deadline",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Respirable Crystalline Silica and Respiratory Protection",
+          "summary": "Labor Department, Mine Safety and Health Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-comment-2026-22860",
+          "kind": "comment_deadline",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Revision of Regulations for Planning, Programming, Budgeting",
+          "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-comment-2026-25228",
+          "kind": "comment_deadline",
+          "when": "2027-01-11",
+          "until": "2027-01-11",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
@@ -355,95 +355,95 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-12T07:06:17.172Z",
-          "count": 176,
+          "asOf": "2026-12-13T05:38:34.791Z",
+          "count": 192,
           "rolledUp": true,
           "events": [
             {
-              "id": "fr-comment-2026-24946",
+              "id": "fr-comment-2026-25153",
               "kind": "comment_deadline",
-              "when": "2027-01-08",
-              "until": "2027-01-08",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
               "filedAt": null,
               "signedAt": null,
-              "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+              "title": "Olives Grown in California; Decreased Assessment Rate",
               "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
+              "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
             },
             {
-              "id": "fr-comment-2026-23880",
+              "id": "fr-comment-2026-25215",
               "kind": "comment_deadline",
-              "when": "2027-01-08",
-              "until": "2027-01-08",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
               "filedAt": null,
               "signedAt": null,
-              "title": "Airworthiness Directives; Airbus Helicopters",
-              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FAA-2026-13832-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-23874",
-              "kind": "comment_deadline",
-              "when": "2027-01-08",
-              "until": "2027-01-08",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
-              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FAA-2026-13831-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-24003",
-              "kind": "comment_deadline",
-              "when": "2027-01-08",
-              "until": "2027-01-08",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails",
-              "summary": "Surface Transportation Board (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24003.pdf",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-24858",
-              "kind": "comment_deadline",
-              "when": "2027-01-07",
-              "until": "2027-01-07",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Fisheries of the Exclusive Economic Zone off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small sablefish release",
+              "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
               "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2542-0008",
+              "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
             },
             {
-              "id": "fr-comment-2026-24884",
+              "id": "fr-comment-2026-22903",
               "kind": "comment_deadline",
-              "when": "2027-01-07",
-              "until": "2027-01-07",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
               "filedAt": null,
               "signedAt": null,
-              "title": "Population Exposure Analysis Burden Reducing Clarification",
-              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FAA-2026-9939-0001",
+              "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+              "summary": "Labor Department, Employment and Training Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-23048",
+              "kind": "comment_deadline",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Respirable Crystalline Silica and Respiratory Protection",
+              "summary": "Labor Department, Mine Safety and Health Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-22860",
+              "kind": "comment_deadline",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Revision of Regulations for Planning, Programming, Budgeting",
+              "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-25228",
+              "kind": "comment_deadline",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
@@ -2158,7 +2158,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -2258,10 +2258,25 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 10,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 11,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-pres-2026-25444",
+                  "kind": "presidential_doc",
+                  "when": "2026-12-14",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Providing an Order of Succession Within the Department of Justice",
+                  "summary": "Presidential Document",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25444.pdf",
+                  "source": "Federal Register presidential documents (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/presidential-documents",
+                  "urgency": "recent",
+                  "bill": null
+                },
                 {
                   "id": "fr-pres-2026-25042",
                   "kind": "presidential_doc",
@@ -2439,7 +2454,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
@@ -3343,10 +3358,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 5,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 6,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-25153",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Olives Grown in California; Decreased Assessment Rate",
+                  "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-24946",
                   "kind": "comment_deadline",
@@ -3475,10 +3505,25 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
-                  "count": 5,
+                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "count": 6,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-25153",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Olives Grown in California; Decreased Assessment Rate",
+                      "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-24946",
                       "kind": "comment_deadline",
@@ -3581,10 +3626,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 5,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 6,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-25153",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Olives Grown in California; Decreased Assessment Rate",
+                          "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-24946",
                           "kind": "comment_deadline",
@@ -4908,10 +4968,25 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
-                          "count": 4,
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 5,
                           "rolledUp": true,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-25153",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Olives Grown in California; Decreased Assessment Rate",
+                              "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
+                              "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-24946",
                               "kind": "comment_deadline",
@@ -4999,10 +5074,25 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
-                              "count": 1,
+                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "count": 2,
                               "rolledUp": false,
                               "events": [
+                                {
+                                  "id": "fr-comment-2026-25153",
+                                  "kind": "comment_deadline",
+                                  "when": "2027-01-11",
+                                  "until": "2027-01-11",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Olives Grown in California; Decreased Assessment Rate",
+                                  "summary": "Agriculture Department, Agricultural Marketing Service",
+                                  "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
                                 {
                                   "id": "fr-comment-2026-24946",
                                   "kind": "comment_deadline",
@@ -5099,7 +5189,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -5256,7 +5346,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -5302,7 +5392,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6227,10 +6317,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 29,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-25215",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                  "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-24858",
                   "kind": "comment_deadline",
@@ -6271,21 +6376,6 @@
                   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                   "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
                   "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24348",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-31",
-                  "until": "2026-12-31",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                  "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -6348,10 +6438,25 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 29,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-25215",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                      "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-24858",
                       "kind": "comment_deadline",
@@ -6392,21 +6497,6 @@
                       "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                       "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
                       "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24348",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-31",
-                      "until": "2026-12-31",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                      "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -6469,10 +6559,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 29,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-25215",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                          "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-24858",
                           "kind": "comment_deadline",
@@ -6513,21 +6618,6 @@
                           "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                           "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
                           "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24348",
-                          "kind": "comment_deadline",
-                          "when": "2026-12-31",
-                          "until": "2026-12-31",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                          "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -6590,10 +6680,25 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 29,
                           "rolledUp": true,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-25215",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                              "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                              "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-24858",
                               "kind": "comment_deadline",
@@ -6634,21 +6739,6 @@
                               "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                               "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
                               "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-24348",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                              "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                              "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                               "source": "Federal Register proposed rule (comments close)",
                               "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
@@ -7473,7 +7563,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 6,
                               "rolledUp": true,
                               "events": [
@@ -7616,7 +7706,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-12T07:06:17.172Z",
+                                  "asOf": "2026-12-13T05:38:34.791Z",
                                   "count": 6,
                                   "rolledUp": false,
                                   "events": [
@@ -7943,7 +8033,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 11,
                               "rolledUp": true,
                               "events": [
@@ -8094,7 +8184,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-12T07:06:17.172Z",
+                                  "asOf": "2026-12-13T05:38:34.791Z",
                                   "count": 11,
                                   "rolledUp": false,
                                   "events": [
@@ -8276,7 +8366,7 @@
                                       "usgm": null
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-12T07:06:17.172Z",
+                                      "asOf": "2026-12-13T05:38:34.791Z",
                                       "count": 1,
                                       "rolledUp": false,
                                       "events": [
@@ -8510,10 +8600,25 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
+                                {
+                                  "id": "fr-comment-2026-25215",
+                                  "kind": "comment_deadline",
+                                  "when": "2027-01-11",
+                                  "until": "2027-01-11",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                                  "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                                  "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
                                 {
                                   "id": "fr-comment-2026-24858",
                                   "kind": "comment_deadline",
@@ -8558,21 +8663,6 @@
                                   "sourceUrl": "https://www.federalregister.gov/",
                                   "urgency": "upcoming",
                                   "bill": null
-                                },
-                                {
-                                  "id": "fr-comment-2026-24348",
-                                  "kind": "comment_deadline",
-                                  "when": "2026-12-31",
-                                  "until": "2026-12-31",
-                                  "filedAt": null,
-                                  "signedAt": null,
-                                  "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                                  "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                                  "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
-                                  "source": "Federal Register proposed rule (comments close)",
-                                  "sourceUrl": "https://www.federalregister.gov/",
-                                  "urgency": "upcoming",
-                                  "bill": null
                                 }
                               ]
                             },
@@ -8601,10 +8691,25 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-12T07:06:17.172Z",
+                                  "asOf": "2026-12-13T05:38:34.791Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
+                                    {
+                                      "id": "fr-comment-2026-25215",
+                                      "kind": "comment_deadline",
+                                      "when": "2027-01-11",
+                                      "until": "2027-01-11",
+                                      "filedAt": null,
+                                      "signedAt": null,
+                                      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                                      "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
+                                      "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                                      "source": "Federal Register proposed rule (comments close)",
+                                      "sourceUrl": "https://www.federalregister.gov/",
+                                      "urgency": "upcoming",
+                                      "bill": null
+                                    },
                                     {
                                       "id": "fr-comment-2026-24858",
                                       "kind": "comment_deadline",
@@ -8645,21 +8750,6 @@
                                       "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                                       "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
                                       "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                                      "source": "Federal Register proposed rule (comments close)",
-                                      "sourceUrl": "https://www.federalregister.gov/",
-                                      "urgency": "upcoming",
-                                      "bill": null
-                                    },
-                                    {
-                                      "id": "fr-comment-2026-24348",
-                                      "kind": "comment_deadline",
-                                      "when": "2026-12-31",
-                                      "until": "2026-12-31",
-                                      "filedAt": null,
-                                      "signedAt": null,
-                                      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                                      "summary": "Commerce Department, National Oceanic and Atmospheric Administration (from lower in the map)",
-                                      "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                                       "source": "Federal Register proposed rule (comments close)",
                                       "sourceUrl": "https://www.federalregister.gov/",
                                       "urgency": "upcoming",
@@ -8794,10 +8884,25 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-12T07:06:17.172Z",
+                                      "asOf": "2026-12-13T05:38:34.791Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
+                                        {
+                                          "id": "fr-comment-2026-25215",
+                                          "kind": "comment_deadline",
+                                          "when": "2027-01-11",
+                                          "until": "2027-01-11",
+                                          "filedAt": null,
+                                          "signedAt": null,
+                                          "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+                                          "summary": "Commerce Department, National Oceanic and Atmospheric Administration",
+                                          "url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+                                          "source": "Federal Register proposed rule (comments close)",
+                                          "sourceUrl": "https://www.federalregister.gov/",
+                                          "urgency": "upcoming",
+                                          "bill": null
+                                        },
                                         {
                                           "id": "fr-comment-2026-24858",
                                           "kind": "comment_deadline",
@@ -8958,21 +9063,6 @@
                                           "title": "Fisheries off West Coast States: Pacific Coast Groundfish Fishery; Trawl Rationalization Program; 2027 Cost Recovery Fee Notice",
                                           "summary": "National Oceanic and Atmospheric Administration",
                                           "url": "https://public-inspection.federalregister.gov/2026-25345.pdf",
-                                          "source": "Federal Register public inspection (PDF)",
-                                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                                          "urgency": "upcoming",
-                                          "bill": null
-                                        },
-                                        {
-                                          "id": "fr-pi-2026-25353",
-                                          "kind": "public_inspection",
-                                          "when": "2026-12-14",
-                                          "until": null,
-                                          "filedAt": "2026-12-11T08:45:00.000-05:00",
-                                          "signedAt": null,
-                                          "title": "Hearings, Meetings, Proceedings, etc.: Fisheries of the South Atlantic, Gulf of America and Caribbean; Southeast Data, Assessment, and Review",
-                                          "summary": "National Oceanic and Atmospheric Administration",
-                                          "url": "https://public-inspection.federalregister.gov/2026-25353.pdf",
                                           "source": "Federal Register public inspection (PDF)",
                                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                                           "urgency": "upcoming",
@@ -23167,7 +23257,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -23258,7 +23348,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -25894,7 +25984,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 7,
                       "rolledUp": false,
                       "events": [
@@ -26256,8 +26346,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 24,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 27,
               "rolledUp": false,
               "events": [
                 {
@@ -26333,10 +26423,55 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
-                  "count": 21,
+                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "count": 24,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-25211",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Ensuring Program Integrity for Head Start Programs",
+                      "summary": "Health and Human Services Department, Children and Families Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/ACF_FRDOC_0001-0179",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-22812",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+                      "summary": "Health and Human Services Department, Centers for Medicare & Medicaid Services (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/CMS-2026-3631-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-23005",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Hematology and Pathology Devices; Reclassification of Immunohistochemistry Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product",
+                      "summary": "Health and Human Services Department, Food and Drug Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FDA-2026-N-12508-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-24900",
                       "kind": "comment_deadline",
@@ -26377,51 +26512,6 @@
                       "title": "Further Reducing Bureaucracy and Burden in Part 1370",
                       "summary": "Health and Human Services Department, Children and Families Administration (from lower in the map)",
                       "url": "http://www.regulations.gov/commenton/ACF-2026-0793-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24009",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-28",
-                      "until": "2026-12-28",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "VIAVI Solutions; Filing of Color Additive Petition",
-                      "summary": "Health and Human Services Department, Food and Drug Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FDA-2026-C-13763-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-21670",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-22",
-                      "until": "2026-12-22",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
-                      "summary": "Health and Human Services Department, Food and Drug Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FDA-2025-D-4023-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-21420",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-15",
-                      "until": "2026-12-15",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-                      "summary": "Health and Human Services Department, Centers for Medicare & Medicaid Services (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/CMS-2026-3533-0002",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -26479,10 +26569,25 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 1,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 2,
                       "rolledUp": false,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-25211",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Ensuring Program Integrity for Head Start Programs",
+                          "summary": "Health and Human Services Department, Children and Families Administration",
+                          "url": "http://www.regulations.gov/commenton/ACF_FRDOC_0001-0179",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-24239",
                           "kind": "comment_deadline",
@@ -26815,10 +26920,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 3,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 4,
                       "rolledUp": false,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-22812",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+                          "summary": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
+                          "url": "http://www.regulations.gov/commenton/CMS-2026-3631-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-21420",
                           "kind": "comment_deadline",
@@ -27877,7 +27997,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28013,7 +28133,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 6,
                       "rolledUp": false,
                       "events": [
@@ -28186,7 +28306,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -28388,10 +28508,25 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 7,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 8,
                       "rolledUp": false,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-23005",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Hematology and Pathology Devices; Reclassification of Immunohistochemistry Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product",
+                          "summary": "Health and Human Services Department, Food and Drug Administration",
+                          "url": "http://www.regulations.gov/commenton/FDA-2026-N-12508-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-24900",
                           "kind": "comment_deadline",
@@ -28750,7 +28885,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -28871,7 +29006,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -28992,7 +29127,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 7,
                       "rolledUp": true,
                       "events": [
@@ -30468,7 +30603,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -30541,7 +30676,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -30674,7 +30809,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -31288,7 +31423,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -34994,7 +35129,43 @@
                 ]
               }
             },
-            "heat": null,
+            "heat": {
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 2,
+              "rolledUp": true,
+              "events": [
+                {
+                  "id": "fr-comment-2026-22903",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+                  "summary": "Labor Department, Employment and Training Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-23048",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Respirable Crystalline Silica and Respiratory Protection",
+                  "summary": "Labor Department, Mine Safety and Health Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                }
+              ]
+            },
             "children": [
               {
                 "id": "gsa-697",
@@ -35019,7 +35190,43 @@
                   "sam": null,
                   "usgm": null
                 },
-                "heat": null,
+                "heat": {
+                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "count": 2,
+                  "rolledUp": true,
+                  "events": [
+                    {
+                      "id": "fr-comment-2026-22903",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+                      "summary": "Labor Department, Employment and Training Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-23048",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Respirable Crystalline Silica and Respiratory Protection",
+                      "summary": "Labor Department, Mine Safety and Health Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    }
+                  ]
+                },
                 "children": [
                   {
                     "id": "gsa-699",
@@ -35044,7 +35251,43 @@
                       "sam": null,
                       "usgm": null
                     },
-                    "heat": null,
+                    "heat": {
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 2,
+                      "rolledUp": true,
+                      "events": [
+                        {
+                          "id": "fr-comment-2026-22903",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+                          "summary": "Labor Department, Employment and Training Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-23048",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Respirable Crystalline Silica and Respiratory Protection",
+                          "summary": "Labor Department, Mine Safety and Health Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        }
+                      ]
+                    },
                     "children": [
                       {
                         "id": "gsa-704",
@@ -35445,7 +35688,28 @@
                             "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                           }
                         },
-                        "heat": null,
+                        "heat": {
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 1,
+                          "rolledUp": false,
+                          "events": [
+                            {
+                              "id": "fr-comment-2026-22903",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+                              "summary": "Labor Department, Employment and Training Administration",
+                              "url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            }
+                          ]
+                        },
                         "children": [
                           {
                             "id": "gsa-719",
@@ -35592,7 +35856,28 @@
                             "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                           }
                         },
-                        "heat": null,
+                        "heat": {
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 1,
+                          "rolledUp": false,
+                          "events": [
+                            {
+                              "id": "fr-comment-2026-23048",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Respirable Crystalline Silica and Respiratory Protection",
+                              "summary": "Labor Department, Mine Safety and Health Administration",
+                              "url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            }
+                          ]
+                        },
                         "children": [
                           {
                             "id": "gsa-1766",
@@ -39083,10 +39368,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 6,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 7,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-22860",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Revision of Regulations for Planning, Programming, Budgeting",
+                  "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-23859",
                   "kind": "comment_deadline",
@@ -39189,10 +39489,25 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
-                  "count": 6,
+                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "count": 7,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-22860",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Revision of Regulations for Planning, Programming, Budgeting",
+                      "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-23859",
                       "kind": "comment_deadline",
@@ -39295,10 +39610,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 6,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 7,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-22860",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Revision of Regulations for Planning, Programming, Budgeting",
+                          "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-23859",
                           "kind": "comment_deadline",
@@ -39401,7 +39731,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -39559,7 +39889,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -39677,7 +40007,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40095,10 +40425,25 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
-                          "count": 3,
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 4,
                           "rolledUp": true,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-22860",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Revision of Regulations for Planning, Programming, Budgeting",
+                              "summary": "Interior Department, Land Management Bureau (from lower in the map)",
+                              "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-23859",
                               "kind": "comment_deadline",
@@ -40177,7 +40522,28 @@
                                 "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                               }
                             },
-                            "heat": null,
+                            "heat": {
+                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "count": 1,
+                              "rolledUp": false,
+                              "events": [
+                                {
+                                  "id": "fr-comment-2026-22860",
+                                  "kind": "comment_deadline",
+                                  "when": "2027-01-11",
+                                  "until": "2027-01-11",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Revision of Regulations for Planning, Programming, Budgeting",
+                                  "summary": "Interior Department, Land Management Bureau",
+                                  "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                }
+                              ]
+                            },
                             "children": [],
                             "spending": {
                               "obligatedAmount": 946991640.62,
@@ -40252,7 +40618,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40337,7 +40703,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -41454,7 +41820,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -41515,7 +41881,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -41628,7 +41994,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -42517,7 +42883,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -42615,7 +42981,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-12T07:06:17.172Z",
+                              "asOf": "2026-12-13T05:38:34.791Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -43031,7 +43397,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -43435,35 +43801,80 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 56,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 64,
               "rolledUp": true,
               "events": [
                 {
-                  "id": "fr-comment-2026-23880",
+                  "id": "fr-comment-2026-25228",
                   "kind": "comment_deadline",
-                  "when": "2027-01-08",
-                  "until": "2027-01-08",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
                   "filedAt": null,
                   "signedAt": null,
-                  "title": "Airworthiness Directives; Airbus Helicopters",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-13832-0001",
+                  "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+                  "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
                   "bill": null
                 },
                 {
-                  "id": "fr-comment-2026-23874",
+                  "id": "fr-comment-2026-24122",
                   "kind": "comment_deadline",
-                  "when": "2027-01-08",
-                  "until": "2027-01-08",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
                   "filedAt": null,
                   "signedAt": null,
-                  "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
+                  "title": "Airworthiness Directives; Airbus SAS Airplanes",
                   "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-13831-0001",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-13833-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24120",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24099",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; General Electric Company Engines",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24017",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -43479,51 +43890,6 @@
                   "title": "Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails",
                   "summary": "Surface Transportation Board (from lower in the map)",
                   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24003.pdf",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24884",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-07",
-                  "until": "2027-01-07",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Population Exposure Analysis Burden Reducing Clarification",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-9939-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24883",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-07",
-                  "until": "2027-01-07",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-9938-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-22396",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-04",
-                  "until": "2027-01-04",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
-                  "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7632",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -43556,35 +43922,80 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
-                  "count": 56,
+                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "count": 64,
                   "rolledUp": true,
                   "events": [
                     {
-                      "id": "fr-comment-2026-23880",
+                      "id": "fr-comment-2026-25228",
                       "kind": "comment_deadline",
-                      "when": "2027-01-08",
-                      "until": "2027-01-08",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "Airworthiness Directives; Airbus Helicopters",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-13832-0001",
+                      "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+                      "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
                       "bill": null
                     },
                     {
-                      "id": "fr-comment-2026-23874",
+                      "id": "fr-comment-2026-24122",
                       "kind": "comment_deadline",
-                      "when": "2027-01-08",
-                      "until": "2027-01-08",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
+                      "title": "Airworthiness Directives; Airbus SAS Airplanes",
                       "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-13831-0001",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-13833-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24120",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24099",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; General Electric Company Engines",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24017",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-11",
+                      "until": "2027-01-11",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -43600,51 +44011,6 @@
                       "title": "Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails",
                       "summary": "Surface Transportation Board (from lower in the map)",
                       "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24003.pdf",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24884",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-07",
-                      "until": "2027-01-07",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Population Exposure Analysis Burden Reducing Clarification",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-9939-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24883",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-07",
-                      "until": "2027-01-07",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-9938-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-22396",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-04",
-                      "until": "2027-01-04",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
-                      "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7632",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -43677,65 +44043,80 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
-                      "count": 53,
+                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "count": 61,
                       "rolledUp": true,
                       "events": [
                         {
-                          "id": "fr-comment-2026-23880",
+                          "id": "fr-comment-2026-25228",
                           "kind": "comment_deadline",
-                          "when": "2027-01-08",
-                          "until": "2027-01-08",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
                           "filedAt": null,
                           "signedAt": null,
-                          "title": "Airworthiness Directives; Airbus Helicopters",
-                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-13832-0001",
+                          "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+                          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
                           "bill": null
                         },
                         {
-                          "id": "fr-comment-2026-23874",
+                          "id": "fr-comment-2026-24122",
                           "kind": "comment_deadline",
-                          "when": "2027-01-08",
-                          "until": "2027-01-08",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
                           "filedAt": null,
                           "signedAt": null,
-                          "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
+                          "title": "Airworthiness Directives; Airbus SAS Airplanes",
                           "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-13831-0001",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-13833-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
                           "bill": null
                         },
                         {
-                          "id": "fr-comment-2026-24884",
+                          "id": "fr-comment-2026-24120",
                           "kind": "comment_deadline",
-                          "when": "2027-01-07",
-                          "until": "2027-01-07",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
                           "filedAt": null,
                           "signedAt": null,
-                          "title": "Population Exposure Analysis Burden Reducing Clarification",
+                          "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
                           "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-9939-0001",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
                           "bill": null
                         },
                         {
-                          "id": "fr-comment-2026-24883",
+                          "id": "fr-comment-2026-24099",
                           "kind": "comment_deadline",
-                          "when": "2027-01-07",
-                          "until": "2027-01-07",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
                           "filedAt": null,
                           "signedAt": null,
-                          "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+                          "title": "Airworthiness Directives; General Electric Company Engines",
                           "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-9938-0001",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-24017",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-11",
+                          "until": "2027-01-11",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -43751,21 +44132,6 @@
                           "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
                           "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
                           "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7632",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-22617",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-04",
-                          "until": "2027-01-04",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Deepwater Port Application Processing and Licensing",
-                          "summary": "Transportation Department, Maritime Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/MARAD-2026-0728-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -44129,7 +44495,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -44242,10 +44608,25 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
-                          "count": 3,
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 4,
                           "rolledUp": false,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-25228",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+                              "summary": "Transportation Department, Federal Railroad Administration",
+                              "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-pi-2026-25283",
                               "kind": "public_inspection",
@@ -44731,7 +45112,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -44943,10 +45324,115 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
-                          "count": 43,
+                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "count": 50,
                           "rolledUp": false,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-24122",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-13833-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24120",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24099",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; General Electric Company Engines",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24017",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-23985",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-13827-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-23979",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-13824-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-23977",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-11",
+                              "until": "2027-01-11",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Establishment of Class E Airspace; Canton, TX",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-15215-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-23880",
                               "kind": "comment_deadline",
@@ -45752,7 +46238,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-12T07:06:17.172Z",
+                          "asOf": "2026-12-13T05:38:34.791Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -45984,7 +46470,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-12T07:06:17.172Z",
+                      "asOf": "2026-12-13T05:38:34.791Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -48140,7 +48626,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 20,
               "rolledUp": false,
               "events": [
@@ -50272,7 +50758,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -51527,7 +52013,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -52290,10 +52776,25 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-12T07:06:17.172Z",
-          "count": 1,
+          "asOf": "2026-12-13T05:38:34.791Z",
+          "count": 2,
           "rolledUp": true,
           "events": [
+            {
+              "id": "scotus-2027-01-11-Oralargumentsessionbegin",
+              "kind": "court_argument",
+              "when": "2027-01-11",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Oral argument session begins",
+              "summary": "Supreme Court of the United States (from lower in the map)",
+              "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
+              "source": "Supreme Court calendars and lists",
+              "sourceUrl": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-pi-2026-25350",
               "kind": "public_inspection",
@@ -52715,7 +53216,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -52919,7 +53420,28 @@
                 "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
               }
             },
-            "heat": null,
+            "heat": {
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 1,
+              "rolledUp": false,
+              "events": [
+                {
+                  "id": "scotus-2027-01-11-Oralargumentsessionbegin",
+                  "kind": "court_argument",
+                  "when": "2027-01-11",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Oral argument session begins",
+                  "summary": "Supreme Court of the United States",
+                  "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
+                  "source": "Supreme Court calendars and lists",
+                  "sourceUrl": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
+                  "urgency": "upcoming",
+                  "bill": null
+                }
+              ]
+            },
             "children": [
               {
                 "id": "gsa-26",
@@ -54001,7 +54523,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-12T07:06:17.172Z",
+          "asOf": "2026-12-13T05:38:34.791Z",
           "count": 24,
           "rolledUp": true,
           "events": [
@@ -54674,7 +55196,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 24,
               "rolledUp": true,
               "events": [
@@ -54905,7 +55427,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -55022,7 +55544,7 @@
                       "filedAt": null,
                       "signedAt": null,
                       "title": "House next session",
-                      "summary": "December 14th, 2026 at 12:00 PM",
+                      "summary": "Tomorrow at 12:00 PM",
                       "url": "https://clerk.house.gov/",
                       "source": "Office of the Clerk, U.S. House",
                       "sourceUrl": "https://clerk.house.gov/",
@@ -55030,64 +55552,64 @@
                       "bill": null
                     },
                     {
-                      "id": "house-ml-HR8225",
+                      "id": "house-ml-HR255",
                       "kind": "house_schedule",
-                      "when": "DECEMBER 7",
+                      "when": "DECEMBER 14",
                       "until": null,
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "H.R. 8225 — To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as",
+                      "title": "H.R. 255 — To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie M",
                       "summary": "Majority Leader weekly schedule",
                       "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "source": "House Majority Leader weekly schedule",
                       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "urgency": "upcoming",
-                      "bill": "H.R. 8225"
+                      "bill": "H.R. 255"
                     },
                     {
-                      "id": "house-ml-HR6099",
+                      "id": "house-ml-S1759",
                       "kind": "house_schedule",
-                      "when": "DECEMBER 7",
+                      "when": "DECEMBER 14",
                       "until": null,
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "H.R. 6099 — To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York,",
+                      "title": "S. 1759 — Supersonic Aviation Modernization Act",
                       "summary": "Majority Leader weekly schedule",
                       "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "source": "House Majority Leader weekly schedule",
                       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "urgency": "upcoming",
-                      "bill": "H.R. 6099"
+                      "bill": "S. 1759"
                     },
                     {
-                      "id": "house-ml-HR2488",
+                      "id": "house-ml-HR11333",
                       "kind": "house_schedule",
-                      "when": "DECEMBER 7",
+                      "when": "DECEMBER 14",
                       "until": null,
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "H.R. 2488 — To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, Califo",
+                      "title": "H.R. 11333 — Registration Review of Glyphosate Act of 2026",
                       "summary": "Majority Leader weekly schedule",
                       "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "source": "House Majority Leader weekly schedule",
                       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "urgency": "upcoming",
-                      "bill": "H.R. 2488"
+                      "bill": "H.R. 11333"
                     },
                     {
-                      "id": "house-ml-HR9026",
+                      "id": "house-ml-S252",
                       "kind": "house_schedule",
-                      "when": "DECEMBER 7",
+                      "when": "DECEMBER 14",
                       "until": null,
                       "filedAt": null,
                       "signedAt": null,
-                      "title": "H.R. 9026 — To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as t",
+                      "title": "S. 252 — GOOD Act",
                       "summary": "Majority Leader weekly schedule",
                       "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "source": "House Majority Leader weekly schedule",
                       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "urgency": "upcoming",
-                      "bill": "H.R. 9026"
+                      "bill": "S. 252"
                     }
                   ]
                 },
@@ -55221,7 +55743,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-12T07:06:17.172Z",
+                  "asOf": "2026-12-13T05:38:34.791Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -56346,10 +56868,25 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-12T07:06:17.172Z",
-          "count": 50,
+          "asOf": "2026-12-13T05:38:34.791Z",
+          "count": 53,
           "rolledUp": true,
           "events": [
+            {
+              "id": "fr-comment-2026-25281",
+              "kind": "comment_deadline",
+              "when": "2027-01-11",
+              "until": "2027-01-11",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Eliminating Accessibility Barriers",
+              "summary": "Federal Communications Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25281.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-comment-2026-24976",
               "kind": "comment_deadline",
@@ -56411,30 +56948,15 @@
               "bill": null
             },
             {
-              "id": "fr-comment-2026-22833",
+              "id": "fr-comment-2026-25343",
               "kind": "comment_deadline",
-              "when": "2026-12-24",
-              "until": "2026-12-24",
+              "when": "2026-12-28",
+              "until": "2026-12-28",
               "filedAt": null,
               "signedAt": null,
-              "title": "Television Broadcasting Services Odessa, Texas",
-              "summary": "Federal Communications Commission (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22833.pdf",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-23830",
-              "kind": "comment_deadline",
-              "when": "2026-12-23",
-              "until": "2026-12-23",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
-              "summary": "Federal Communications Commission (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23830.pdf",
+              "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
+              "summary": "Consumer Product Safety Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25343.pdf",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
@@ -57690,10 +58212,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 10,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 11,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-comment-2026-25281",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-11",
+                  "until": "2027-01-11",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Eliminating Accessibility Barriers",
+                  "summary": "Federal Communications Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25281.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-23812",
                   "kind": "comment_deadline",
@@ -58598,7 +59135,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -58762,7 +59299,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -59475,8 +60012,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 3,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 4,
               "rolledUp": false,
               "events": [
                 {
@@ -59521,6 +60058,21 @@
                   "url": "https://public-inspection.federalregister.gov/2026-25402.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-sun-2026-25402-2026-12-14",
+                  "kind": "sunshine_meeting",
+                  "when": "2026-12-14",
+                  "until": "2026-12-14",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Sunshine Act Meeting Notice",
+                  "summary": "Federal Trade Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25402.pdf",
+                  "source": "Federal Register Sunshine Act meeting",
+                  "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
                   "bill": null
                 }
@@ -59760,7 +60312,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60268,7 +60820,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60355,7 +60907,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -61148,7 +61700,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 7,
               "rolledUp": false,
               "events": [
@@ -62143,7 +62695,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -63611,7 +64163,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -63830,7 +64382,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -64034,10 +64586,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
-              "count": 2,
+              "asOf": "2026-12-13T05:38:34.791Z",
+              "count": 3,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-comment-2026-25343",
+                  "kind": "comment_deadline",
+                  "when": "2026-12-28",
+                  "until": "2026-12-28",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
+                  "summary": "Consumer Product Safety Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25343.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-pi-2026-25340",
                   "kind": "public_inspection",
@@ -64365,7 +64932,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -65026,7 +65593,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -65291,7 +65858,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65527,7 +66094,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -66213,7 +66780,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -66680,10 +67247,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 12,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-sun-2026-25405-2026-12-17",
+                  "kind": "sunshine_meeting",
+                  "when": "2026-12-17",
+                  "until": "2026-12-17",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Sunshine Act Meetings",
+                  "summary": "Securities and Exchange Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25405.pdf",
+                  "source": "Federal Register Sunshine Act meeting",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-21037",
                   "kind": "comment_deadline",
@@ -66844,21 +67426,6 @@
                   "title": "Application: Crescent Capital BDC, Inc., et al.",
                   "summary": "Securities and Exchange Commission",
                   "url": "https://public-inspection.federalregister.gov/2026-25380.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-25395",
-                  "kind": "public_inspection",
-                  "when": "2026-12-14",
-                  "until": null,
-                  "filedAt": "2026-12-11T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
-                  "summary": "Securities and Exchange Commission",
-                  "url": "https://public-inspection.federalregister.gov/2026-25395.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
@@ -67559,7 +68126,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-12T07:06:17.172Z",
+          "asOf": "2026-12-13T05:38:34.791Z",
           "count": 9,
           "rolledUp": true,
           "events": [
@@ -68511,7 +69078,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 5,
               "rolledUp": false,
               "events": [
@@ -69286,7 +69853,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -71297,7 +71864,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-12T07:06:17.172Z",
+              "asOf": "2026-12-13T05:38:34.791Z",
               "count": 3,
               "rolledUp": false,
               "events": [
