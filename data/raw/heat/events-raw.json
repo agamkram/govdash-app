@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-13T05:38:34.791Z",
+  "fetchedAt": "2026-12-14T05:07:59.207Z",
   "sources": {
     "senateFloor": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
     },
     "houseClerk": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "url": "https://clerk.house.gov/"
     },
     "majorityLeader": {
@@ -24,36 +24,36 @@
     "presidential": {
       "ok": true,
       "count": 10,
-      "since": "2026-11-29",
+      "since": "2026-11-30",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
-      "count": 145,
-      "start": "2026-12-13",
-      "end": "2027-01-11",
+      "count": 147,
+      "start": "2026-12-14",
+      "end": "2027-01-12",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 6,
-      "start": "2026-12-13",
-      "end": "2027-01-11",
+      "start": "2026-12-14",
+      "end": "2027-01-12",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 14,
-      "start": "2026-12-13",
-      "end": "2027-01-11",
+      "start": "2026-12-14",
+      "end": "2027-01-12",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 7,
-      "start": "2026-12-13",
-      "end": "2027-01-11",
+      "start": "2026-12-14",
+      "end": "2027-01-12",
       "congress": 119,
       "calendarIds": 7,
       "skipped404": [],
@@ -62,38 +62,12 @@
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-13",
-      "end": "2027-01-11",
+      "start": "2026-12-14",
+      "end": "2027-01-12",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
-    {
-      "id": "senate-floor-2026-12-11T10:00:00-05:00",
-      "kind": "floor_session",
-      "chamber": "Senate",
-      "when": "2026-12-11T10:00:00-05:00",
-      "until": "2026-12-11T22:43:00-05:00",
-      "title": "Senate floor (recent)",
-      "summary": "Has adjourned",
-      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
-      "source": "Senate.gov floor schedule XML",
-      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
-      "urgency": "recent"
-    },
-    {
-      "id": "house-next-2026-12-14T17:00:00.000Z",
-      "kind": "floor_session",
-      "chamber": "House",
-      "when": "2026-12-14T17:00:00.000Z",
-      "until": null,
-      "title": "House next session",
-      "summary": "Tomorrow at 12:00 PM",
-      "url": "https://clerk.house.gov/",
-      "source": "Office of the Clerk, U.S. House",
-      "sourceUrl": "https://clerk.house.gov/",
-      "urgency": "upcoming"
-    },
     {
       "id": "house-ml-HR255",
       "kind": "house_schedule",
@@ -487,18 +461,18 @@
       "bill": "H.R. 4931"
     },
     {
-      "id": "house-ml-HR2137",
+      "id": "house-ml-HR2317",
       "kind": "house_schedule",
       "chamber": "House",
       "when": "DECEMBER 14",
       "until": null,
-      "title": "H.R. 2137 — Northern Nevada Economic Development and Conservation Act of 2026",
+      "title": "H.R. 2317 — Northern Nevada Economic Development and Conservation Act of 2026",
       "summary": "Majority Leader weekly schedule",
       "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
       "source": "House Majority Leader weekly schedule",
       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
       "urgency": "upcoming",
-      "bill": "H.R. 2137"
+      "bill": "H.R. 2317"
     },
     {
       "id": "house-ml-S3219",
@@ -3394,6 +3368,26 @@
       "documentType": "Proposed Rule"
     },
     {
+      "id": "fr-comment-2026-25326",
+      "kind": "comment_deadline",
+      "when": "2027-01-12",
+      "until": "2027-01-12",
+      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-25326",
+      "documentType": "Proposed Rule"
+    },
+    {
       "id": "fr-comment-2026-25281",
       "kind": "comment_deadline",
       "when": "2027-01-11",
@@ -5080,6 +5074,26 @@
         "Federal Aviation Administration"
       ],
       "documentNumber": "2026-23116",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-23109",
+      "kind": "comment_deadline",
+      "when": "2027-01-12",
+      "until": "2027-01-12",
+      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/13/2026-23109/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23109.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-23109",
       "documentType": "Proposed Rule"
     },
     {

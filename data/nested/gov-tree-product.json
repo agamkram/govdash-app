@@ -80,16 +80,16 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-13T05:38:48.838Z",
-      "asOf": "2026-12-13T05:38:34.791Z",
+      "enrichedAt": "2026-12-14T05:08:15.652Z",
+      "asOf": "2026-12-14T05:07:59.207Z",
       "nodesWithHeat": 105,
       "nodesWithDirectHeat": 64,
       "rawEventCount": 353,
       "matched": {
-        "chamber": 42,
+        "chamber": 40,
         "presidential": 10,
         "publicInspection": 112,
-        "commentDeadlines": 140,
+        "commentDeadlines": 142,
         "sunshine": 6,
         "hearings": 21,
         "scotus": 1
@@ -100,12 +100,12 @@
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 1,
+          "count": 0,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
           "ok": true,
-          "count": 1,
+          "count": 0,
           "url": "https://clerk.house.gov/"
         },
         "majorityLeader": {
@@ -121,36 +121,36 @@
         "presidential": {
           "ok": true,
           "count": 10,
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 145,
-          "start": "2026-12-13",
-          "end": "2027-01-11",
+          "count": 147,
+          "start": "2026-12-14",
+          "end": "2027-01-12",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 6,
-          "start": "2026-12-13",
-          "end": "2027-01-11",
+          "start": "2026-12-14",
+          "end": "2027-01-12",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 14,
-          "start": "2026-12-13",
-          "end": "2027-01-11",
+          "start": "2026-12-14",
+          "end": "2027-01-12",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 7,
-          "start": "2026-12-13",
-          "end": "2027-01-11",
+          "start": "2026-12-14",
+          "end": "2027-01-12",
           "congress": 119,
           "calendarIds": 7,
           "skipped404": [],
@@ -159,8 +159,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-13",
-          "end": "2027-01-11",
+          "start": "2026-12-14",
+          "end": "2027-01-12",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -297,10 +297,40 @@
       "note": "Product root: curated for the citizen map. Full Crosswalk nest preserved in gov-tree-full.json."
     },
     "heat": {
-      "asOf": "2026-12-13T05:38:34.791Z",
-      "count": 279,
+      "asOf": "2026-12-14T05:07:59.207Z",
+      "count": 281,
       "rolledUp": true,
       "events": [
+        {
+          "id": "fr-comment-2026-25326",
+          "kind": "comment_deadline",
+          "when": "2027-01-12",
+          "until": "2027-01-12",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-comment-2026-23109",
+          "kind": "comment_deadline",
+          "when": "2027-01-12",
+          "until": "2027-01-12",
+          "filedAt": null,
+          "signedAt": null,
+          "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+          "source": "Federal Register proposed rule (comments close)",
+          "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
         {
           "id": "fr-comment-2026-25153",
           "kind": "comment_deadline",
@@ -360,36 +390,6 @@
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
-        },
-        {
-          "id": "fr-comment-2026-22860",
-          "kind": "comment_deadline",
-          "when": "2027-01-11",
-          "until": "2027-01-11",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Revision of Regulations for Planning, Programming, Budgeting",
-          "summary": "Interior Department, Land Management Bureau (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
-        },
-        {
-          "id": "fr-comment-2026-25228",
-          "kind": "comment_deadline",
-          "when": "2027-01-11",
-          "until": "2027-01-11",
-          "filedAt": null,
-          "signedAt": null,
-          "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
-          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
-          "source": "Federal Register proposed rule (comments close)",
-          "sourceUrl": "https://www.federalregister.gov/",
-          "urgency": "upcoming",
-          "bill": null
         }
       ]
     },
@@ -418,7 +418,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-13T05:38:34.791Z",
+          "asOf": "2026-12-14T05:07:59.207Z",
           "count": 24,
           "rolledUp": true,
           "events": [
@@ -1091,7 +1091,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 24,
               "rolledUp": true,
               "events": [
@@ -1322,7 +1322,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -1432,21 +1432,6 @@
                       "bill": null
                     },
                     {
-                      "id": "house-next-2026-12-14T17:00:00.000Z",
-                      "kind": "floor_session",
-                      "when": "2026-12-14T17:00:00.000Z",
-                      "until": null,
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "House next session",
-                      "summary": "Tomorrow at 12:00 PM",
-                      "url": "https://clerk.house.gov/",
-                      "source": "Office of the Clerk, U.S. House",
-                      "sourceUrl": "https://clerk.house.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
                       "id": "house-ml-HR255",
                       "kind": "house_schedule",
                       "when": "DECEMBER 14",
@@ -1505,6 +1490,21 @@
                       "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                       "urgency": "upcoming",
                       "bill": "S. 252"
+                    },
+                    {
+                      "id": "house-ml-S3175",
+                      "kind": "house_schedule",
+                      "when": "DECEMBER 14",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "S. 3175 — CIPZIP Act of 2025",
+                      "summary": "Majority Leader weekly schedule",
+                      "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+                      "source": "House Majority Leader weekly schedule",
+                      "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+                      "urgency": "upcoming",
+                      "bill": "S. 3175"
                     }
                   ]
                 },
@@ -1638,7 +1638,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -2763,10 +2763,40 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-13T05:38:34.791Z",
-          "count": 163,
+          "asOf": "2026-12-14T05:07:59.207Z",
+          "count": 165,
           "rolledUp": true,
           "events": [
+            {
+              "id": "fr-comment-2026-25326",
+              "kind": "comment_deadline",
+              "when": "2027-01-12",
+              "until": "2027-01-12",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-23109",
+              "kind": "comment_deadline",
+              "when": "2027-01-12",
+              "until": "2027-01-12",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-comment-2026-25153",
               "kind": "comment_deadline",
@@ -2826,36 +2856,6 @@
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
-            },
-            {
-              "id": "fr-comment-2026-22860",
-              "kind": "comment_deadline",
-              "when": "2027-01-11",
-              "until": "2027-01-11",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Revision of Regulations for Planning, Programming, Budgeting",
-              "summary": "Interior Department, Land Management Bureau (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-25228",
-              "kind": "comment_deadline",
-              "when": "2027-01-11",
-              "until": "2027-01-11",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
-              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
             }
           ]
         },
@@ -2884,7 +2884,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 11,
               "rolledUp": false,
               "events": [
@@ -3080,7 +3080,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
@@ -3801,7 +3801,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 6,
               "rolledUp": true,
               "events": [
@@ -3948,7 +3948,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 6,
                   "rolledUp": true,
                   "events": [
@@ -4069,7 +4069,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 6,
                       "rolledUp": true,
                       "events": [
@@ -5438,7 +5438,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 5,
                           "rolledUp": true,
                           "events": [
@@ -5544,7 +5544,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -5659,7 +5659,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -5816,7 +5816,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -5862,7 +5862,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6787,7 +6787,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 29,
               "rolledUp": true,
               "events": [
@@ -6908,7 +6908,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 29,
                   "rolledUp": true,
                   "events": [
@@ -7029,7 +7029,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 29,
                       "rolledUp": true,
                       "events": [
@@ -7150,7 +7150,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 29,
                           "rolledUp": true,
                           "events": [
@@ -8033,7 +8033,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 6,
                               "rolledUp": true,
                               "events": [
@@ -8176,7 +8176,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-13T05:38:34.791Z",
+                                  "asOf": "2026-12-14T05:07:59.207Z",
                                   "count": 6,
                                   "rolledUp": false,
                                   "events": [
@@ -8503,7 +8503,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 11,
                               "rolledUp": true,
                               "events": [
@@ -8654,7 +8654,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-13T05:38:34.791Z",
+                                  "asOf": "2026-12-14T05:07:59.207Z",
                                   "count": 11,
                                   "rolledUp": false,
                                   "events": [
@@ -8836,7 +8836,7 @@
                                       "usgm": null
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-13T05:38:34.791Z",
+                                      "asOf": "2026-12-14T05:07:59.207Z",
                                       "count": 1,
                                       "rolledUp": false,
                                       "events": [
@@ -9070,7 +9070,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
@@ -9161,7 +9161,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-13T05:38:34.791Z",
+                                  "asOf": "2026-12-14T05:07:59.207Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
@@ -9354,7 +9354,7 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-13T05:38:34.791Z",
+                                      "asOf": "2026-12-14T05:07:59.207Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
@@ -23764,7 +23764,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -23855,7 +23855,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -26491,7 +26491,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 7,
                       "rolledUp": false,
                       "events": [
@@ -26853,7 +26853,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 27,
               "rolledUp": false,
               "events": [
@@ -26930,7 +26930,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 24,
                   "rolledUp": true,
                   "events": [
@@ -27076,7 +27076,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -27427,7 +27427,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 4,
                       "rolledUp": false,
                       "events": [
@@ -28504,7 +28504,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28640,7 +28640,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 6,
                       "rolledUp": false,
                       "events": [
@@ -28813,7 +28813,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -29015,7 +29015,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 8,
                       "rolledUp": false,
                       "events": [
@@ -29392,7 +29392,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -29513,7 +29513,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -29634,7 +29634,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 7,
                       "rolledUp": true,
                       "events": [
@@ -31110,7 +31110,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -31183,7 +31183,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -31316,7 +31316,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -31930,7 +31930,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -35637,7 +35637,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -35698,7 +35698,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -35759,7 +35759,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -36196,7 +36196,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -36364,7 +36364,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -39875,7 +39875,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -39996,7 +39996,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -40117,7 +40117,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 7,
                       "rolledUp": true,
                       "events": [
@@ -40238,7 +40238,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -40396,7 +40396,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -40514,7 +40514,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40932,7 +40932,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 4,
                           "rolledUp": true,
                           "events": [
@@ -41030,7 +41030,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -41125,7 +41125,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -41210,7 +41210,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -42327,7 +42327,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -42414,7 +42414,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -42527,7 +42527,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -43416,7 +43416,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -43514,7 +43514,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-13T05:38:34.791Z",
+                              "asOf": "2026-12-14T05:07:59.207Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -43930,7 +43930,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44334,10 +44334,40 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
-              "count": 64,
+              "asOf": "2026-12-14T05:07:59.207Z",
+              "count": 66,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-25326",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-12",
+                  "until": "2027-01-12",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-23109",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-12",
+                  "until": "2027-01-12",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-25228",
                   "kind": "comment_deadline",
@@ -44378,36 +44408,6 @@
                   "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
                   "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
                   "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24099",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-11",
-                  "until": "2027-01-11",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Airworthiness Directives; General Electric Company Engines",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24017",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-11",
-                  "until": "2027-01-11",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Airworthiness Directives; The Boeing Company Airplanes",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -44455,10 +44455,40 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
-                  "count": 64,
+                  "asOf": "2026-12-14T05:07:59.207Z",
+                  "count": 66,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-25326",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-12",
+                      "until": "2027-01-12",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-23109",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-12",
+                      "until": "2027-01-12",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-25228",
                       "kind": "comment_deadline",
@@ -44499,36 +44529,6 @@
                       "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
                       "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
                       "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24099",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-11",
-                      "until": "2027-01-11",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Airworthiness Directives; General Electric Company Engines",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24017",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-11",
-                      "until": "2027-01-11",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Airworthiness Directives; The Boeing Company Airplanes",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -44576,10 +44576,40 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
-                      "count": 61,
+                      "asOf": "2026-12-14T05:07:59.207Z",
+                      "count": 63,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-25326",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-12",
+                          "until": "2027-01-12",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-23109",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-12",
+                          "until": "2027-01-12",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-25228",
                           "kind": "comment_deadline",
@@ -44620,36 +44650,6 @@
                           "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
                           "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
                           "url": "http://www.regulations.gov/commenton/FAA-2026-15286-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24099",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-11",
-                          "until": "2027-01-11",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Airworthiness Directives; General Electric Company Engines",
-                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-13834-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24017",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-11",
-                          "until": "2027-01-11",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Airworthiness Directives; The Boeing Company Airplanes",
-                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-13830-0001",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -45028,7 +45028,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -45141,7 +45141,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 4,
                           "rolledUp": false,
                           "events": [
@@ -45645,7 +45645,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -45857,10 +45857,40 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
-                          "count": 50,
+                          "asOf": "2026-12-14T05:07:59.207Z",
+                          "count": 52,
                           "rolledUp": false,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-25326",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-12",
+                              "until": "2027-01-12",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-23109",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-12",
+                              "until": "2027-01-12",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-5281-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-24122",
                               "kind": "comment_deadline",
@@ -46771,7 +46801,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-13T05:38:34.791Z",
+                          "asOf": "2026-12-14T05:07:59.207Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -47029,7 +47059,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-13T05:38:34.791Z",
+                      "asOf": "2026-12-14T05:07:59.207Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -49084,7 +49114,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-13T05:38:34.791Z",
+          "asOf": "2026-12-14T05:07:59.207Z",
           "count": 2,
           "rolledUp": true,
           "events": [
@@ -49524,7 +49554,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -49729,7 +49759,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -50820,7 +50850,7 @@
           "note": "Product door: Crosswalk Independent Federal Agencies + major non-Cabinet agencies + government corporations shelf. Constitutionally many report through the Executive; shown separately for citizen clarity."
         },
         "heat": {
-          "asOf": "2026-12-13T05:38:34.791Z",
+          "asOf": "2026-12-14T05:07:59.207Z",
           "count": 90,
           "rolledUp": true,
           "events": [
@@ -52164,7 +52194,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 11,
               "rolledUp": false,
               "events": [
@@ -53087,7 +53117,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53251,7 +53281,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53964,7 +53994,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -54071,7 +54101,7 @@
               "note": "Product shelf: GSE / government corporation entities lifted from Crosswalk Industry bucket."
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 8,
               "rolledUp": true,
               "events": [
@@ -54698,7 +54728,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 5,
                   "rolledUp": false,
                   "events": [
@@ -55842,7 +55872,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-13T05:38:34.791Z",
+                  "asOf": "2026-12-14T05:07:59.207Z",
                   "count": 3,
                   "rolledUp": false,
                   "events": [
@@ -56244,7 +56274,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -56752,7 +56782,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -56839,7 +56869,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -59173,7 +59203,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 7,
               "rolledUp": false,
               "events": [
@@ -60168,7 +60198,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -60399,7 +60429,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -62050,7 +62080,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -62269,7 +62299,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -62473,7 +62503,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -62819,7 +62849,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -63050,7 +63080,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 20,
               "rolledUp": false,
               "events": [
@@ -65624,7 +65654,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -65889,7 +65919,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -66119,7 +66149,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -66404,7 +66434,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -68054,7 +68084,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -68521,7 +68551,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 12,
               "rolledUp": false,
               "events": [
@@ -69080,7 +69110,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-13T05:38:34.791Z",
+              "asOf": "2026-12-14T05:07:59.207Z",
               "count": 2,
               "rolledUp": false,
               "events": [
