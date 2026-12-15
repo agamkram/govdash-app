@@ -41,11 +41,11 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-14T05:08:24.549Z",
-      "asOf": "2026-12-14T05:07:59.207Z",
+      "enrichedAt": "2026-12-15T11:30:47.207Z",
+      "asOf": "2026-12-15T11:30:26.981Z",
       "nodesWithHeat": 3,
       "nodesWithDirectHeat": 1,
-      "rawEventCount": 353,
+      "rawEventCount": 348,
       "matched": {
         "chamber": 0,
         "presidential": 0,
@@ -55,13 +55,13 @@
         "hearings": 0,
         "scotus": 0
       },
-      "unmatchedPublicInspection": 128,
-      "unmatchedCommentDeadlines": 146,
-      "unmatchedSunshine": 6,
+      "unmatchedPublicInspection": 131,
+      "unmatchedCommentDeadlines": 137,
+      "unmatchedSunshine": 5,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 0,
+          "count": 2,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -76,52 +76,52 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 128,
+          "count": 131,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
-          "count": 10,
-          "since": "2026-11-30",
+          "count": 11,
+          "since": "2026-12-01",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 147,
-          "start": "2026-12-14",
-          "end": "2027-01-12",
+          "count": 138,
+          "start": "2026-12-15",
+          "end": "2027-01-13",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
-          "count": 6,
-          "start": "2026-12-14",
-          "end": "2027-01-12",
+          "count": 5,
+          "start": "2026-12-15",
+          "end": "2027-01-13",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 14,
-          "start": "2026-12-14",
-          "end": "2027-01-12",
+          "start": "2026-12-15",
+          "end": "2027-01-13",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
-          "count": 7,
-          "start": "2026-12-14",
-          "end": "2027-01-12",
+          "count": 6,
+          "start": "2026-12-15",
+          "end": "2027-01-13",
           "congress": 119,
-          "calendarIds": 7,
+          "calendarIds": 6,
           "skipped404": [],
           "url": "https://api.congress.gov/v3/committee-meeting/119/house"
         },
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-14",
-          "end": "2027-01-12",
+          "start": "2026-12-15",
+          "end": "2027-01-13",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -141,7 +141,7 @@
       "note": "Second map (∞): federally chartered bodies and international orgs kept off the constitutional four-door map. State/local stay out."
     },
     "heat": {
-      "asOf": "2026-12-14T05:07:59.207Z",
+      "asOf": "2026-12-15T11:30:26.981Z",
       "count": 1,
       "rolledUp": true,
       "events": [
@@ -176,7 +176,7 @@
           "note": "∞ map door: Crosswalk Industry nonprofits / federally chartered bodies. GSEs live on the main map under Agencies → Corporations."
         },
         "heat": {
-          "asOf": "2026-12-14T05:07:59.207Z",
+          "asOf": "2026-12-15T11:30:26.981Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -1032,7 +1032,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-14T05:07:59.207Z",
+              "asOf": "2026-12-15T11:30:26.981Z",
               "count": 1,
               "rolledUp": false,
               "events": [
