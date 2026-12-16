@@ -41,27 +41,27 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-16T07:01:21.656Z",
-      "asOf": "2026-12-16T07:01:01.203Z",
-      "nodesWithHeat": 3,
-      "nodesWithDirectHeat": 1,
-      "rawEventCount": 305,
+      "enrichedAt": "2026-12-16T22:14:33.174Z",
+      "asOf": "2026-12-16T22:14:04.830Z",
+      "nodesWithHeat": 4,
+      "nodesWithDirectHeat": 2,
+      "rawEventCount": 325,
       "matched": {
         "chamber": 0,
         "presidential": 0,
-        "publicInspection": 0,
+        "publicInspection": 1,
         "commentDeadlines": 1,
         "sunshine": 0,
         "hearings": 0,
         "scotus": 0
       },
-      "unmatchedPublicInspection": 94,
-      "unmatchedCommentDeadlines": 139,
+      "unmatchedPublicInspection": 112,
+      "unmatchedCommentDeadlines": 140,
       "unmatchedSunshine": 4,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 3,
+          "count": 1,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -76,18 +76,18 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 94,
+          "count": 113,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
-          "count": 11,
+          "count": 13,
           "since": "2026-12-02",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 140,
+          "count": 141,
           "start": "2026-12-16",
           "end": "2027-01-14",
           "type": "PRORULE",
@@ -141,8 +141,8 @@
       "note": "Second map (∞): federally chartered bodies and international orgs kept off the constitutional four-door map. State/local stay out."
     },
     "heat": {
-      "asOf": "2026-12-16T07:01:01.203Z",
-      "count": 1,
+      "asOf": "2026-12-16T22:14:04.830Z",
+      "count": 2,
       "rolledUp": true,
       "events": [
         {
@@ -157,6 +157,21 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22650.pdf",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
+          "urgency": "upcoming",
+          "bill": null
+        },
+        {
+          "id": "fr-pi-2026-25705",
+          "kind": "public_inspection",
+          "when": "2026-12-17",
+          "until": null,
+          "filedAt": "2026-12-16T08:45:00.000-05:00",
+          "signedAt": null,
+          "title": "Privacy Act; Systems of Records",
+          "summary": "Corporation for National and Community Service (from lower in the map)",
+          "url": "https://public-inspection.federalregister.gov/2026-25705.pdf",
+          "source": "Federal Register public inspection (PDF)",
+          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
           "urgency": "upcoming",
           "bill": null
         }
@@ -176,8 +191,8 @@
           "note": "∞ map door: Crosswalk Industry nonprofits / federally chartered bodies. GSEs live on the main map under Agencies → Corporations."
         },
         "heat": {
-          "asOf": "2026-12-16T07:01:01.203Z",
-          "count": 1,
+          "asOf": "2026-12-16T22:14:04.830Z",
+          "count": 2,
           "rolledUp": true,
           "events": [
             {
@@ -192,6 +207,21 @@
               "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22650.pdf",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-pi-2026-25705",
+              "kind": "public_inspection",
+              "when": "2026-12-17",
+              "until": null,
+              "filedAt": "2026-12-16T08:45:00.000-05:00",
+              "signedAt": null,
+              "title": "Privacy Act; Systems of Records",
+              "summary": "Corporation for National and Community Service (from lower in the map)",
+              "url": "https://public-inspection.federalregister.gov/2026-25705.pdf",
+              "source": "Federal Register public inspection (PDF)",
+              "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
               "urgency": "upcoming",
               "bill": null
             }
@@ -1032,7 +1062,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-16T07:01:01.203Z",
+              "asOf": "2026-12-16T22:14:04.830Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -1812,7 +1842,28 @@
                 "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
               }
             },
-            "heat": null,
+            "heat": {
+              "asOf": "2026-12-16T22:14:04.830Z",
+              "count": 1,
+              "rolledUp": false,
+              "events": [
+                {
+                  "id": "fr-pi-2026-25705",
+                  "kind": "public_inspection",
+                  "when": "2026-12-17",
+                  "until": null,
+                  "filedAt": "2026-12-16T08:45:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Privacy Act; Systems of Records",
+                  "summary": "Corporation for National and Community Service",
+                  "url": "https://public-inspection.federalregister.gov/2026-25705.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                }
+              ]
+            },
             "children": [],
             "spending": {
               "obligatedAmount": 1587153612.6,
