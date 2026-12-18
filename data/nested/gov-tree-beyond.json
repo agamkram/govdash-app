@@ -41,11 +41,11 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-17T19:06:25.634Z",
-      "asOf": "2026-12-17T19:05:57.816Z",
+      "enrichedAt": "2026-12-18T18:59:46.117Z",
+      "asOf": "2026-12-18T18:59:21.007Z",
       "nodesWithHeat": 3,
       "nodesWithDirectHeat": 1,
-      "rawEventCount": 306,
+      "rawEventCount": 308,
       "matched": {
         "chamber": 0,
         "presidential": 0,
@@ -55,9 +55,9 @@
         "hearings": 0,
         "scotus": 0
       },
-      "unmatchedPublicInspection": 103,
-      "unmatchedCommentDeadlines": 140,
-      "unmatchedSunshine": 4,
+      "unmatchedPublicInspection": 117,
+      "unmatchedCommentDeadlines": 136,
+      "unmatchedSunshine": 1,
       "sources": {
         "senateFloor": {
           "ok": true,
@@ -66,7 +66,7 @@
         },
         "houseClerk": {
           "ok": true,
-          "count": 0,
+          "count": 1,
           "url": "https://clerk.house.gov/"
         },
         "majorityLeader": {
@@ -76,42 +76,42 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 103,
+          "count": 117,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
-          "count": 11,
-          "since": "2026-12-03",
+          "count": 9,
+          "since": "2026-12-04",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 141,
-          "start": "2026-12-17",
-          "end": "2027-01-15",
+          "count": 137,
+          "start": "2026-12-18",
+          "end": "2027-01-16",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
-          "count": 4,
-          "start": "2026-12-17",
-          "end": "2027-01-15",
+          "count": 1,
+          "start": "2026-12-18",
+          "end": "2027-01-16",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
-          "count": 4,
-          "start": "2026-12-17",
-          "end": "2027-01-15",
+          "count": 0,
+          "start": "2026-12-18",
+          "end": "2027-01-16",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-17",
-          "end": "2027-01-15",
+          "start": "2026-12-18",
+          "end": "2027-01-16",
           "congress": 119,
           "calendarIds": 1,
           "skipped404": [],
@@ -120,8 +120,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-17",
-          "end": "2027-01-15",
+          "start": "2026-12-18",
+          "end": "2027-01-16",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -141,7 +141,7 @@
       "note": "Second map (∞): federally chartered bodies and international orgs kept off the constitutional four-door map. State/local stay out."
     },
     "heat": {
-      "asOf": "2026-12-17T19:05:57.816Z",
+      "asOf": "2026-12-18T18:59:21.007Z",
       "count": 1,
       "rolledUp": true,
       "events": [
@@ -176,7 +176,7 @@
           "note": "∞ map door: Crosswalk Industry nonprofits / federally chartered bodies. GSEs live on the main map under Agencies → Corporations."
         },
         "heat": {
-          "asOf": "2026-12-17T19:05:57.816Z",
+          "asOf": "2026-12-18T18:59:21.007Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -1032,7 +1032,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-17T19:05:57.816Z",
+              "asOf": "2026-12-18T18:59:21.007Z",
               "count": 1,
               "rolledUp": false,
               "events": [
