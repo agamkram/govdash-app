@@ -80,16 +80,16 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-18T18:59:39.788Z",
-      "asOf": "2026-12-18T18:59:21.007Z",
-      "nodesWithHeat": 103,
-      "nodesWithDirectHeat": 55,
-      "rawEventCount": 308,
+      "enrichedAt": "2026-12-19T18:32:44.427Z",
+      "asOf": "2026-12-19T18:32:30.811Z",
+      "nodesWithHeat": 102,
+      "nodesWithDirectHeat": 54,
+      "rawEventCount": 300,
       "matched": {
         "chamber": 42,
         "presidential": 9,
-        "publicInspection": 105,
-        "commentDeadlines": 134,
+        "publicInspection": 107,
+        "commentDeadlines": 124,
         "sunshine": 1,
         "hearings": 1,
         "scotus": 1
@@ -115,42 +115,42 @@
         },
         "publicInspection": {
           "ok": true,
-          "count": 117,
+          "count": 119,
           "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
         },
         "presidential": {
           "ok": true,
           "count": 9,
-          "since": "2026-12-04",
+          "since": "2026-12-05",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 137,
-          "start": "2026-12-18",
-          "end": "2027-01-16",
+          "count": 127,
+          "start": "2026-12-19",
+          "end": "2027-01-17",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-18",
-          "end": "2027-01-16",
+          "start": "2026-12-19",
+          "end": "2027-01-17",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-18",
-          "end": "2027-01-16",
+          "start": "2026-12-19",
+          "end": "2027-01-17",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-18",
-          "end": "2027-01-16",
+          "start": "2026-12-19",
+          "end": "2027-01-17",
           "congress": 119,
           "calendarIds": 1,
           "skipped404": [],
@@ -159,8 +159,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-18",
-          "end": "2027-01-16",
+          "start": "2026-12-19",
+          "end": "2027-01-17",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -297,8 +297,8 @@
       "note": "Product root: curated for the citizen map. Full Crosswalk nest preserved in gov-tree-full.json."
     },
     "heat": {
-      "asOf": "2026-12-18T18:59:21.007Z",
-      "count": 249,
+      "asOf": "2026-12-19T18:32:30.811Z",
+      "count": 242,
       "rolledUp": true,
       "events": [
         {
@@ -418,7 +418,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-18T18:59:21.007Z",
+          "asOf": "2026-12-19T18:32:30.811Z",
           "count": 13,
           "rolledUp": true,
           "events": [
@@ -483,10 +483,10 @@
               "bill": "S. 1759"
             },
             {
-              "id": "senate-floor-2026-12-17T10:00:00-05:00",
+              "id": "senate-floor-2026-12-18T10:00:00-05:00",
               "kind": "floor_session",
-              "when": "2026-12-17T10:00:00-05:00",
-              "until": "2026-12-17T23:00:00-05:00",
+              "when": "2026-12-18T10:00:00-05:00",
+              "until": "2026-12-18T23:15:00-05:00",
               "filedAt": null,
               "signedAt": null,
               "title": "Senate floor (recent)",
@@ -1076,7 +1076,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 13,
               "rolledUp": true,
               "events": [
@@ -1141,10 +1141,10 @@
                   "bill": "S. 1759"
                 },
                 {
-                  "id": "senate-floor-2026-12-17T10:00:00-05:00",
+                  "id": "senate-floor-2026-12-18T10:00:00-05:00",
                   "kind": "floor_session",
-                  "when": "2026-12-17T10:00:00-05:00",
-                  "until": "2026-12-17T23:00:00-05:00",
+                  "when": "2026-12-18T10:00:00-05:00",
+                  "until": "2026-12-18T23:15:00-05:00",
                   "filedAt": null,
                   "signedAt": null,
                   "title": "Senate floor (recent)",
@@ -1292,7 +1292,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -1608,15 +1608,15 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
                     {
-                      "id": "senate-floor-2026-12-17T10:00:00-05:00",
+                      "id": "senate-floor-2026-12-18T10:00:00-05:00",
                       "kind": "floor_session",
-                      "when": "2026-12-17T10:00:00-05:00",
-                      "until": "2026-12-17T23:00:00-05:00",
+                      "when": "2026-12-18T10:00:00-05:00",
+                      "until": "2026-12-18T23:15:00-05:00",
                       "filedAt": null,
                       "signedAt": null,
                       "title": "Senate floor (recent)",
@@ -2568,8 +2568,8 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-18T18:59:21.007Z",
-          "count": 159,
+          "asOf": "2026-12-19T18:32:30.811Z",
+          "count": 155,
           "rolledUp": true,
           "events": [
             {
@@ -2689,7 +2689,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 9,
               "rolledUp": false,
               "events": [
@@ -3569,7 +3569,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 9,
               "rolledUp": true,
               "events": [
@@ -3716,7 +3716,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 9,
                   "rolledUp": true,
                   "events": [
@@ -3837,7 +3837,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 9,
                       "rolledUp": true,
                       "events": [
@@ -4664,7 +4664,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -4710,7 +4710,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": true,
                               "events": [
@@ -4756,7 +4756,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-18T18:59:21.007Z",
+                                  "asOf": "2026-12-19T18:32:30.811Z",
                                   "count": 1,
                                   "rolledUp": false,
                                   "events": [
@@ -5269,7 +5269,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 7,
                           "rolledUp": true,
                           "events": [
@@ -5390,7 +5390,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -5520,7 +5520,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 4,
                               "rolledUp": false,
                               "events": [
@@ -6163,7 +6163,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -6303,7 +6303,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6663,8 +6663,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
-              "count": 23,
+              "asOf": "2026-12-19T18:32:30.811Z",
+              "count": 24,
               "rolledUp": true,
               "events": [
                 {
@@ -6743,15 +6743,15 @@
                   "bill": null
                 },
                 {
-                  "id": "fr-pi-2026-25884",
+                  "id": "fr-pi-2026-26073",
                   "kind": "public_inspection",
-                  "when": "2026-12-21",
+                  "when": "2026-12-22",
                   "until": null,
-                  "filedAt": "2026-12-18T08:45:00.000-05:00",
+                  "filedAt": "2026-12-18T16:15:00.000-05:00",
                   "signedAt": null,
-                  "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: State and Local Government Finance and Public Employment and Payroll Collections",
-                  "summary": "Census Bureau (from lower in the map)",
-                  "url": "https://public-inspection.federalregister.gov/2026-25884.pdf",
+                  "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                  "summary": "Industry and Security Bureau (from lower in the map)",
+                  "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
@@ -6784,8 +6784,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
-                  "count": 23,
+                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "count": 24,
                   "rolledUp": true,
                   "events": [
                     {
@@ -6864,15 +6864,15 @@
                       "bill": null
                     },
                     {
-                      "id": "fr-pi-2026-25884",
+                      "id": "fr-pi-2026-26073",
                       "kind": "public_inspection",
-                      "when": "2026-12-21",
+                      "when": "2026-12-22",
                       "until": null,
-                      "filedAt": "2026-12-18T08:45:00.000-05:00",
+                      "filedAt": "2026-12-18T16:15:00.000-05:00",
                       "signedAt": null,
-                      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: State and Local Government Finance and Public Employment and Payroll Collections",
-                      "summary": "Census Bureau (from lower in the map)",
-                      "url": "https://public-inspection.federalregister.gov/2026-25884.pdf",
+                      "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                      "summary": "Industry and Security Bureau (from lower in the map)",
+                      "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                       "source": "Federal Register public inspection (PDF)",
                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                       "urgency": "upcoming",
@@ -6905,8 +6905,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
-                      "count": 23,
+                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "count": 24,
                       "rolledUp": true,
                       "events": [
                         {
@@ -6985,15 +6985,15 @@
                           "bill": null
                         },
                         {
-                          "id": "fr-pi-2026-25884",
+                          "id": "fr-pi-2026-26073",
                           "kind": "public_inspection",
-                          "when": "2026-12-21",
+                          "when": "2026-12-22",
                           "until": null,
-                          "filedAt": "2026-12-18T08:45:00.000-05:00",
+                          "filedAt": "2026-12-18T16:15:00.000-05:00",
                           "signedAt": null,
-                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: State and Local Government Finance and Public Employment and Payroll Collections",
-                          "summary": "Census Bureau (from lower in the map)",
-                          "url": "https://public-inspection.federalregister.gov/2026-25884.pdf",
+                          "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                          "summary": "Industry and Security Bureau (from lower in the map)",
+                          "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                           "source": "Federal Register public inspection (PDF)",
                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                           "urgency": "upcoming",
@@ -7026,8 +7026,8 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
-                          "count": 23,
+                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "count": 24,
                           "rolledUp": true,
                           "events": [
                             {
@@ -7106,15 +7106,15 @@
                               "bill": null
                             },
                             {
-                              "id": "fr-pi-2026-25884",
+                              "id": "fr-pi-2026-26073",
                               "kind": "public_inspection",
-                              "when": "2026-12-21",
+                              "when": "2026-12-22",
                               "until": null,
-                              "filedAt": "2026-12-18T08:45:00.000-05:00",
+                              "filedAt": "2026-12-18T16:15:00.000-05:00",
                               "signedAt": null,
-                              "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: State and Local Government Finance and Public Employment and Payroll Collections",
-                              "summary": "Census Bureau (from lower in the map)",
-                              "url": "https://public-inspection.federalregister.gov/2026-25884.pdf",
+                              "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                              "summary": "Industry and Security Bureau (from lower in the map)",
+                              "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                               "source": "Federal Register public inspection (PDF)",
                               "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                               "urgency": "upcoming",
@@ -7654,7 +7654,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": true,
                               "events": [
@@ -7735,7 +7735,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-18T18:59:21.007Z",
+                                  "asOf": "2026-12-19T18:32:30.811Z",
                                   "count": 1,
                                   "rolledUp": true,
                                   "events": [
@@ -7843,7 +7843,7 @@
                                       "usgm": null
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-18T18:59:21.007Z",
+                                      "asOf": "2026-12-19T18:32:30.811Z",
                                       "count": 1,
                                       "rolledUp": false,
                                       "events": [
@@ -7972,8 +7972,8 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
-                              "count": 2,
+                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "count": 3,
                               "rolledUp": true,
                               "events": [
                                 {
@@ -7986,6 +7986,21 @@
                                   "title": "Additions and Revisions to the Entity List",
                                   "summary": "Industry and Security Bureau (from lower in the map)",
                                   "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+                                  "source": "Federal Register public inspection (PDF)",
+                                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
+                                {
+                                  "id": "fr-pi-2026-26073",
+                                  "kind": "public_inspection",
+                                  "when": "2026-12-22",
+                                  "until": null,
+                                  "filedAt": "2026-12-18T16:15:00.000-05:00",
+                                  "signedAt": null,
+                                  "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                                  "summary": "Industry and Security Bureau (from lower in the map)",
+                                  "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                                   "source": "Federal Register public inspection (PDF)",
                                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                                   "urgency": "upcoming",
@@ -8085,8 +8100,8 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-18T18:59:21.007Z",
-                                  "count": 2,
+                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "count": 3,
                                   "rolledUp": false,
                                   "events": [
                                     {
@@ -8099,6 +8114,21 @@
                                       "title": "Additions and Revisions to the Entity List",
                                       "summary": "Industry and Security Bureau",
                                       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+                                      "source": "Federal Register public inspection (PDF)",
+                                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                                      "urgency": "upcoming",
+                                      "bill": null
+                                    },
+                                    {
+                                      "id": "fr-pi-2026-26073",
+                                      "kind": "public_inspection",
+                                      "when": "2026-12-22",
+                                      "until": null,
+                                      "filedAt": "2026-12-18T16:15:00.000-05:00",
+                                      "signedAt": null,
+                                      "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+                                      "summary": "Industry and Security Bureau",
+                                      "url": "https://public-inspection.federalregister.gov/2026-26073.pdf",
                                       "source": "Federal Register public inspection (PDF)",
                                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                                       "urgency": "upcoming",
@@ -8352,7 +8382,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 8,
                               "rolledUp": true,
                               "events": [
@@ -8503,7 +8533,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-18T18:59:21.007Z",
+                                  "asOf": "2026-12-19T18:32:30.811Z",
                                   "count": 8,
                                   "rolledUp": false,
                                   "events": [
@@ -8867,7 +8897,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
@@ -8958,7 +8988,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-18T18:59:21.007Z",
+                                  "asOf": "2026-12-19T18:32:30.811Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
@@ -9151,7 +9181,7 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-18T18:59:21.007Z",
+                                      "asOf": "2026-12-19T18:32:30.811Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
@@ -9282,7 +9312,7 @@
                                           "until": null,
                                           "filedAt": "2026-12-18T08:45:00.000-05:00",
                                           "signedAt": null,
-                                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Observer Programs’ Information That Can be Gathered Only Through Questions",
+                                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Observer Programs' Information That Can be Gathered Only through Questions",
                                           "summary": "National Oceanic and Atmospheric Administration",
                                           "url": "https://public-inspection.federalregister.gov/2026-25891.pdf",
                                           "source": "Federal Register public inspection (PDF)",
@@ -9321,17 +9351,17 @@
                                           "bill": null
                                         },
                                         {
-                                          "id": "fr-comment-2026-23450",
-                                          "kind": "comment_deadline",
-                                          "when": "2026-12-18",
-                                          "until": "2026-12-18",
-                                          "filedAt": null,
+                                          "id": "fr-pi-2026-25925",
+                                          "kind": "public_inspection",
+                                          "when": "2026-12-21",
+                                          "until": null,
+                                          "filedAt": "2026-12-18T08:45:00.000-05:00",
                                           "signedAt": null,
-                                          "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
-                                          "summary": "Commerce Department, National Oceanic and Atmospheric Administration",
-                                          "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2014-0001",
-                                          "source": "Federal Register proposed rule (comments close)",
-                                          "sourceUrl": "https://www.federalregister.gov/",
+                                          "title": "Hearings, Meetings, Proceedings, etc.: South Atlantic Fishery Management Council",
+                                          "summary": "National Oceanic and Atmospheric Administration",
+                                          "url": "https://public-inspection.federalregister.gov/2026-25925.pdf",
+                                          "source": "Federal Register public inspection (PDF)",
+                                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                                           "urgency": "upcoming",
                                           "bill": null
                                         }
@@ -23561,7 +23591,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 10,
               "rolledUp": true,
               "events": [
@@ -23652,7 +23682,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 10,
                   "rolledUp": true,
                   "events": [
@@ -26288,7 +26318,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 10,
                       "rolledUp": false,
                       "events": [
@@ -26695,7 +26725,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 22,
               "rolledUp": false,
               "events": [
@@ -26787,7 +26817,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 18,
                   "rolledUp": true,
                   "events": [
@@ -26933,7 +26963,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -27284,7 +27314,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -27526,7 +27556,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28710,7 +28740,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 12,
                       "rolledUp": false,
                       "events": [
@@ -28826,7 +28856,7 @@
                           "until": null,
                           "filedAt": "2026-12-18T08:45:00.000-05:00",
                           "signedAt": null,
-                          "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+                          "title": "Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans",
                           "summary": "Food and Nutrition Administration",
                           "url": "https://public-inspection.federalregister.gov/2026-25892.pdf",
                           "source": "Federal Register public inspection (PDF)",
@@ -28886,7 +28916,7 @@
                           "until": null,
                           "filedAt": "2026-12-18T08:45:00.000-05:00",
                           "signedAt": null,
-                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fees",
+                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Registration of Human Drug Compounding Outsourcing Facilities under the Federal Food, Drug, and Cosmetic Act and Associated Fees",
                           "summary": "Food and Drug Administration",
                           "url": "https://public-inspection.federalregister.gov/2026-25929.pdf",
                           "source": "Federal Register public inspection (PDF)",
@@ -29147,7 +29177,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -29253,7 +29283,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -29359,7 +29389,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 7,
                       "rolledUp": true,
                       "events": [
@@ -30872,7 +30902,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 6,
                           "rolledUp": false,
                           "events": [
@@ -31020,7 +31050,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -31634,7 +31664,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -33383,7 +33413,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -33480,7 +33510,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -33541,7 +33571,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -35021,7 +35051,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -35485,7 +35515,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -35546,7 +35576,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -35607,7 +35637,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -36044,7 +36074,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -36212,7 +36242,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -39723,8 +39753,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
-              "count": 6,
+              "asOf": "2026-12-19T18:32:30.811Z",
+              "count": 5,
               "rolledUp": true,
               "events": [
                 {
@@ -39801,21 +39831,6 @@
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-21300",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-18",
-                  "until": "2026-12-18",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-                  "summary": "Interior Department, National Park Service (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
                 }
               ]
             },
@@ -39844,8 +39859,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
-                  "count": 6,
+                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "count": 5,
                   "rolledUp": true,
                   "events": [
                     {
@@ -39922,21 +39937,6 @@
                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-21300",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-18",
-                      "until": "2026-12-18",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-                      "summary": "Interior Department, National Park Service (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -39965,8 +39965,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
-                      "count": 6,
+                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "count": 5,
                       "rolledUp": true,
                       "events": [
                         {
@@ -40043,21 +40043,6 @@
                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                           "urgency": "upcoming",
                           "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-21300",
-                          "kind": "comment_deadline",
-                          "when": "2026-12-18",
-                          "until": "2026-12-18",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-                          "summary": "Interior Department, National Park Service (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
                         }
                       ]
                     },
@@ -40086,8 +40071,8 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
-                          "count": 2,
+                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "count": 1,
                           "rolledUp": true,
                           "events": [
                             {
@@ -40102,21 +40087,6 @@
                               "url": "https://public-inspection.federalregister.gov/2026-25901.pdf",
                               "source": "Federal Register public inspection (PDF)",
                               "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-21300",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-18",
-                              "until": "2026-12-18",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-                              "summary": "Interior Department, National Park Service (from lower in the map)",
-                              "url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
                               "bill": null
                             }
@@ -40228,28 +40198,7 @@
                                 "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                               }
                             },
-                            "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
-                              "count": 1,
-                              "rolledUp": false,
-                              "events": [
-                                {
-                                  "id": "fr-comment-2026-21300",
-                                  "kind": "comment_deadline",
-                                  "when": "2026-12-18",
-                                  "until": "2026-12-18",
-                                  "filedAt": null,
-                                  "signedAt": null,
-                                  "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-                                  "summary": "Interior Department, National Park Service",
-                                  "url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-                                  "source": "Federal Register proposed rule (comments close)",
-                                  "sourceUrl": "https://www.federalregister.gov/",
-                                  "urgency": "upcoming",
-                                  "bill": null
-                                }
-                              ]
-                            },
+                            "heat": null,
                             "children": [],
                             "spending": {
                               "obligatedAmount": 2678803689.83,
@@ -40332,7 +40281,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40750,7 +40699,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 4,
                           "rolledUp": true,
                           "events": [
@@ -40863,7 +40812,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -41052,7 +41001,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -42154,7 +42103,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": true,
               "events": [
@@ -42226,7 +42175,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 1,
                   "rolledUp": true,
                   "events": [
@@ -42324,7 +42273,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 1,
                       "rolledUp": true,
                       "events": [
@@ -43198,7 +43147,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -43296,7 +43245,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-18T18:59:21.007Z",
+                              "asOf": "2026-12-19T18:32:30.811Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -44095,8 +44044,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
-              "count": 67,
+              "asOf": "2026-12-19T18:32:30.811Z",
+              "count": 63,
               "rolledUp": true,
               "events": [
                 {
@@ -44216,8 +44165,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
-                  "count": 67,
+                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "count": 63,
                   "rolledUp": true,
                   "events": [
                     {
@@ -44337,8 +44286,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
-                      "count": 66,
+                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "count": 62,
                       "rolledUp": true,
                       "events": [
                         {
@@ -44728,7 +44677,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44810,7 +44759,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -44968,7 +44917,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -45071,7 +45020,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 4,
                           "rolledUp": false,
                           "events": [
@@ -45097,7 +45046,7 @@
                               "until": null,
                               "filedAt": "2026-12-18T08:45:00.000-05:00",
                               "signedAt": null,
-                              "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Pre-Award, Post-Delivery Audit Requirements Under Buy America",
+                              "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Pre-Award, Post-Delivery Audit Requirements under Buy America",
                               "summary": "Federal Transit Administration",
                               "url": "https://public-inspection.federalregister.gov/2026-25887.pdf",
                               "source": "Federal Register public inspection (PDF)",
@@ -45493,7 +45442,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -45705,8 +45654,8 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
-                          "count": 51,
+                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "count": 47,
                           "rolledUp": false,
                           "events": [
                             {
@@ -46413,66 +46362,6 @@
                               "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
                               "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-22400",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-18",
-                              "until": "2026-12-18",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; Airbus Helicopters",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-13795-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-22383",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-18",
-                              "until": "2026-12-18",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; The Boeing Company Airplanes",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-11821-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-22382",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-18",
-                              "until": "2026-12-18",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.) Airplanes",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-11822-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-22373",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-18",
-                              "until": "2026-12-18",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; MD Helicopters, LLC Helicopters",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-11819-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
                             }
                           ]
                         },
@@ -46634,7 +46523,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-18T18:59:21.007Z",
+                          "asOf": "2026-12-19T18:32:30.811Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -46877,7 +46766,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-18T18:59:21.007Z",
+                      "asOf": "2026-12-19T18:32:30.811Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -48902,7 +48791,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-18T18:59:21.007Z",
+          "asOf": "2026-12-19T18:32:30.811Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -49511,7 +49400,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -50602,8 +50491,8 @@
           "note": "Product door: Crosswalk Independent Federal Agencies + major non-Cabinet agencies + government corporations shelf. Constitutionally many report through the Executive; shown separately for citizen clarity."
         },
         "heat": {
-          "asOf": "2026-12-18T18:59:21.007Z",
-          "count": 76,
+          "asOf": "2026-12-19T18:32:30.811Z",
+          "count": 73,
           "rolledUp": true,
           "events": [
             {
@@ -51946,7 +51835,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 9,
               "rolledUp": false,
               "events": [
@@ -52982,7 +52871,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53310,7 +53199,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -53731,7 +53620,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -53868,7 +53757,7 @@
               "note": "Product shelf: GSE / government corporation entities lifted from Crosswalk Industry bucket."
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -54480,7 +54369,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
@@ -55564,7 +55453,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-18T18:59:21.007Z",
+                  "asOf": "2026-12-19T18:32:30.811Z",
                   "count": 4,
                   "rolledUp": false,
                   "events": [
@@ -58847,7 +58736,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -61988,7 +61877,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -62514,8 +62403,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
-              "count": 20,
+              "asOf": "2026-12-19T18:32:30.811Z",
+              "count": 16,
               "rolledUp": false,
               "events": [
                 {
@@ -62753,66 +62642,6 @@
                   "title": "Approval and Promulgation of Air Quality Implementation Plans; Michigan; Withdrawal of the Federal Implementation Plan for the Detroit Sulfur Dioxide Area",
                   "summary": "Environmental Protection Agency",
                   "url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2026-4753-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24778",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-18",
-                  "until": "2026-12-18",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
-                  "summary": "Environmental Protection Agency",
-                  "url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0274",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-23521",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-18",
-                  "until": "2026-12-18",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Air Plan Approval; Texas; Revisions to Concrete Batch Plant Standard Permit",
-                  "summary": "Environmental Protection Agency",
-                  "url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-2878-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-23519",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-18",
-                  "until": "2026-12-18",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Air Plan Approval; Texas; Collin County Second 10-Year Maintenance Plan for the 2008 Lead Standard",
-                  "summary": "Environmental Protection Agency",
-                  "url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2025-2301-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-23517",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-18",
-                  "until": "2026-12-18",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Air Plan Approval; Virginia; Interstate Transport Requirements for the 2010 SO2 NAAQS",
-                  "summary": "Environmental Protection Agency",
-                  "url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-0661-0001",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -64160,7 +63989,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65109,7 +64938,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -65404,7 +65233,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65634,7 +65463,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -65705,7 +65534,7 @@
                   "until": null,
                   "filedAt": "2026-12-18T08:45:00.000-05:00",
                   "signedAt": null,
-                  "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Regulatory Issue Summary, Importance of Giving the Nuclear Regulatory Commission Advance Notice of Intent To Pursue License Renewal",
+                  "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Regulatory Issue Summary, Importance of Giving the Nuclear Regulatory Commission Advance Notice of Intent to Pursue License Renewal",
                   "summary": "Nuclear Regulatory Commission",
                   "url": "https://public-inspection.federalregister.gov/2026-25894.pdf",
                   "source": "Federal Register public inspection (PDF)",
@@ -65919,7 +65748,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -67569,7 +67398,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -68036,7 +67865,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 12,
               "rolledUp": false,
               "events": [
@@ -68595,7 +68424,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
+              "asOf": "2026-12-19T18:32:30.811Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -68799,8 +68628,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-18T18:59:21.007Z",
-              "count": 1,
+              "asOf": "2026-12-19T18:32:30.811Z",
+              "count": 2,
               "rolledUp": false,
               "events": [
                 {
@@ -68813,6 +68642,21 @@
                   "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
                   "summary": "Social Security Administration",
                   "url": "https://public-inspection.federalregister.gov/2026-25848.pdf",
+                  "source": "Federal Register public inspection (PDF)",
+                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-pi-2026-26064",
+                  "kind": "public_inspection",
+                  "when": "2026-12-21",
+                  "until": null,
+                  "filedAt": "2026-12-18T14:00:00.000-05:00",
+                  "signedAt": null,
+                  "title": "Removal of Needs-Based Refugee Act Assistance from the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+                  "summary": "Social Security Administration",
+                  "url": "https://public-inspection.federalregister.gov/2026-26064.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
