@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-19T18:32:30.811Z",
+  "fetchedAt": "2026-12-20T18:33:56.117Z",
   "sources": {
     "senateFloor": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
     },
     "houseClerk": {
@@ -24,36 +24,36 @@
     "presidential": {
       "ok": true,
       "count": 9,
-      "since": "2026-12-05",
+      "since": "2026-12-06",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
       "count": 127,
-      "start": "2026-12-19",
-      "end": "2027-01-17",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-19",
-      "end": "2027-01-17",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-19",
-      "end": "2027-01-17",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-19",
-      "end": "2027-01-17",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
       "congress": 119,
       "calendarIds": 1,
       "skipped404": [],
@@ -62,18 +62,18 @@
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-19",
-      "end": "2027-01-17",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
     {
-      "id": "senate-floor-2026-12-18T10:00:00-05:00",
+      "id": "senate-floor-2026-12-19T09:00:00-05:00",
       "kind": "floor_session",
       "chamber": "Senate",
-      "when": "2026-12-18T10:00:00-05:00",
-      "until": "2026-12-18T23:15:00-05:00",
+      "when": "2026-12-19T09:00:00-05:00",
+      "until": "2026-12-20T04:24:00-05:00",
       "title": "Senate floor (recent)",
       "summary": "Has adjourned",
       "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
@@ -82,13 +82,26 @@
       "urgency": "recent"
     },
     {
+      "id": "senate-next-2026-12-21T10:00:00-05:00",
+      "kind": "floor_session",
+      "chamber": "Senate",
+      "when": "2026-12-21T10:00:00-05:00",
+      "until": null,
+      "title": "Senate next convenes",
+      "summary": "",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "source": "Senate.gov floor schedule XML",
+      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+      "urgency": "upcoming"
+    },
+    {
       "id": "house-next-2026-12-21T14:00:00.000Z",
       "kind": "floor_session",
       "chamber": "House",
       "when": "2026-12-21T14:00:00.000Z",
       "until": null,
       "title": "House next session",
-      "summary": "December 21st, 2026 at 9:00 AM",
+      "summary": "Tomorrow at 9:00 AM",
       "url": "https://clerk.house.gov/",
       "source": "Office of the Clerk, U.S. House",
       "sourceUrl": "https://clerk.house.gov/",

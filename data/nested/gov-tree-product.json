@@ -80,13 +80,13 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-19T18:32:44.427Z",
-      "asOf": "2026-12-19T18:32:30.811Z",
+      "enrichedAt": "2026-12-20T18:34:11.105Z",
+      "asOf": "2026-12-20T18:33:56.117Z",
       "nodesWithHeat": 102,
       "nodesWithDirectHeat": 54,
-      "rawEventCount": 300,
+      "rawEventCount": 301,
       "matched": {
-        "chamber": 42,
+        "chamber": 43,
         "presidential": 9,
         "publicInspection": 107,
         "commentDeadlines": 124,
@@ -100,7 +100,7 @@
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 1,
+          "count": 2,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -121,36 +121,36 @@
         "presidential": {
           "ok": true,
           "count": 9,
-          "since": "2026-12-05",
+          "since": "2026-12-06",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
           "count": 127,
-          "start": "2026-12-19",
-          "end": "2027-01-17",
+          "start": "2026-12-20",
+          "end": "2027-01-18",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-19",
-          "end": "2027-01-17",
+          "start": "2026-12-20",
+          "end": "2027-01-18",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-19",
-          "end": "2027-01-17",
+          "start": "2026-12-20",
+          "end": "2027-01-18",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-19",
-          "end": "2027-01-17",
+          "start": "2026-12-20",
+          "end": "2027-01-18",
           "congress": 119,
           "calendarIds": 1,
           "skipped404": [],
@@ -159,8 +159,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-19",
-          "end": "2027-01-17",
+          "start": "2026-12-20",
+          "end": "2027-01-18",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -297,8 +297,8 @@
       "note": "Product root: curated for the citizen map. Full Crosswalk nest preserved in gov-tree-full.json."
     },
     "heat": {
-      "asOf": "2026-12-19T18:32:30.811Z",
-      "count": 242,
+      "asOf": "2026-12-20T18:33:56.117Z",
+      "count": 243,
       "rolledUp": true,
       "events": [
         {
@@ -418,8 +418,8 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-19T18:32:30.811Z",
-          "count": 13,
+          "asOf": "2026-12-20T18:33:56.117Z",
+          "count": 14,
           "rolledUp": true,
           "events": [
             {
@@ -438,6 +438,21 @@
               "bill": null
             },
             {
+              "id": "senate-next-2026-12-21T10:00:00-05:00",
+              "kind": "floor_session",
+              "when": "2026-12-21T10:00:00-05:00",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Senate next convenes",
+              "summary": "Activity lower in this branch",
+              "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+              "source": "Senate.gov floor schedule XML",
+              "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
               "id": "house-next-2026-12-21T14:00:00.000Z",
               "kind": "floor_session",
               "when": "2026-12-21T14:00:00.000Z",
@@ -445,7 +460,7 @@
               "filedAt": null,
               "signedAt": null,
               "title": "House next session",
-              "summary": "December 21st, 2026 at 9:00 AM (from lower in the map)",
+              "summary": "Tomorrow at 9:00 AM (from lower in the map)",
               "url": "https://clerk.house.gov/",
               "source": "Office of the Clerk, U.S. House",
               "sourceUrl": "https://clerk.house.gov/",
@@ -483,10 +498,10 @@
               "bill": "S. 1759"
             },
             {
-              "id": "senate-floor-2026-12-18T10:00:00-05:00",
+              "id": "senate-floor-2026-12-19T09:00:00-05:00",
               "kind": "floor_session",
-              "when": "2026-12-18T10:00:00-05:00",
-              "until": "2026-12-18T23:15:00-05:00",
+              "when": "2026-12-19T09:00:00-05:00",
+              "until": "2026-12-20T04:24:00-05:00",
               "filedAt": null,
               "signedAt": null,
               "title": "Senate floor (recent)",
@@ -1076,8 +1091,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
-              "count": 13,
+              "asOf": "2026-12-20T18:33:56.117Z",
+              "count": 14,
               "rolledUp": true,
               "events": [
                 {
@@ -1096,6 +1111,21 @@
                   "bill": null
                 },
                 {
+                  "id": "senate-next-2026-12-21T10:00:00-05:00",
+                  "kind": "floor_session",
+                  "when": "2026-12-21T10:00:00-05:00",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Senate next convenes",
+                  "summary": "Activity lower in this branch",
+                  "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                  "source": "Senate.gov floor schedule XML",
+                  "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
                   "id": "house-next-2026-12-21T14:00:00.000Z",
                   "kind": "floor_session",
                   "when": "2026-12-21T14:00:00.000Z",
@@ -1103,7 +1133,7 @@
                   "filedAt": null,
                   "signedAt": null,
                   "title": "House next session",
-                  "summary": "December 21st, 2026 at 9:00 AM (from lower in the map)",
+                  "summary": "Tomorrow at 9:00 AM (from lower in the map)",
                   "url": "https://clerk.house.gov/",
                   "source": "Office of the Clerk, U.S. House",
                   "sourceUrl": "https://clerk.house.gov/",
@@ -1141,10 +1171,10 @@
                   "bill": "S. 1759"
                 },
                 {
-                  "id": "senate-floor-2026-12-18T10:00:00-05:00",
+                  "id": "senate-floor-2026-12-19T09:00:00-05:00",
                   "kind": "floor_session",
-                  "when": "2026-12-18T10:00:00-05:00",
-                  "until": "2026-12-18T23:15:00-05:00",
+                  "when": "2026-12-19T09:00:00-05:00",
+                  "until": "2026-12-20T04:24:00-05:00",
                   "filedAt": null,
                   "signedAt": null,
                   "title": "Senate floor (recent)",
@@ -1292,7 +1322,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -1319,7 +1349,7 @@
                       "filedAt": null,
                       "signedAt": null,
                       "title": "House next session",
-                      "summary": "December 21st, 2026 at 9:00 AM",
+                      "summary": "Tomorrow at 9:00 AM",
                       "url": "https://clerk.house.gov/",
                       "source": "Office of the Clerk, U.S. House",
                       "sourceUrl": "https://clerk.house.gov/",
@@ -1608,15 +1638,30 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
-                  "count": 1,
+                  "asOf": "2026-12-20T18:33:56.117Z",
+                  "count": 2,
                   "rolledUp": false,
                   "events": [
                     {
-                      "id": "senate-floor-2026-12-18T10:00:00-05:00",
+                      "id": "senate-next-2026-12-21T10:00:00-05:00",
                       "kind": "floor_session",
-                      "when": "2026-12-18T10:00:00-05:00",
-                      "until": "2026-12-18T23:15:00-05:00",
+                      "when": "2026-12-21T10:00:00-05:00",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Senate next convenes",
+                      "summary": "",
+                      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                      "source": "Senate.gov floor schedule XML",
+                      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "senate-floor-2026-12-19T09:00:00-05:00",
+                      "kind": "floor_session",
+                      "when": "2026-12-19T09:00:00-05:00",
+                      "until": "2026-12-20T04:24:00-05:00",
                       "filedAt": null,
                       "signedAt": null,
                       "title": "Senate floor (recent)",
@@ -2568,7 +2613,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-19T18:32:30.811Z",
+          "asOf": "2026-12-20T18:33:56.117Z",
           "count": 155,
           "rolledUp": true,
           "events": [
@@ -2689,7 +2734,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 9,
               "rolledUp": false,
               "events": [
@@ -3569,7 +3614,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 9,
               "rolledUp": true,
               "events": [
@@ -3716,7 +3761,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 9,
                   "rolledUp": true,
                   "events": [
@@ -3837,7 +3882,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 9,
                       "rolledUp": true,
                       "events": [
@@ -4664,7 +4709,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -4710,7 +4755,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": true,
                               "events": [
@@ -4756,7 +4801,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "asOf": "2026-12-20T18:33:56.117Z",
                                   "count": 1,
                                   "rolledUp": false,
                                   "events": [
@@ -5269,7 +5314,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 7,
                           "rolledUp": true,
                           "events": [
@@ -5390,7 +5435,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -5520,7 +5565,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 4,
                               "rolledUp": false,
                               "events": [
@@ -6163,7 +6208,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -6303,7 +6348,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6663,7 +6708,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 24,
               "rolledUp": true,
               "events": [
@@ -6784,7 +6829,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 24,
                   "rolledUp": true,
                   "events": [
@@ -6905,7 +6950,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 24,
                       "rolledUp": true,
                       "events": [
@@ -7026,7 +7071,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 24,
                           "rolledUp": true,
                           "events": [
@@ -7654,7 +7699,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": true,
                               "events": [
@@ -7735,7 +7780,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "asOf": "2026-12-20T18:33:56.117Z",
                                   "count": 1,
                                   "rolledUp": true,
                                   "events": [
@@ -7843,7 +7888,7 @@
                                       "usgm": null
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-19T18:32:30.811Z",
+                                      "asOf": "2026-12-20T18:33:56.117Z",
                                       "count": 1,
                                       "rolledUp": false,
                                       "events": [
@@ -7972,7 +8017,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 3,
                               "rolledUp": true,
                               "events": [
@@ -8100,7 +8145,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "asOf": "2026-12-20T18:33:56.117Z",
                                   "count": 3,
                                   "rolledUp": false,
                                   "events": [
@@ -8382,7 +8427,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 8,
                               "rolledUp": true,
                               "events": [
@@ -8533,7 +8578,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "asOf": "2026-12-20T18:33:56.117Z",
                                   "count": 8,
                                   "rolledUp": false,
                                   "events": [
@@ -8897,7 +8942,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
@@ -8988,7 +9033,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-19T18:32:30.811Z",
+                                  "asOf": "2026-12-20T18:33:56.117Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
@@ -9181,7 +9226,7 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-19T18:32:30.811Z",
+                                      "asOf": "2026-12-20T18:33:56.117Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
@@ -23591,7 +23636,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 10,
               "rolledUp": true,
               "events": [
@@ -23682,7 +23727,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 10,
                   "rolledUp": true,
                   "events": [
@@ -26318,7 +26363,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 10,
                       "rolledUp": false,
                       "events": [
@@ -26725,7 +26770,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 22,
               "rolledUp": false,
               "events": [
@@ -26817,7 +26862,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 18,
                   "rolledUp": true,
                   "events": [
@@ -26963,7 +27008,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -27314,7 +27359,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -27556,7 +27601,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28740,7 +28785,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 12,
                       "rolledUp": false,
                       "events": [
@@ -29177,7 +29222,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 7,
               "rolledUp": true,
               "events": [
@@ -29283,7 +29328,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 7,
                   "rolledUp": true,
                   "events": [
@@ -29389,7 +29434,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 7,
                       "rolledUp": true,
                       "events": [
@@ -30902,7 +30947,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 6,
                           "rolledUp": false,
                           "events": [
@@ -31050,7 +31095,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -31664,7 +31709,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -33413,7 +33458,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -33510,7 +33555,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -33571,7 +33616,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -35051,7 +35096,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -35515,7 +35560,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -35576,7 +35621,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -35637,7 +35682,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -36074,7 +36119,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -36242,7 +36287,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -39753,7 +39798,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -39859,7 +39904,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 5,
                   "rolledUp": true,
                   "events": [
@@ -39965,7 +40010,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 5,
                       "rolledUp": true,
                       "events": [
@@ -40071,7 +40116,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -40281,7 +40326,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40699,7 +40744,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 4,
                           "rolledUp": true,
                           "events": [
@@ -40812,7 +40857,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 3,
                               "rolledUp": false,
                               "events": [
@@ -41001,7 +41046,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -42103,7 +42148,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": true,
               "events": [
@@ -42175,7 +42220,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 1,
                   "rolledUp": true,
                   "events": [
@@ -42273,7 +42318,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 1,
                       "rolledUp": true,
                       "events": [
@@ -43147,7 +43192,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -43245,7 +43290,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-19T18:32:30.811Z",
+                              "asOf": "2026-12-20T18:33:56.117Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -44044,7 +44089,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 63,
               "rolledUp": true,
               "events": [
@@ -44165,7 +44210,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 63,
                   "rolledUp": true,
                   "events": [
@@ -44286,7 +44331,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 62,
                       "rolledUp": true,
                       "events": [
@@ -44677,7 +44722,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44759,7 +44804,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 5,
                           "rolledUp": false,
                           "events": [
@@ -44917,7 +44962,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -45020,7 +45065,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 4,
                           "rolledUp": false,
                           "events": [
@@ -45442,7 +45487,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -45654,7 +45699,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 47,
                           "rolledUp": false,
                           "events": [
@@ -46523,7 +46568,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-19T18:32:30.811Z",
+                          "asOf": "2026-12-20T18:33:56.117Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -46766,7 +46811,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-19T18:32:30.811Z",
+                      "asOf": "2026-12-20T18:33:56.117Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -48791,7 +48836,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-19T18:32:30.811Z",
+          "asOf": "2026-12-20T18:33:56.117Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -49400,7 +49445,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -50491,7 +50536,7 @@
           "note": "Product door: Crosswalk Independent Federal Agencies + major non-Cabinet agencies + government corporations shelf. Constitutionally many report through the Executive; shown separately for citizen clarity."
         },
         "heat": {
-          "asOf": "2026-12-19T18:32:30.811Z",
+          "asOf": "2026-12-20T18:33:56.117Z",
           "count": 73,
           "rolledUp": true,
           "events": [
@@ -51835,7 +51880,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 9,
               "rolledUp": false,
               "events": [
@@ -52871,7 +52916,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53199,7 +53244,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -53620,7 +53665,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -53757,7 +53802,7 @@
               "note": "Product shelf: GSE / government corporation entities lifted from Crosswalk Industry bucket."
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -54369,7 +54414,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
@@ -55453,7 +55498,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-19T18:32:30.811Z",
+                  "asOf": "2026-12-20T18:33:56.117Z",
                   "count": 4,
                   "rolledUp": false,
                   "events": [
@@ -58736,7 +58781,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -61877,7 +61922,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -62403,7 +62448,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 16,
               "rolledUp": false,
               "events": [
@@ -63989,7 +64034,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -64938,7 +64983,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -65233,7 +65278,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65463,7 +65508,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -65748,7 +65793,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -67398,7 +67443,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -67865,7 +67910,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 12,
               "rolledUp": false,
               "events": [
@@ -68424,7 +68469,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -68628,7 +68673,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-19T18:32:30.811Z",
+              "asOf": "2026-12-20T18:33:56.117Z",
               "count": 2,
               "rolledUp": false,
               "events": [
