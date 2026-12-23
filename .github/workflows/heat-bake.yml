@@ -98,6 +98,16 @@ jobs:
               echo "GovDash Heat bake · FAIL"
               echo
               echo "Fetch failed. No enrich, no commit."
+              echo
+              node -e '
+                const fs = require("fs");
+                let pack;
+                try { pack = JSON.parse(fs.readFileSync("data/raw/heat/events-raw.json", "utf8")); }
+                catch { console.log("Failed sources: unknown (events-raw.json was not written)."); process.exit(0); }
+                const failed = Object.entries(pack.sources || {}).filter(([, s]) => s && s.ok === false);
+                console.log(failed.length ? "Failed sources:" : "Failed sources: none recorded.");
+                for (const [k, s] of failed) console.log(`  - ${k}: ${s.error || "failed"}`);
+              ' || true
             elif [ "${{ steps.enrich.outcome }}" != "success" ]; then
               echo "GovDash Heat bake · FAIL"
               echo
