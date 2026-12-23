@@ -1047,6 +1047,19 @@ async function main() {
       `Senate hearings: kept ${s.count} events from ${s.keptFrom}. Senate.gov refused a new download.`
     );
   }
+  if (
+    keepLastGood(
+      pack,
+      previous,
+      "houseClerk",
+      (e) => e?.kind === "floor_session" && e?.chamber === "House"
+    )
+  ) {
+    const s = pack.sources.houseClerk;
+    console.warn(
+      `House clerk: kept ${s.count} events from ${s.keptFrom}. clerk.house.gov did not answer.`
+    );
+  }
 
   await writeFile(EVENTS_PATH, JSON.stringify(pack, null, 2));
   console.log(
