@@ -41,11 +41,11 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-23T20:00:01.384Z",
-      "asOf": "2026-12-23T19:59:34.231Z",
+      "enrichedAt": "2026-12-24T20:00:43.869Z",
+      "asOf": "2026-12-24T20:00:21.802Z",
       "nodesWithHeat": 0,
       "nodesWithDirectHeat": 0,
-      "rawEventCount": 307,
+      "rawEventCount": 310,
       "matched": {
         "chamber": 0,
         "presidential": 0,
@@ -56,12 +56,12 @@
         "scotus": 0
       },
       "unmatchedPublicInspection": 138,
-      "unmatchedCommentDeadlines": 143,
+      "unmatchedCommentDeadlines": 147,
       "unmatchedSunshine": 0,
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 1,
+          "count": 2,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -81,47 +81,47 @@
         },
         "presidential": {
           "ok": true,
-          "count": 7,
-          "since": "2026-12-09",
+          "count": 5,
+          "since": "2026-12-10",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 143,
-          "start": "2026-12-23",
-          "end": "2027-01-21",
+          "count": 147,
+          "start": "2026-12-24",
+          "end": "2027-01-22",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-23",
-          "end": "2027-01-21",
+          "start": "2026-12-24",
+          "end": "2027-01-22",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-23",
-          "end": "2027-01-21",
+          "start": "2026-12-24",
+          "end": "2027-01-22",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-23",
-          "end": "2027-01-21",
+          "start": "2026-12-24",
+          "end": "2027-01-22",
           "congress": 119,
-          "calendarIds": 1,
+          "calendarIds": 0,
           "skipped404": [],
           "url": "https://api.congress.gov/v3/committee-meeting/119/house"
         },
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-23",
-          "end": "2027-01-21",
+          "start": "2026-12-24",
+          "end": "2027-01-22",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },

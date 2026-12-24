@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-23T19:59:34.231Z",
+  "fetchedAt": "2026-12-24T20:00:21.802Z",
   "sources": {
     "senateFloor": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
     },
     "houseClerk": {
@@ -23,56 +23,69 @@
     },
     "presidential": {
       "ok": true,
-      "count": 7,
-      "since": "2026-12-09",
+      "count": 5,
+      "since": "2026-12-10",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
-      "count": 143,
-      "start": "2026-12-23",
-      "end": "2027-01-21",
+      "count": 147,
+      "start": "2026-12-24",
+      "end": "2027-01-22",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-23",
-      "end": "2027-01-21",
+      "start": "2026-12-24",
+      "end": "2027-01-22",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-23",
-      "end": "2027-01-21",
+      "start": "2026-12-24",
+      "end": "2027-01-22",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-23",
-      "end": "2027-01-21",
+      "start": "2026-12-24",
+      "end": "2027-01-22",
       "congress": 119,
-      "calendarIds": 1,
+      "calendarIds": 0,
       "skipped404": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house"
     },
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-23",
-      "end": "2027-01-21",
+      "start": "2026-12-24",
+      "end": "2027-01-22",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
     {
-      "id": "senate-next-2026-12-24T07:00:00-05:00",
+      "id": "senate-floor-2026-12-24T07:00:01-05:00",
       "kind": "floor_session",
       "chamber": "Senate",
-      "when": "2026-12-24T07:00:00-05:00",
+      "when": "2026-12-24T07:00:01-05:00",
+      "until": "2026-12-24T07:00:25-05:00",
+      "title": "Senate floor (recent)",
+      "summary": "Has adjourned",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "source": "Senate.gov floor schedule XML",
+      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+      "urgency": "recent"
+    },
+    {
+      "id": "senate-next-2026-12-28T13:00:00-05:00",
+      "kind": "floor_session",
+      "chamber": "Senate",
+      "when": "2026-12-28T13:00:00-05:00",
       "until": null,
       "title": "Senate next convenes",
       "summary": "",
@@ -82,13 +95,13 @@
       "urgency": "upcoming"
     },
     {
-      "id": "house-next-2026-12-24T16:00:00.000Z",
+      "id": "house-next-2026-12-28T15:30:00.000Z",
       "kind": "floor_session",
       "chamber": "House",
-      "when": "2026-12-24T16:00:00.000Z",
+      "when": "2026-12-28T15:30:00.000Z",
       "until": null,
       "title": "House next session",
-      "summary": "Tomorrow at 11:00 AM",
+      "summary": "December 28th, 2026 at 10:30 AM",
       "url": "https://clerk.house.gov/",
       "source": "Office of the Clerk, U.S. House",
       "sourceUrl": "https://clerk.house.gov/",
@@ -3143,22 +3156,6 @@
       "documentType": "Presidential Document"
     },
     {
-      "id": "fr-pres-2026-25042",
-      "kind": "presidential_doc",
-      "when": "2026-12-09",
-      "until": null,
-      "signedAt": null,
-      "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
-      "summary": "Presidential Document",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25042.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25042.pdf",
-      "source": "Federal Register presidential documents (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/presidential-documents",
-      "urgency": "recent",
-      "documentType": "Presidential Document"
-    },
-    {
       "id": "fr-pres-2026-25681",
       "kind": "presidential_doc",
       "when": "2026-12-16",
@@ -3175,20 +3172,119 @@
       "documentType": "Presidential Document"
     },
     {
-      "id": "fr-pres-2026-25041",
-      "kind": "presidential_doc",
-      "when": "2026-12-09",
-      "until": null,
-      "signedAt": null,
-      "title": "National Pearl Harbor Remembrance Day, 2026",
-      "summary": "Presidential Document",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25041.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25041.pdf",
-      "source": "Federal Register presidential documents (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/presidential-documents",
-      "urgency": "recent",
-      "documentType": "Presidential Document"
+      "id": "fr-comment-2026-26227",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+      "summary": "Environmental Protection Agency",
+      "url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26227.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26227",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26223",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+      "summary": "Environmental Protection Agency",
+      "url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-8086-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26223.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26223",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26221",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+      "summary": "Environmental Protection Agency",
+      "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2022-0979-0006",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26221.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26221",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26218",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+      "summary": "Environmental Protection Agency",
+      "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-4456-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26218.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26218",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26215",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+      "summary": "Environmental Protection Agency",
+      "url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-10726-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26215.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26215",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26176",
+      "kind": "comment_deadline",
+      "when": "2027-01-22",
+      "until": "2027-01-22",
+      "title": "Premium Tax Credit; Correction",
+      "summary": "Treasury Department, Internal Revenue Service",
+      "url": "http://www.regulations.gov/commenton/IRS-2026-1420-0059",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26176.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "documentNumber": "2026-26176",
+      "documentType": "Proposed Rule"
     },
     {
       "id": "fr-comment-2026-26037",
@@ -4916,25 +5012,6 @@
       "documentType": "Proposed Rule"
     },
     {
-      "id": "fr-comment-2026-23830",
-      "kind": "comment_deadline",
-      "when": "2026-12-23",
-      "until": "2026-12-23",
-      "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
-      "summary": "Federal Communications Commission",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23830.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23830.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Communications Commission"
-      ],
-      "documentNumber": "2026-23830",
-      "documentType": "Proposed Rule"
-    },
-    {
       "id": "fr-comment-2026-23824",
       "kind": "comment_deadline",
       "when": "2027-01-07",
@@ -4971,25 +5048,6 @@
         "Federal Communications Commission"
       ],
       "documentNumber": "2026-23812",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-23762",
-      "kind": "comment_deadline",
-      "when": "2026-12-23",
-      "until": "2026-12-23",
-      "title": "Regulations Implementing the Privacy Act",
-      "summary": "Occupational Safety and Health Review Commission",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23762.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23762.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Occupational Safety and Health Review Commission"
-      ],
-      "documentNumber": "2026-23762",
       "documentType": "Proposed Rule"
     },
     {
