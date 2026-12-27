@@ -80,28 +80,31 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-26T18:56:04.210Z",
-      "asOf": "2026-12-26T18:55:51.558Z",
+      "enrichedAt": "2026-12-27T18:56:02.884Z",
+      "asOf": "2026-12-27T18:55:46.316Z",
       "nodesWithHeat": 102,
       "nodesWithDirectHeat": 56,
-      "rawEventCount": 307,
+      "rawEventCount": 318,
       "matched": {
         "chamber": 18,
         "presidential": 5,
         "publicInspection": 127,
-        "commentDeadlines": 140,
+        "commentDeadlines": 150,
         "sunshine": 0,
         "hearings": 0,
         "scotus": 1
       },
       "unmatchedPublicInspection": 11,
-      "unmatchedCommentDeadlines": 5,
+      "unmatchedCommentDeadlines": 6,
       "unmatchedSunshine": 0,
       "sources": {
         "senateFloor": {
           "ok": true,
           "count": 1,
-          "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
+          "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+          "stale": true,
+          "keptFrom": "2026-12-26T18:55:51.558Z",
+          "error": "https://www.senate.gov/legislative/schedule/floor_schedule.xml → HTTP 403"
         },
         "houseClerk": {
           "ok": true,
@@ -121,36 +124,36 @@
         "presidential": {
           "ok": true,
           "count": 5,
-          "since": "2026-12-12",
+          "since": "2026-12-13",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 145,
-          "start": "2026-12-26",
-          "end": "2027-01-24",
+          "count": 156,
+          "start": "2026-12-27",
+          "end": "2027-01-25",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-26",
-          "end": "2027-01-24",
+          "start": "2026-12-27",
+          "end": "2027-01-25",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-26",
-          "end": "2027-01-24",
+          "start": "2026-12-27",
+          "end": "2027-01-25",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-26",
-          "end": "2027-01-24",
+          "start": "2026-12-27",
+          "end": "2027-01-25",
           "congress": 119,
           "calendarIds": 0,
           "skipped404": [],
@@ -159,8 +162,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-26",
-          "end": "2027-01-24",
+          "start": "2026-12-27",
+          "end": "2027-01-25",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -297,95 +300,95 @@
       "note": "Product root: curated for the citizen map. Full Crosswalk nest preserved in gov-tree-full.json."
     },
     "heat": {
-      "asOf": "2026-12-26T18:55:51.558Z",
-      "count": 237,
+      "asOf": "2026-12-27T18:55:46.316Z",
+      "count": 245,
       "rolledUp": true,
       "events": [
         {
-          "id": "fr-comment-2026-26176",
+          "id": "fr-comment-2026-23936",
           "kind": "comment_deadline",
-          "when": "2027-01-22",
-          "until": "2027-01-22",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Premium Tax Credit; Correction",
-          "summary": "Treasury Department, Internal Revenue Service (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/IRS-2026-1420-0059",
+          "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+          "summary": "Labor Department, Employee Benefits Security Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-26227",
+          "id": "fr-comment-2026-23969",
           "kind": "comment_deadline",
-          "when": "2027-01-22",
-          "until": "2027-01-22",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
-          "summary": "Environmental Protection Agency (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
+          "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+          "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-26223",
+          "id": "fr-comment-2026-23968",
           "kind": "comment_deadline",
-          "when": "2027-01-22",
-          "until": "2027-01-22",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
-          "summary": "Environmental Protection Agency (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-8086-0001",
+          "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+          "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-26221",
+          "id": "fr-comment-2026-25142",
           "kind": "comment_deadline",
-          "when": "2027-01-22",
-          "until": "2027-01-22",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
-          "summary": "Environmental Protection Agency (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2022-0979-0006",
+          "title": "Airworthiness Directives; Airbus SAS Airplanes",
+          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-26218",
+          "id": "fr-comment-2026-24968",
           "kind": "comment_deadline",
-          "when": "2027-01-22",
-          "until": "2027-01-22",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
-          "summary": "Environmental Protection Agency (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-4456-0001",
+          "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
           "bill": null
         },
         {
-          "id": "fr-comment-2026-26037",
+          "id": "fr-comment-2026-24948",
           "kind": "comment_deadline",
-          "when": "2027-01-21",
-          "until": "2027-01-21",
+          "when": "2027-01-25",
+          "until": "2027-01-25",
           "filedAt": null,
           "signedAt": null,
-          "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
-          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-          "url": "http://www.regulations.gov/commenton/FRA-2026-3335-0001",
+          "title": "Airworthiness Directives; Pratt & Whitney Engines",
+          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+          "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
           "source": "Federal Register proposed rule (comments close)",
           "sourceUrl": "https://www.federalregister.gov/",
           "urgency": "upcoming",
@@ -418,7 +421,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-26T18:55:51.558Z",
+          "asOf": "2026-12-27T18:55:46.316Z",
           "count": 13,
           "rolledUp": true,
           "events": [
@@ -445,7 +448,7 @@
               "filedAt": null,
               "signedAt": null,
               "title": "House next session",
-              "summary": "December 28th, 2026 at 10:30 AM (from lower in the map)",
+              "summary": "Tomorrow at 10:30 AM (from lower in the map)",
               "url": "https://clerk.house.gov/",
               "source": "Office of the Clerk, U.S. House",
               "sourceUrl": "https://clerk.house.gov/",
@@ -1076,7 +1079,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 13,
               "rolledUp": true,
               "events": [
@@ -1103,7 +1106,7 @@
                   "filedAt": null,
                   "signedAt": null,
                   "title": "House next session",
-                  "summary": "December 28th, 2026 at 10:30 AM (from lower in the map)",
+                  "summary": "Tomorrow at 10:30 AM (from lower in the map)",
                   "url": "https://clerk.house.gov/",
                   "source": "Office of the Clerk, U.S. House",
                   "sourceUrl": "https://clerk.house.gov/",
@@ -1292,7 +1295,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -1304,7 +1307,7 @@
                       "filedAt": null,
                       "signedAt": null,
                       "title": "House next session",
-                      "summary": "December 28th, 2026 at 10:30 AM",
+                      "summary": "Tomorrow at 10:30 AM",
                       "url": "https://clerk.house.gov/",
                       "source": "Office of the Clerk, U.S. House",
                       "sourceUrl": "https://clerk.house.gov/",
@@ -1608,7 +1611,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 1,
                   "rolledUp": false,
                   "events": [
@@ -2568,95 +2571,95 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-26T18:55:51.558Z",
-          "count": 149,
+          "asOf": "2026-12-27T18:55:46.316Z",
+          "count": 156,
           "rolledUp": true,
           "events": [
             {
-              "id": "fr-comment-2026-26176",
+              "id": "fr-comment-2026-23936",
               "kind": "comment_deadline",
-              "when": "2027-01-22",
-              "until": "2027-01-22",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
               "filedAt": null,
               "signedAt": null,
-              "title": "Premium Tax Credit; Correction",
-              "summary": "Treasury Department, Internal Revenue Service (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/IRS-2026-1420-0059",
+              "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+              "summary": "Labor Department, Employee Benefits Security Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
             },
             {
-              "id": "fr-comment-2026-26037",
+              "id": "fr-comment-2026-23969",
               "kind": "comment_deadline",
-              "when": "2027-01-21",
-              "until": "2027-01-21",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
               "filedAt": null,
               "signedAt": null,
-              "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
-              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FRA-2026-3335-0001",
+              "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+              "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
             },
             {
-              "id": "fr-comment-2026-26027",
+              "id": "fr-comment-2026-23968",
               "kind": "comment_deadline",
-              "when": "2027-01-21",
-              "until": "2027-01-21",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
               "filedAt": null,
               "signedAt": null,
-              "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
-              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FRA-2026-3341-0001",
+              "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+              "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
               "bill": null
             },
             {
-              "id": "fr-comment-2026-26026",
+              "id": "fr-comment-2026-25142",
               "kind": "comment_deadline",
-              "when": "2027-01-21",
-              "until": "2027-01-21",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
-              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FRA-2026-3340-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-26025",
-              "kind": "comment_deadline",
-              "when": "2027-01-21",
-              "until": "2027-01-21",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
-              "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FRA-2026-3339-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-24753",
-              "kind": "comment_deadline",
-              "when": "2027-01-21",
-              "until": "2027-01-21",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
               "filedAt": null,
               "signedAt": null,
               "title": "Airworthiness Directives; Airbus SAS Airplanes",
               "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/FAA-2026-15293-0001",
+              "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-24968",
+              "kind": "comment_deadline",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-24948",
+              "kind": "comment_deadline",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Airworthiness Directives; Pratt & Whitney Engines",
+              "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+              "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
@@ -2689,7 +2692,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -2810,7 +2813,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 1,
                   "rolledUp": true,
                   "events": [
@@ -3217,7 +3220,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -3552,7 +3555,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 4,
               "rolledUp": true,
               "events": [
@@ -3669,7 +3672,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 4,
                   "rolledUp": true,
                   "events": [
@@ -3760,7 +3763,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 4,
                       "rolledUp": true,
                       "events": [
@@ -5099,7 +5102,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 3,
                           "rolledUp": true,
                           "events": [
@@ -5175,7 +5178,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -5290,7 +5293,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -5574,7 +5577,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -5802,7 +5805,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -6388,7 +6391,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 18,
               "rolledUp": true,
               "events": [
@@ -6509,7 +6512,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 18,
                   "rolledUp": true,
                   "events": [
@@ -6630,7 +6633,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 18,
                       "rolledUp": true,
                       "events": [
@@ -6751,7 +6754,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 18,
                           "rolledUp": true,
                           "events": [
@@ -7634,7 +7637,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 1,
                               "rolledUp": true,
                               "events": [
@@ -7732,7 +7735,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-26T18:55:51.558Z",
+                                  "asOf": "2026-12-27T18:55:46.316Z",
                                   "count": 1,
                                   "rolledUp": false,
                                   "events": [
@@ -7984,7 +7987,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 5,
                               "rolledUp": true,
                               "events": [
@@ -8135,7 +8138,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-26T18:55:51.558Z",
+                                  "asOf": "2026-12-27T18:55:46.316Z",
                                   "count": 5,
                                   "rolledUp": false,
                                   "events": [
@@ -8454,7 +8457,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 12,
                               "rolledUp": true,
                               "events": [
@@ -8545,7 +8548,7 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-26T18:55:51.558Z",
+                                  "asOf": "2026-12-27T18:55:46.316Z",
                                   "count": 12,
                                   "rolledUp": true,
                                   "events": [
@@ -8738,7 +8741,7 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-26T18:55:51.558Z",
+                                      "asOf": "2026-12-27T18:55:46.316Z",
                                       "count": 12,
                                       "rolledUp": false,
                                       "events": [
@@ -23148,7 +23151,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 4,
               "rolledUp": true,
               "events": [
@@ -23239,7 +23242,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 4,
                   "rolledUp": true,
                   "events": [
@@ -25875,7 +25878,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 4,
                       "rolledUp": false,
                       "events": [
@@ -26192,7 +26195,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 24,
               "rolledUp": false,
               "events": [
@@ -26269,7 +26272,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 21,
                   "rolledUp": true,
                   "events": [
@@ -26415,7 +26418,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -26781,7 +26784,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 7,
                       "rolledUp": false,
                       "events": [
@@ -27083,7 +27086,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -28131,7 +28134,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -28303,7 +28306,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 8,
                       "rolledUp": false,
                       "events": [
@@ -28680,7 +28683,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 8,
               "rolledUp": true,
               "events": [
@@ -28801,7 +28804,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 8,
                   "rolledUp": true,
                   "events": [
@@ -28922,7 +28925,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 8,
                       "rolledUp": true,
                       "events": [
@@ -30267,7 +30270,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -30434,7 +30437,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -30507,7 +30510,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -30610,7 +30613,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -30918,7 +30921,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -32973,7 +32976,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 2,
               "rolledUp": true,
               "events": [
@@ -33070,7 +33073,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 2,
                   "rolledUp": true,
                   "events": [
@@ -33131,7 +33134,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 2,
                       "rolledUp": true,
                       "events": [
@@ -33192,7 +33195,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -33238,7 +33241,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -34653,7 +34656,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -35102,10 +35105,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
-              "count": 7,
+              "asOf": "2026-12-27T18:55:46.316Z",
+              "count": 8,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-23936",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+                  "summary": "Labor Department, Employee Benefits Security Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-23465",
                   "kind": "comment_deadline",
@@ -35180,21 +35198,6 @@
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-26334",
-                  "kind": "public_inspection",
-                  "when": "2026-12-28",
-                  "until": null,
-                  "filedAt": "2026-12-23T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Allocation of Assets in Single-Employer Plans: Valuation of Benefits and Assets; Expected Retirement Age; Missing Participants Mortality Assumption",
-                  "summary": "Pension Benefit Guaranty Corporation (from lower in the map)",
-                  "url": "https://public-inspection.federalregister.gov/2026-26334.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
                 }
               ]
             },
@@ -35223,10 +35226,25 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
-                  "count": 7,
+                  "asOf": "2026-12-27T18:55:46.316Z",
+                  "count": 8,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-23936",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+                      "summary": "Labor Department, Employee Benefits Security Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-23465",
                       "kind": "comment_deadline",
@@ -35301,21 +35319,6 @@
                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "fr-pi-2026-26334",
-                      "kind": "public_inspection",
-                      "when": "2026-12-28",
-                      "until": null,
-                      "filedAt": "2026-12-23T08:45:00.000-05:00",
-                      "signedAt": null,
-                      "title": "Allocation of Assets in Single-Employer Plans: Valuation of Benefits and Assets; Expected Retirement Age; Missing Participants Mortality Assumption",
-                      "summary": "Pension Benefit Guaranty Corporation (from lower in the map)",
-                      "url": "https://public-inspection.federalregister.gov/2026-26334.pdf",
-                      "source": "Federal Register public inspection (PDF)",
-                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -35344,10 +35347,25 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
-                      "count": 7,
+                      "asOf": "2026-12-27T18:55:46.316Z",
+                      "count": 8,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-23936",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+                          "summary": "Labor Department, Employee Benefits Security Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-23465",
                           "kind": "comment_deadline",
@@ -35418,21 +35436,6 @@
                           "title": "Respiratory Protection Standard: Additional Controlled Negative Pressure REDON Fit Testing Protocol",
                           "summary": "Occupational Safety and Health Administration (from lower in the map)",
                           "url": "https://public-inspection.federalregister.gov/2026-26294.pdf",
-                          "source": "Federal Register public inspection (PDF)",
-                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-pi-2026-26334",
-                          "kind": "public_inspection",
-                          "when": "2026-12-28",
-                          "until": null,
-                          "filedAt": "2026-12-23T08:45:00.000-05:00",
-                          "signedAt": null,
-                          "title": "Allocation of Assets in Single-Employer Plans: Valuation of Benefits and Assets; Expected Retirement Age; Missing Participants Mortality Assumption",
-                          "summary": "Pension Benefit Guaranty Corporation (from lower in the map)",
-                          "url": "https://public-inspection.federalregister.gov/2026-26334.pdf",
                           "source": "Federal Register public inspection (PDF)",
                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                           "urgency": "upcoming",
@@ -35737,10 +35740,25 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
-                          "count": 1,
+                          "asOf": "2026-12-27T18:55:46.316Z",
+                          "count": 2,
                           "rolledUp": false,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-23936",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+                              "summary": "Labor Department, Employee Benefits Security Administration",
+                              "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-23465",
                               "kind": "comment_deadline",
@@ -35862,7 +35880,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -36045,7 +36063,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -36368,7 +36386,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -37263,7 +37281,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -39613,10 +39631,40 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
-              "count": 7,
+              "asOf": "2026-12-27T18:55:46.316Z",
+              "count": 9,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-23969",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+                  "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-23968",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+                  "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-23711",
                   "kind": "comment_deadline",
@@ -39676,36 +39724,6 @@
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-26301",
-                  "kind": "public_inspection",
-                  "when": "2026-12-28",
-                  "until": null,
-                  "filedAt": "2026-12-23T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Environmental Impact Statements; Availability, etc.: Yuma Field Office, California Desert Conservation Area (Including the Imperial Sand Dunes Recreation Area) for the Proposed Ironwood Transmission Line, Yuma County, AZ and Imperial County, CA",
-                  "summary": "Land Management Bureau (from lower in the map)",
-                  "url": "https://public-inspection.federalregister.gov/2026-26301.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-26303",
-                  "kind": "public_inspection",
-                  "when": "2026-12-28",
-                  "until": null,
-                  "filedAt": "2026-12-23T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Oil Shale Management",
-                  "summary": "Land Management Bureau (from lower in the map)",
-                  "url": "https://public-inspection.federalregister.gov/2026-26303.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
                 }
               ]
             },
@@ -39734,10 +39752,40 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
-                  "count": 7,
+                  "asOf": "2026-12-27T18:55:46.316Z",
+                  "count": 9,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-23969",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+                      "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-23968",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+                      "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-23711",
                       "kind": "comment_deadline",
@@ -39797,36 +39845,6 @@
                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "fr-pi-2026-26301",
-                      "kind": "public_inspection",
-                      "when": "2026-12-28",
-                      "until": null,
-                      "filedAt": "2026-12-23T08:45:00.000-05:00",
-                      "signedAt": null,
-                      "title": "Environmental Impact Statements; Availability, etc.: Yuma Field Office, California Desert Conservation Area (Including the Imperial Sand Dunes Recreation Area) for the Proposed Ironwood Transmission Line, Yuma County, AZ and Imperial County, CA",
-                      "summary": "Land Management Bureau (from lower in the map)",
-                      "url": "https://public-inspection.federalregister.gov/2026-26301.pdf",
-                      "source": "Federal Register public inspection (PDF)",
-                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-pi-2026-26303",
-                      "kind": "public_inspection",
-                      "when": "2026-12-28",
-                      "until": null,
-                      "filedAt": "2026-12-23T08:45:00.000-05:00",
-                      "signedAt": null,
-                      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Oil Shale Management",
-                      "summary": "Land Management Bureau (from lower in the map)",
-                      "url": "https://public-inspection.federalregister.gov/2026-26303.pdf",
-                      "source": "Federal Register public inspection (PDF)",
-                      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -39855,10 +39873,40 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
-                      "count": 7,
+                      "asOf": "2026-12-27T18:55:46.316Z",
+                      "count": 9,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-23969",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+                          "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-23968",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+                          "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-23711",
                           "kind": "comment_deadline",
@@ -39918,36 +39966,6 @@
                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                           "urgency": "upcoming",
                           "bill": null
-                        },
-                        {
-                          "id": "fr-pi-2026-26301",
-                          "kind": "public_inspection",
-                          "when": "2026-12-28",
-                          "until": null,
-                          "filedAt": "2026-12-23T08:45:00.000-05:00",
-                          "signedAt": null,
-                          "title": "Environmental Impact Statements; Availability, etc.: Yuma Field Office, California Desert Conservation Area (Including the Imperial Sand Dunes Recreation Area) for the Proposed Ironwood Transmission Line, Yuma County, AZ and Imperial County, CA",
-                          "summary": "Land Management Bureau (from lower in the map)",
-                          "url": "https://public-inspection.federalregister.gov/2026-26301.pdf",
-                          "source": "Federal Register public inspection (PDF)",
-                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-pi-2026-26303",
-                          "kind": "public_inspection",
-                          "when": "2026-12-28",
-                          "until": null,
-                          "filedAt": "2026-12-23T08:45:00.000-05:00",
-                          "signedAt": null,
-                          "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Oil Shale Management",
-                          "summary": "Land Management Bureau (from lower in the map)",
-                          "url": "https://public-inspection.federalregister.gov/2026-26303.pdf",
-                          "source": "Federal Register public inspection (PDF)",
-                          "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                          "urgency": "upcoming",
-                          "bill": null
                         }
                       ]
                     },
@@ -39976,10 +39994,40 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
-                          "count": 2,
+                          "asOf": "2026-12-27T18:55:46.316Z",
+                          "count": 4,
                           "rolledUp": true,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-23969",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+                              "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                              "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-23968",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+                              "summary": "Interior Department, Fish and Wildlife Service (from lower in the map)",
+                              "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-23711",
                               "kind": "comment_deadline",
@@ -40201,10 +40249,40 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
-                              "count": 2,
+                              "asOf": "2026-12-27T18:55:46.316Z",
+                              "count": 4,
                               "rolledUp": false,
                               "events": [
+                                {
+                                  "id": "fr-comment-2026-23969",
+                                  "kind": "comment_deadline",
+                                  "when": "2027-01-25",
+                                  "until": "2027-01-25",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+                                  "summary": "Interior Department, Fish and Wildlife Service",
+                                  "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
+                                {
+                                  "id": "fr-comment-2026-23968",
+                                  "kind": "comment_deadline",
+                                  "when": "2027-01-25",
+                                  "until": "2027-01-25",
+                                  "filedAt": null,
+                                  "signedAt": null,
+                                  "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+                                  "summary": "Interior Department, Fish and Wildlife Service",
+                                  "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+                                  "source": "Federal Register proposed rule (comments close)",
+                                  "sourceUrl": "https://www.federalregister.gov/",
+                                  "urgency": "upcoming",
+                                  "bill": null
+                                },
                                 {
                                   "id": "fr-comment-2026-23711",
                                   "kind": "comment_deadline",
@@ -40634,7 +40712,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 5,
                           "rolledUp": true,
                           "events": [
@@ -40747,7 +40825,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 5,
                               "rolledUp": false,
                               "events": [
@@ -42047,7 +42125,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -42179,7 +42257,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 5,
                   "rolledUp": true,
                   "events": [
@@ -42337,7 +42415,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 5,
                       "rolledUp": true,
                       "events": [
@@ -43271,7 +43349,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 2,
                           "rolledUp": true,
                           "events": [
@@ -43384,7 +43462,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-26T18:55:51.558Z",
+                              "asOf": "2026-12-27T18:55:46.316Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -43815,7 +43893,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -44249,10 +44327,70 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
-              "count": 64,
+              "asOf": "2026-12-27T18:55:46.316Z",
+              "count": 68,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "fr-comment-2026-25142",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24968",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24948",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; Pratt & Whitney Engines",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-24917",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                  "url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-26037",
                   "kind": "comment_deadline",
@@ -44278,66 +44416,6 @@
                   "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
                   "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
                   "url": "http://www.regulations.gov/commenton/FRA-2026-3341-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-26026",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-21",
-                  "until": "2027-01-21",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
-                  "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FRA-2026-3340-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-26025",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-21",
-                  "until": "2027-01-21",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
-                  "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FRA-2026-3339-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24753",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-21",
-                  "until": "2027-01-21",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Airworthiness Directives; Airbus SAS Airplanes",
-                  "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/FAA-2026-15293-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-25324",
-                  "kind": "comment_deadline",
-                  "when": "2027-01-19",
-                  "until": "2027-01-19",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
-                  "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7651",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -44370,10 +44448,70 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
-                  "count": 64,
+                  "asOf": "2026-12-27T18:55:46.316Z",
+                  "count": 68,
                   "rolledUp": true,
                   "events": [
+                    {
+                      "id": "fr-comment-2026-25142",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24968",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24948",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; Pratt & Whitney Engines",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "fr-comment-2026-24917",
+                      "kind": "comment_deadline",
+                      "when": "2027-01-25",
+                      "until": "2027-01-25",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                      "url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+                      "source": "Federal Register proposed rule (comments close)",
+                      "sourceUrl": "https://www.federalregister.gov/",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
                     {
                       "id": "fr-comment-2026-26037",
                       "kind": "comment_deadline",
@@ -44399,66 +44537,6 @@
                       "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
                       "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
                       "url": "http://www.regulations.gov/commenton/FRA-2026-3341-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-26026",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-21",
-                      "until": "2027-01-21",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
-                      "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FRA-2026-3340-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-26025",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-21",
-                      "until": "2027-01-21",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
-                      "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FRA-2026-3339-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24753",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-21",
-                      "until": "2027-01-21",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Airworthiness Directives; Airbus SAS Airplanes",
-                      "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/FAA-2026-15293-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-25324",
-                      "kind": "comment_deadline",
-                      "when": "2027-01-19",
-                      "until": "2027-01-19",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
-                      "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7651",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -44491,10 +44569,70 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
-                      "count": 62,
+                      "asOf": "2026-12-27T18:55:46.316Z",
+                      "count": 66,
                       "rolledUp": true,
                       "events": [
+                        {
+                          "id": "fr-comment-2026-25142",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-24968",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-24948",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Airworthiness Directives; Pratt & Whitney Engines",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
+                        {
+                          "id": "fr-comment-2026-24917",
+                          "kind": "comment_deadline",
+                          "when": "2027-01-25",
+                          "until": "2027-01-25",
+                          "filedAt": null,
+                          "signedAt": null,
+                          "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
+                          "url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+                          "source": "Federal Register proposed rule (comments close)",
+                          "sourceUrl": "https://www.federalregister.gov/",
+                          "urgency": "upcoming",
+                          "bill": null
+                        },
                         {
                           "id": "fr-comment-2026-26037",
                           "kind": "comment_deadline",
@@ -44520,66 +44658,6 @@
                           "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
                           "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
                           "url": "http://www.regulations.gov/commenton/FRA-2026-3341-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-26026",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-21",
-                          "until": "2027-01-21",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
-                          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FRA-2026-3340-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-26025",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-21",
-                          "until": "2027-01-21",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
-                          "summary": "Transportation Department, Federal Railroad Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FRA-2026-3339-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24753",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-21",
-                          "until": "2027-01-21",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Airworthiness Directives; Airbus SAS Airplanes",
-                          "summary": "Transportation Department, Federal Aviation Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/FAA-2026-15293-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-25324",
-                          "kind": "comment_deadline",
-                          "when": "2027-01-19",
-                          "until": "2027-01-19",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
-                          "summary": "Transportation Department, Pipeline and Hazardous Materials Safety Administration (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7651",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -44882,7 +44960,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44964,7 +45042,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -45062,7 +45140,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 9,
                           "rolledUp": false,
                           "events": [
@@ -45641,7 +45719,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 4,
                           "rolledUp": false,
                           "events": [
@@ -45868,10 +45946,70 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
-                          "count": 45,
+                          "asOf": "2026-12-27T18:55:46.316Z",
+                          "count": 49,
                           "rolledUp": false,
                           "events": [
+                            {
+                              "id": "fr-comment-2026-25142",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Airbus SAS Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24968",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24948",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; Pratt & Whitney Engines",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
+                            {
+                              "id": "fr-comment-2026-24917",
+                              "kind": "comment_deadline",
+                              "when": "2027-01-25",
+                              "until": "2027-01-25",
+                              "filedAt": null,
+                              "signedAt": null,
+                              "title": "Airworthiness Directives; The Boeing Company Airplanes",
+                              "summary": "Transportation Department, Federal Aviation Administration",
+                              "url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+                              "source": "Federal Register proposed rule (comments close)",
+                              "sourceUrl": "https://www.federalregister.gov/",
+                              "urgency": "upcoming",
+                              "bill": null
+                            },
                             {
                               "id": "fr-comment-2026-24753",
                               "kind": "comment_deadline",
@@ -46707,7 +46845,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-26T18:55:51.558Z",
+                          "asOf": "2026-12-27T18:55:46.316Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -46965,7 +47103,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-26T18:55:51.558Z",
+                      "asOf": "2026-12-27T18:55:46.316Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -49005,7 +49143,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-26T18:55:51.558Z",
+          "asOf": "2026-12-27T18:55:46.316Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -49614,7 +49752,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -50705,10 +50843,55 @@
           "note": "Product door: Crosswalk Independent Federal Agencies + major non-Cabinet agencies + government corporations shelf. Constitutionally many report through the Executive; shown separately for citizen clarity."
         },
         "heat": {
-          "asOf": "2026-12-26T18:55:51.558Z",
-          "count": 74,
+          "asOf": "2026-12-27T18:55:46.316Z",
+          "count": 75,
           "rolledUp": true,
           "events": [
+            {
+              "id": "fr-comment-2026-25740",
+              "kind": "comment_deadline",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Radio Broadcasting Services; San Diego, Texas",
+              "summary": "Federal Communications Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25740.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-25072",
+              "kind": "comment_deadline",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Television Broadcasting Services Knoxville, Tennessee",
+              "summary": "Federal Communications Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25072.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-23951",
+              "kind": "comment_deadline",
+              "when": "2027-01-25",
+              "until": "2027-01-25",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
+              "summary": "Securities and Exchange Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23951.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-comment-2026-26227",
               "kind": "comment_deadline",
@@ -50749,51 +50932,6 @@
               "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
               "summary": "Environmental Protection Agency (from lower in the map)",
               "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2022-0979-0006",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-26218",
-              "kind": "comment_deadline",
-              "when": "2027-01-22",
-              "until": "2027-01-22",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
-              "summary": "Environmental Protection Agency (from lower in the map)",
-              "url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-4456-0001",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-25976",
-              "kind": "comment_deadline",
-              "when": "2027-01-20",
-              "until": "2027-01-20",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
-              "summary": "Federal Communications Commission (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25976.pdf",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-25981",
-              "kind": "comment_deadline",
-              "when": "2027-01-19",
-              "until": "2027-01-19",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Federal Sector Labor Arbitration; Correction and Extension of Comment Period",
-              "summary": "Federal Mediation and Conciliation Service (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25981.pdf",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
@@ -52049,10 +52187,40 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
-              "count": 11,
+              "asOf": "2026-12-27T18:55:46.316Z",
+              "count": 12,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-comment-2026-25740",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Radio Broadcasting Services; San Diego, Texas",
+                  "summary": "Federal Communications Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25740.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-25072",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Television Broadcasting Services Knoxville, Tennessee",
+                  "summary": "Federal Communications Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25072.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-25976",
                   "kind": "comment_deadline",
@@ -52198,21 +52366,6 @@
                   "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction",
                   "summary": "Federal Communications Commission",
                   "url": "https://public-inspection.federalregister.gov/2026-26357.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-26380",
-                  "kind": "public_inspection",
-                  "when": "2026-12-28",
-                  "until": null,
-                  "filedAt": "2026-12-23T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Promoting Technological Solutions to Combat Contraband Wireless Device Use in Correctional Facilities",
-                  "summary": "Federal Communications Commission",
-                  "url": "https://public-inspection.federalregister.gov/2026-26380.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
@@ -52485,7 +52638,7 @@
               "usgm": null
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53136,7 +53289,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -53864,7 +54017,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -53971,7 +54124,7 @@
               "note": "Product shelf: GSE / government corporation entities lifted from Crosswalk Industry bucket."
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 6,
               "rolledUp": true,
               "events": [
@@ -54598,7 +54751,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 3,
                   "rolledUp": false,
                   "events": [
@@ -55712,7 +55865,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-26T18:55:51.558Z",
+                  "asOf": "2026-12-27T18:55:46.316Z",
                   "count": 3,
                   "rolledUp": false,
                   "events": [
@@ -62070,7 +62223,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -62626,7 +62779,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 21,
               "rolledUp": false,
               "events": [
@@ -65215,7 +65368,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 3,
               "rolledUp": false,
               "events": [
@@ -65495,7 +65648,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65725,7 +65878,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 4,
               "rolledUp": false,
               "events": [
@@ -67609,7 +67762,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -68091,10 +68244,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 12,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-comment-2026-23951",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-25",
+                  "until": "2027-01-25",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
+                  "summary": "Securities and Exchange Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23951.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-23555",
                   "kind": "comment_deadline",
@@ -68255,21 +68423,6 @@
                   "title": "Self-Regulatory Organizations; Proposed Rule Changes: Miami International Securities Exchange, LLC",
                   "summary": "Securities and Exchange Commission",
                   "url": "https://public-inspection.federalregister.gov/2026-26254.pdf",
-                  "source": "Federal Register public inspection (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-pi-2026-26255",
-                  "kind": "public_inspection",
-                  "when": "2026-12-28",
-                  "until": null,
-                  "filedAt": "2026-12-23T08:45:00.000-05:00",
-                  "signedAt": null,
-                  "title": "Self-Regulatory Organizations; Proposed Rule Changes: MIAX Sapphire, LLC",
-                  "summary": "Securities and Exchange Commission",
-                  "url": "https://public-inspection.federalregister.gov/2026-26255.pdf",
                   "source": "Federal Register public inspection (PDF)",
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
@@ -68650,7 +68803,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -68869,7 +69022,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-26T18:55:51.558Z",
+              "asOf": "2026-12-27T18:55:46.316Z",
               "count": 1,
               "rolledUp": false,
               "events": [

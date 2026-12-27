@@ -1,10 +1,13 @@
 {
-  "fetchedAt": "2026-12-26T18:55:51.558Z",
+  "fetchedAt": "2026-12-27T18:55:46.316Z",
   "sources": {
     "senateFloor": {
       "ok": true,
       "count": 1,
-      "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
+      "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+      "stale": true,
+      "keptFrom": "2026-12-26T18:55:51.558Z",
+      "error": "https://www.senate.gov/legislative/schedule/floor_schedule.xml → HTTP 403"
     },
     "houseClerk": {
       "ok": true,
@@ -24,36 +27,36 @@
     "presidential": {
       "ok": true,
       "count": 5,
-      "since": "2026-12-12",
+      "since": "2026-12-13",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
-      "count": 145,
-      "start": "2026-12-26",
-      "end": "2027-01-24",
+      "count": 156,
+      "start": "2026-12-27",
+      "end": "2027-01-25",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-26",
-      "end": "2027-01-24",
+      "start": "2026-12-27",
+      "end": "2027-01-25",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-26",
-      "end": "2027-01-24",
+      "start": "2026-12-27",
+      "end": "2027-01-25",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-26",
-      "end": "2027-01-24",
+      "start": "2026-12-27",
+      "end": "2027-01-25",
       "congress": 119,
       "calendarIds": 0,
       "skipped404": [],
@@ -62,25 +65,12 @@
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-26",
-      "end": "2027-01-24",
+      "start": "2026-12-27",
+      "end": "2027-01-25",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
-    {
-      "id": "senate-next-2026-12-28T13:00:00-05:00",
-      "kind": "floor_session",
-      "chamber": "Senate",
-      "when": "2026-12-28T13:00:00-05:00",
-      "until": null,
-      "title": "Senate next convenes",
-      "summary": "",
-      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
-      "source": "Senate.gov floor schedule XML",
-      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
-      "urgency": "upcoming"
-    },
     {
       "id": "house-next-2026-12-28T15:30:00.000Z",
       "kind": "floor_session",
@@ -88,7 +78,7 @@
       "when": "2026-12-28T15:30:00.000Z",
       "until": null,
       "title": "House next session",
-      "summary": "December 28th, 2026 at 10:30 AM",
+      "summary": "Tomorrow at 10:30 AM",
       "url": "https://clerk.house.gov/",
       "source": "Office of the Clerk, U.S. House",
       "sourceUrl": "https://clerk.house.gov/",
@@ -3531,6 +3521,25 @@
       "documentType": "Proposed Rule"
     },
     {
+      "id": "fr-comment-2026-25740",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Radio Broadcasting Services; San Diego, Texas",
+      "summary": "Federal Communications Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25740.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25740/radio-broadcasting-services-san-diego-texas",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25740.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "documentNumber": "2026-25740",
+      "documentType": "Proposed Rule"
+    },
+    {
       "id": "fr-comment-2026-25645",
       "kind": "comment_deadline",
       "when": "2027-01-19",
@@ -3977,6 +3986,45 @@
       "documentType": "Proposed Rule"
     },
     {
+      "id": "fr-comment-2026-25142",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25142/airworthiness-directives-airbus-sas-airplanes",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25142.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-25142",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-25072",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Television Broadcasting Services Knoxville, Tennessee",
+      "summary": "Federal Communications Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25072.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25072/television-broadcasting-services-knoxville-tennessee",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25072.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "documentNumber": "2026-25072",
+      "documentType": "Proposed Rule"
+    },
+    {
       "id": "fr-comment-2026-24976",
       "kind": "comment_deadline",
       "when": "2027-01-08",
@@ -3993,6 +4041,46 @@
         "Federal Trade Commission"
       ],
       "documentNumber": "2026-24976",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-24968",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24968/airworthiness-directives-bombardier-inc-airplanes",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24968.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-24968",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-24948",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Airworthiness Directives; Pratt & Whitney Engines",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24948/airworthiness-directives-pratt-and-whitney-engines",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24948.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-24948",
       "documentType": "Proposed Rule"
     },
     {
@@ -4013,6 +4101,26 @@
         "Agricultural Marketing Service"
       ],
       "documentNumber": "2026-24946",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-24917",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "summary": "Transportation Department, Federal Aviation Administration",
+      "url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24917/airworthiness-directives-the-boeing-company-airplanes",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24917.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "documentNumber": "2026-24917",
       "documentType": "Proposed Rule"
     },
     {
@@ -4899,6 +5007,46 @@
       "documentType": "Proposed Rule"
     },
     {
+      "id": "fr-comment-2026-23969",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Rio Grande Shiner",
+      "summary": "Interior Department, Fish and Wildlife Service",
+      "url": "http://www.regulations.gov/commenton/FWS-R2-ES-2026-2278-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/25/2026-23969/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-rio-grande-shiner",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23969.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Interior Department",
+        "Fish and Wildlife Service"
+      ],
+      "documentNumber": "2026-23969",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-23968",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+      "summary": "Interior Department, Fish and Wildlife Service",
+      "url": "http://www.regulations.gov/commenton/FWS-R4-ES-2024-0045-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/25/2026-23968/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-peppered-shiner",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23968.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Interior Department",
+        "Fish and Wildlife Service"
+      ],
+      "documentNumber": "2026-23968",
+      "documentType": "Proposed Rule"
+    },
+    {
       "id": "fr-comment-2026-23960",
       "kind": "comment_deadline",
       "when": "2027-01-19",
@@ -4916,6 +5064,64 @@
         "Centers for Medicare & Medicaid Services"
       ],
       "documentNumber": "2026-23960",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-23951",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
+      "summary": "Securities and Exchange Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23951.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23951.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "documentNumber": "2026-23951",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-23936",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+      "summary": "Labor Department, Employee Benefits Security Administration",
+      "url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23936.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Labor Department",
+        "Employee Benefits Security Administration"
+      ],
+      "documentNumber": "2026-23936",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-23886",
+      "kind": "comment_deadline",
+      "when": "2027-01-25",
+      "until": "2027-01-25",
+      "title": "Streamlining the Application Process for Grants for Adaptive Sports Programs for Disabled Veterans and Disabled Members of the Armed Forces",
+      "summary": "Veterans Affairs Department",
+      "url": "http://www.regulations.gov/commenton/VA-2026-VHA-0496-0001",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/24/2026-23886/streamlining-the-application-process-for-grants-for-adaptive-sports-programs-for-disabled-veterans",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23886.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Veterans Affairs Department"
+      ],
+      "documentNumber": "2026-23886",
       "documentType": "Proposed Rule"
     },
     {
@@ -6020,6 +6226,19 @@
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
       "source": "Supreme Court calendars and lists",
       "sourceUrl": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
+      "urgency": "upcoming"
+    },
+    {
+      "id": "senate-next-2026-12-28T13:00:00-05:00",
+      "kind": "floor_session",
+      "chamber": "Senate",
+      "when": "2026-12-28T13:00:00-05:00",
+      "until": null,
+      "title": "Senate next convenes",
+      "summary": "",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "source": "Senate.gov floor schedule XML",
+      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
       "urgency": "upcoming"
     }
   ]
