@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-29T21:17:17.337Z",
+  "fetchedAt": "2026-12-30T20:48:18.493Z",
   "sources": {
     "senateFloor": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
     },
     "houseClerk": {
@@ -18,42 +18,42 @@
     },
     "publicInspection": {
       "ok": true,
-      "count": 87,
+      "count": 77,
       "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
     },
     "presidential": {
       "ok": true,
-      "count": 4,
-      "since": "2026-12-15",
+      "count": 3,
+      "since": "2026-12-16",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
       "count": 137,
-      "start": "2026-12-29",
-      "end": "2027-01-27",
+      "start": "2026-12-30",
+      "end": "2027-01-28",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-29",
-      "end": "2027-01-27",
+      "start": "2026-12-30",
+      "end": "2027-01-28",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-29",
-      "end": "2027-01-27",
+      "start": "2026-12-30",
+      "end": "2027-01-28",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-29",
-      "end": "2027-01-27",
+      "start": "2026-12-30",
+      "end": "2027-01-28",
       "congress": 119,
       "calendarIds": 0,
       "skipped404": [],
@@ -62,25 +62,12 @@
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-29",
-      "end": "2027-01-27",
+      "start": "2026-12-30",
+      "end": "2027-01-28",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
-    {
-      "id": "senate-floor-2026-12-28T13:00:04-05:00",
-      "kind": "floor_session",
-      "chamber": "Senate",
-      "when": "2026-12-28T13:00:04-05:00",
-      "until": "2026-12-28T13:00:45-05:00",
-      "title": "Senate floor (recent)",
-      "summary": "Has adjourned",
-      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
-      "source": "Senate.gov floor schedule XML",
-      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
-      "urgency": "recent"
-    },
     {
       "id": "senate-next-2026-12-31T12:00:00-05:00",
       "kind": "floor_session",
@@ -101,7 +88,7 @@
       "when": "2026-12-31T20:00:00.000Z",
       "until": null,
       "title": "House next session",
-      "summary": "December 31st, 2026 at 3:00 PM",
+      "summary": "Tomorrow at 3:00 PM",
       "url": "https://clerk.house.gov/",
       "source": "Office of the Clerk, U.S. House",
       "sourceUrl": "https://clerk.house.gov/",
@@ -332,1706 +319,6 @@
       "bill": "H.R. 6504"
     },
     {
-      "id": "fr-pi-2026-26497",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Chlorinated Isocyanurates from the People's Republic of China",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26497.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26497/antidumping-or-countervailing-duty-investigations-orders-or-reviews-chlorinated-isocyanurates-from",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26497.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26497"
-    },
-    {
-      "id": "fr-pi-2026-26498",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Frozen Warmwater Shrimp from Indonesia",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26498.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26498/antidumping-or-countervailing-duty-investigations-orders-or-reviews-frozen-warmwater-shrimp-from",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26498.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26498"
-    },
-    {
-      "id": "fr-pi-2026-26499",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain New Pneumatic Off-The-Road Tires from India",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26499.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26499/antidumping-or-countervailing-duty-investigations-orders-or-reviews-certain-new-pneumatic",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26499.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26499"
-    },
-    {
-      "id": "fr-pi-2026-26496",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Common Alloy Aluminum Sheet from Bahrain; Correction",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26496.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26496/antidumping-or-countervailing-duty-investigations-orders-or-reviews-common-alloy-aluminum-sheet-from",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26496.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26496"
-    },
-    {
-      "id": "fr-pi-2026-26500",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Paper File Folders from India",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26500.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26500/antidumping-or-countervailing-duty-investigations-orders-or-reviews-paper-file-folders-from-india",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26500.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26500"
-    },
-    {
-      "id": "fr-pi-2026-26501",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Thermal Paper from Germany",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26501.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26501/antidumping-or-countervailing-duty-investigations-orders-or-reviews-thermal-paper-from-germany",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26501.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26501"
-    },
-    {
-      "id": "fr-pi-2026-26502",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Pasta from Italy",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26502.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26502/antidumping-or-countervailing-duty-investigations-orders-or-reviews-certain-pasta-from-italy",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26502.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26502"
-    },
-    {
-      "id": "fr-pi-2026-26503",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Rescission of Administrative Reviews",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26503.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26503/antidumping-or-countervailing-duty-investigations-orders-or-reviews-rescission-of-administrative",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26503.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26503"
-    },
-    {
-      "id": "fr-pi-2026-26504",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Agua Caliente Band of Cahuilla Indians and State of California Gaming Compact Amendment; Approval by Operation of Law",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26504.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26504/indian-gaming-agua-caliente-band-of-cahuilla-indians-and-state-of-california-gaming-compact",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26504.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26504"
-    },
-    {
-      "id": "fr-pi-2026-26505",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Line Pipe from the Republic of Korea",
-      "summary": "International Trade Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26505.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26505/antidumping-or-countervailing-duty-investigations-orders-or-reviews-welded-line-pipe-from-the",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26505.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26505"
-    },
-    {
-      "id": "fr-pi-2026-26506",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Approval by Operation of Santa Ynez Band of Chumash Indians and State of California Gaming Compact Amendment; Approval by Operation of Law",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26506.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26506/indian-gaming-approval-by-operation-of-santa-ynez-band-of-chumash-indians-and-state-of-california",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26506.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26506"
-    },
-    {
-      "id": "fr-pi-2026-26507",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Self-Regulatory Organizations; Proposed Rule Changes: Cboe EDGX Exchange, Inc.",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26507.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26507/self-regulatory-organizations-proposed-rule-changes-cboe-edgx-exchange-inc",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26507.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26507"
-    },
-    {
-      "id": "fr-pi-2026-26508",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Self-Regulatory Organizations; Proposed Rule Changes: The Nasdaq Stock Market LLC",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26508.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26508/self-regulatory-organizations-proposed-rule-changes-the-nasdaq-stock-market-llc",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26508.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26508"
-    },
-    {
-      "id": "fr-pi-2026-26509",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Self-Regulatory Organizations; Proposed Rule Changes: Nasdaq PHLX LLC",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26509.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26509/self-regulatory-organizations-proposed-rule-changes-nasdaq-phlx-llc",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26509.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26509"
-    },
-    {
-      "id": "fr-pi-2026-26510",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Self-Regulatory Organizations; Proposed Rule Changes: New York Stock Exchange LLC",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26510.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26510/self-regulatory-organizations-proposed-rule-changes-new-york-stock-exchange-llc",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26510.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26510"
-    },
-    {
-      "id": "fr-pi-2026-26511",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Self-Regulatory Organizations; Proposed Rule Changes: Cboe BZX Exchange, Inc.",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26511.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26511/self-regulatory-organizations-proposed-rule-changes-cboe-bzx-exchange-inc",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26511.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26511"
-    },
-    {
-      "id": "fr-pi-2026-26512",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Approval by Operation of Law of the Pechanga Band of Indians and State of California Gaming Compact Amendment",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26512.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26512/indian-gaming-approval-by-operation-of-law-of-the-pechanga-band-of-indians-and-state-of-california",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26512.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26512"
-    },
-    {
-      "id": "fr-pi-2026-26513",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Approval by Operation of Law of the Fort Mojave Indian Tribe of Arizona, California and Nevada, and State of California Gaming Compact",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26513.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26513/indian-gaming-approval-by-operation-of-law-of-the-fort-mojave-indian-tribe-of-arizona-california-and",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26513.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26513"
-    },
-    {
-      "id": "fr-pi-2026-26514",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Approval by Operation of Law of the Yuhaaviatam of San Manuel Nation and State of California Gaming Compact Amendment",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26514.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26514/indian-gaming-approval-by-operation-of-law-of-the-yuhaaviatam-of-san-manuel-nation-and-state-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26514.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26514"
-    },
-    {
-      "id": "fr-pi-2026-26515",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Indian Gaming: Approval by Operation of Law of the Yurok Tribe of the Yurok Reservation and State of California Gaming Compact",
-      "summary": "Indian Affairs Bureau",
-      "url": "https://public-inspection.federalregister.gov/2026-26515.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26515/indian-gaming-approval-by-operation-of-law-of-the-yurok-tribe-of-the-yurok-reservation-and-state-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26515.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Indian Affairs Bureau"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26515"
-    },
-    {
-      "id": "fr-pi-2026-26516",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Bank Appeals Process",
-      "summary": "Comptroller of the Currency",
-      "url": "https://public-inspection.federalregister.gov/2026-26516.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26516/bank-appeals-process",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26516.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Comptroller of the Currency"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26516"
-    },
-    {
-      "id": "fr-pi-2026-26517",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Authorization to Manufacture and Distribute Postage Evidencing Systems",
-      "summary": "Postal Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26517.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26517/authorization-to-manufacture-and-distribute-postage-evidencing-systems",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26517.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Postal Service"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26517"
-    },
-    {
-      "id": "fr-pi-2026-26518",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Replacement/Initial Nonimmigrant Arrival-Departure Document",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26518.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26518/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26518.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26518"
-    },
-    {
-      "id": "fr-pi-2026-26520",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Nonimmigrant Petition Based on Blanket L Petition",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26520.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26520/agency-information-collection-activities-proposals-submissions-and-approvals-nonimmigrant-petition",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26520.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26520"
-    },
-    {
-      "id": "fr-pi-2026-26521",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Carrier Documentation",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26521.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26521/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-carrier",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26521.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26521"
-    },
-    {
-      "id": "fr-pi-2026-26522",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Relief Under Former Section 212(c) of the Immigration and Nationality Act",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26522.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26522/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-relief",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26522.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26522"
-    },
-    {
-      "id": "fr-pi-2026-26523",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Advance Permission to Enter as a Nonimmigrant",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26523.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26523/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-advance",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26523.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26523"
-    },
-    {
-      "id": "fr-pi-2026-26524",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Permission To Reapply for Admission Into the United States After Deportation or Removal",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26524.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26524/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26524.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26524"
-    },
-    {
-      "id": "fr-pi-2026-26525",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Notice of Appeal or Motion",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26525.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26525/agency-information-collection-activities-proposals-submissions-and-approvals-notice-of-appeal-or",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26525.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26525"
-    },
-    {
-      "id": "fr-pi-2026-26526",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Petition for Amerasian, Widow(er), or Special Immigrant",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26526.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26526/agency-information-collection-activities-proposals-submissions-and-approvals-petition-for-amerasian",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26526.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26526"
-    },
-    {
-      "id": "fr-pi-2026-26527",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Immigrant Petition by Standalone Investor; Immigrant Petition by Regional Center Investor.",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26527.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26527/agency-information-collection-activities-proposals-submissions-and-approvals-immigrant-petition-by",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26527.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26527"
-    },
-    {
-      "id": "fr-pi-2026-26528",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26528.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26528/agency-information-collection-activities-proposals-submissions-and-approvals-interagency-record-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26528.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26528"
-    },
-    {
-      "id": "fr-pi-2026-26529",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Waiver of Grounds of Inadmissibility",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26529.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26529/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-waiver",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26529.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26529"
-    },
-    {
-      "id": "fr-pi-2026-26530",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Provisional Unlawful Presence Waiver",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26530.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26530/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26530.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26530"
-    },
-    {
-      "id": "fr-pi-2026-26531",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application by Refugee for Waiver of Inadmissibility Grounds",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26531.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26531/agency-information-collection-activities-proposals-submissions-and-approvals-application-by-refugee",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26531.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26531"
-    },
-    {
-      "id": "fr-pi-2026-26532",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Waiver of the Foreign Residence Requirement of Section 212(e) of the Immigration and Nationality Act",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26532.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26532/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-waiver",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26532.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26532"
-    },
-    {
-      "id": "fr-pi-2026-26533",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26533.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26533/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-waiver",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26533.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26533"
-    },
-    {
-      "id": "fr-pi-2026-26534",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application to Adjust Status from Temporary to Permanent Resident",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26534.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26534/agency-information-collection-activities-proposals-submissions-and-approvals-application-to-adjust",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26534.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26534"
-    },
-    {
-      "id": "fr-pi-2026-26535",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Employment Authorization for Abused Nonimmigrant Spouse",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26535.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26535/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26535.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26535"
-    },
-    {
-      "id": "fr-pi-2026-26536",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Family Unity Benefits",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26536.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26536/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-family",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26536.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26536"
-    },
-    {
-      "id": "fr-pi-2026-26537",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Temporary Protected Status",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26537.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26537/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26537.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26537"
-    },
-    {
-      "id": "fr-pi-2026-26538",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Consideration of Deferred Action for Childhood Arrivals",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26538.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26538/agency-information-collection-activities-proposals-submissions-and-approvals-consideration-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26538.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26538"
-    },
-    {
-      "id": "fr-pi-2026-26539",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Action on an Approved Application or Petition",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26539.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26539/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-action",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26539.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26539"
-    },
-    {
-      "id": "fr-pi-2026-26540",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Suspension of Deportation or Special Rule Cancellation of Removal",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26540.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26540/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26540.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26540"
-    },
-    {
-      "id": "fr-pi-2026-26541",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Petition for Qualifying Family Member of a U-1 Nonimmigrant",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26541.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26541/agency-information-collection-activities-proposals-submissions-and-approvals-petition-for-qualifying",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26541.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26541"
-    },
-    {
-      "id": "fr-pi-2026-26542",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Request for Hearing on a Decision in Naturalization Proceedings under Section 336",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26542.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26542/agency-information-collection-activities-proposals-submissions-and-approvals-request-for-hearing-on",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26542.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26542"
-    },
-    {
-      "id": "fr-pi-2026-26543",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Naturalization",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26543.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26543/agency-information-collection-activities-proposals-submissions-and-approvals-application-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26543.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26543"
-    },
-    {
-      "id": "fr-pi-2026-26544",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application to Preserve Residence for Naturalization",
-      "summary": "U.S. Citizenship and Immigration Services",
-      "url": "https://public-inspection.federalregister.gov/2026-26544.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26544/agency-information-collection-activities-proposals-submissions-and-approvals-application-to-preserve",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26544.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "U.S. Citizenship and Immigration Services"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26544"
-    },
-    {
-      "id": "fr-pi-2026-26545",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Certification of Texas Capital Counsel Mechanism",
-      "summary": "Justice Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26545.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26545/certification-of-texas-capital-counsel-mechanism",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26545.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Justice Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26545"
-    },
-    {
-      "id": "fr-pi-2026-26546",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
-      "summary": "Agriculture Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26546.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26546/agency-information-collection-activities-proposals-submissions-and-approvals",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26546.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Agriculture Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26546"
-    },
-    {
-      "id": "fr-pi-2026-26547",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Exemption Application: Qualification of Drivers; Hearing",
-      "summary": "Federal Motor Carrier Safety Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26547.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26547/exemption-application-qualification-of-drivers-hearing",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26547.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Motor Carrier Safety Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26547"
-    },
-    {
-      "id": "fr-pi-2026-26548",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
-      "summary": "Treasury Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26548.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26548/broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is-substantially",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26548.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Treasury Department"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26548"
-    },
-    {
-      "id": "fr-pi-2026-26549",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Uniform Compliance Date for Food Labeling Regulations",
-      "summary": "Food Safety and Inspection Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26549.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26549/uniform-compliance-date-for-food-labeling-regulations",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26549.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Food Safety and Inspection Service"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26549"
-    },
-    {
-      "id": "fr-pi-2026-26550",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Security Zone: Lower Mississippi River, Mile Marker 94 to 96 above Head of Passes, New Orleans, LA, New Year's Eve Events",
-      "summary": "Coast Guard",
-      "url": "https://public-inspection.federalregister.gov/2026-26550.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26550/security-zone-lower-mississippi-river-mile-marker-94-to-96-above-head-of-passes-new-orleans-la-new",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26550.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Coast Guard"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26550"
-    },
-    {
-      "id": "fr-pi-2026-26551",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Exemption Application: Commercial Driver's License; Virginia Department of Motor Vehicles",
-      "summary": "Federal Motor Carrier Safety Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26551.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26551/exemption-application-commercial-drivers-license-virginia-department-of-motor-vehicles",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26551.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Motor Carrier Safety Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26551"
-    },
-    {
-      "id": "fr-pi-2026-26552",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Exemption Application: Commercial Driver's License; Experienced Current and Former Military Service Members",
-      "summary": "Federal Motor Carrier Safety Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26552.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26552/exemption-application-commercial-drivers-license-experienced-current-and-former-military-service",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26552.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Motor Carrier Safety Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26552"
-    },
-    {
-      "id": "fr-pi-2026-26553",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Exemption Application: Parts and Accessories Necessary for Safe Operation; Aumovio SE",
-      "summary": "Federal Motor Carrier Safety Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26553.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26553/exemption-application-parts-and-accessories-necessary-for-safe-operation-aumovio-se",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26553.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Motor Carrier Safety Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26553"
-    },
-    {
-      "id": "fr-pi-2026-26554",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Deregistration under the Investment Company Act",
-      "summary": "Securities and Exchange Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26554.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26554/deregistration-under-the-investment-company-act",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26554.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Securities and Exchange Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26554"
-    },
-    {
-      "id": "fr-pi-2026-26555",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Food Additive Petition: Kemin Industries, Inc., Animal Use",
-      "summary": "Food and Drug Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26555.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26555/food-additive-petition-kemin-industries-inc-animal-use",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26555.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Food and Drug Administration"
-      ],
-      "documentType": "Proposed Rule",
-      "documentNumber": "2026-26555"
-    },
-    {
-      "id": "fr-pi-2026-26556",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Source of Gross Income from Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
-      "summary": "Internal Revenue Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26556.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26556.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Internal Revenue Service"
-      ],
-      "documentType": "Proposed Rule",
-      "documentNumber": "2026-26556"
-    },
-    {
-      "id": "fr-pi-2026-26557",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II",
-      "summary": "International Trade Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26557.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26557/investigations-determinations-modifications-and-rulings-etc-certain-vaporizer-devices-cartridges",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26557.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "International Trade Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26557"
-    },
-    {
-      "id": "fr-pi-2026-26558",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Multiple Community Development Financial Institutions Fund Information Collection Requests",
-      "summary": "Treasury Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26558.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26558/agency-information-collection-activities-proposals-submissions-and-approvals-multiple-community",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26558.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Treasury Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26558"
-    },
-    {
-      "id": "fr-pi-2026-26559",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Culturally Significant Objects Imported for Exhibition: Simeon Solomon: Queer and Jewish in Victorian London",
-      "summary": "State Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26559.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26559/culturally-significant-objects-imported-for-exhibition-simeon-solomon-queer-and-jewish-in-victorian",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26559.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "State Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26559"
-    },
-    {
-      "id": "fr-pi-2026-26560",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Proposed Subaward under a Council-Selected Restoration Component Award",
-      "summary": "Gulf Coast Ecosystem Restoration Council",
-      "url": "https://public-inspection.federalregister.gov/2026-26560.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26560/proposed-subaward-under-a-council-selected-restoration-component-award",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26560.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Gulf Coast Ecosystem Restoration Council"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26560"
-    },
-    {
-      "id": "fr-pi-2026-26561",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Combined Filings",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26561.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26561/combined-filings",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26561.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26561"
-    },
-    {
-      "id": "fr-pi-2026-26562",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Combined Filings",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26562.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26562/combined-filings",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26562.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26562"
-    },
-    {
-      "id": "fr-pi-2026-26563",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Scoping Period: Vector Pipeline L.P.; Environmental Issues for the Proposed Vector 2028 Westbound Expansion Project",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26563.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26563/scoping-period-vector-pipeline-lp-environmental-issues-for-the-proposed-vector-2028-westbound",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26563.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26563"
-    },
-    {
-      "id": "fr-pi-2026-26564",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Request under Blanket Authorization: Equitrans, L.P.",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26564.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26564/request-under-blanket-authorization-equitrans-lp",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26564.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26564"
-    },
-    {
-      "id": "fr-pi-2026-26565",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Petition for Declaratory Order: Roaring Fork Interstate Gas Transmission, LLC; Roaring Fork Midstream, LLC",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26565.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26565/petition-for-declaratory-order-roaring-fork-interstate-gas-transmission-llc-roaring-fork-midstream",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26565.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26565"
-    },
-    {
-      "id": "fr-pi-2026-26566",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Application: Dundee Water Power and Land Co.; Surrender of Exemption Accepted for Filing, Soliciting Comments, Motions to Intervene, and Protests",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26566.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26566/application-dundee-water-power-and-land-co-surrender-of-exemption-accepted-for-filing-soliciting",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26566.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26566"
-    },
-    {
-      "id": "fr-pi-2026-26567",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Enviromental Issues: Port Arthur LNG North, LLC; Planned Port Arthur LNG North Project, and Notice of Public Scoping Session",
-      "summary": "Federal Energy Regulatory Commission",
-      "url": "https://public-inspection.federalregister.gov/2026-26567.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26567/enviromental-issues-port-arthur-lng-north-llc-planned-port-arthur-lng-north-project-and-notice-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26567.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Energy Regulatory Commission"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26567"
-    },
-    {
-      "id": "fr-pi-2026-26568",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Fiscal Sponsorship Reporting",
-      "summary": "Internal Revenue Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26568.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26568/fiscal-sponsorship-reporting",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26568.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Internal Revenue Service"
-      ],
-      "documentType": "Proposed Rule",
-      "documentNumber": "2026-26568"
-    },
-    {
-      "id": "fr-pi-2026-26569",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Proposed Subaward under a Council-Selected Restoration Component Award",
-      "summary": "Gulf Coast Ecosystem Restoration Council",
-      "url": "https://public-inspection.federalregister.gov/2026-26569.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26569/proposed-subaward-under-a-council-selected-restoration-component-award",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26569.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Gulf Coast Ecosystem Restoration Council"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26569"
-    },
-    {
-      "id": "fr-pi-2026-26570",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: VA Pilot Program on Graduate Medical Education and Residency",
-      "summary": "Veterans Affairs Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26570.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26570/agency-information-collection-activities-proposals-submissions-and-approvals-va-pilot-program-on",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26570.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Veterans Affairs Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26570"
-    },
-    {
-      "id": "fr-pi-2026-26571",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Airworthiness Directives: General Electric Co. GE Aerospace Engines",
-      "summary": "Federal Aviation Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26571.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26571/airworthiness-directives-general-electric-co-ge-aerospace-engines",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26571.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Aviation Administration"
-      ],
-      "documentType": "Proposed Rule",
-      "documentNumber": "2026-26571"
-    },
-    {
-      "id": "fr-pi-2026-26572",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Per Diem to States for Care of Eligible Veterans in State Homes",
-      "summary": "Veterans Affairs Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26572.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26572/agency-information-collection-activities-proposals-submissions-and-approvals-per-diem-to-states-for",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26572.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Veterans Affairs Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26572"
-    },
-    {
-      "id": "fr-pi-2026-26574",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Environmental Impact Statements; Availability, etc.: San Juan National Forest, CO; Weminuche Landscape Grazing Analysis; Withdrawal",
-      "summary": "Forest Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26574.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26574/environmental-impact-statements-availability-etc-san-juan-national-forest-co-weminuche-landscape",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26574.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Forest Service"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26574"
-    },
-    {
-      "id": "fr-pi-2026-26575",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Trump Accounts Contribution Pilot Program",
-      "summary": "Internal Revenue Service",
-      "url": "https://public-inspection.federalregister.gov/2026-26575.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26575/trump-accounts-contribution-pilot-program",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26575.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Internal Revenue Service"
-      ],
-      "documentType": "Rule",
-      "documentNumber": "2026-26575"
-    },
-    {
-      "id": "fr-pi-2026-26576",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Charter Amendments, Establishments, Renewals and Terminations: Advisory Committee for Nuclear Security",
-      "summary": "Energy Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26576.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26576/charter-amendments-establishments-renewals-and-terminations-advisory-committee-for-nuclear-security",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26576.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Energy Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26576"
-    },
-    {
-      "id": "fr-pi-2026-26577",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Pipeline Safety",
-      "summary": "Pipeline and Hazardous Materials Safety Administration",
-      "url": "https://public-inspection.federalregister.gov/2026-26577.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26577/agency-information-collection-activities-proposals-submissions-and-approvals-pipeline-safety",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26577.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Pipeline and Hazardous Materials Safety Administration"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26577"
-    },
-    {
-      "id": "fr-pi-2026-26578",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Trends in International Mathematics and Science Study (TIMSS 2027) Main Study Amendment 1",
-      "summary": "Education Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26578.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26578/agency-information-collection-activities-proposals-submissions-and-approvals-trends-in-international",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26578.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Education Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26578"
-    },
-    {
-      "id": "fr-pi-2026-26579",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Hearings, Meetings, Proceedings, etc.: Advisory Committee on Private International Law",
-      "summary": "State Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26579.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26579/hearings-meetings-proceedings-etc-advisory-committee-on-private-international-law",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26579.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "State Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26579"
-    },
-    {
-      "id": "fr-pi-2026-26580",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Federal Emergency Management Agency Preparedness Grants: Tribal Homeland Security Grant Program",
-      "summary": "Federal Emergency Management Agency",
-      "url": "https://public-inspection.federalregister.gov/2026-26580.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26580/agency-information-collection-activities-proposals-submissions-and-approvals-federal-emergency",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26580.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Federal Emergency Management Agency"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26580"
-    },
-    {
-      "id": "fr-pi-2026-26581",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "General Applicability Public Interest Waiver to Indian Tribes: Final Determination Extension of Manufactured Products Waiver",
-      "summary": "Interior Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26581.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26581.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Interior Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26581"
-    },
-    {
-      "id": "fr-pi-2026-26582",
-      "kind": "public_inspection",
-      "when": "2026-12-30",
-      "until": null,
-      "filedAt": "2026-12-29T08:45:00.000-05:00",
-      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Multiple Internal Revenue Service Information Collection Requests",
-      "summary": "Treasury Department",
-      "url": "https://public-inspection.federalregister.gov/2026-26582.pdf",
-      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26582/agency-information-collection-activities-proposals-submissions-and-approvals-multiple-internal",
-      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26582.pdf",
-      "source": "Federal Register public inspection (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-      "urgency": "upcoming",
-      "agencies": [
-        "Treasury Department"
-      ],
-      "documentType": "Notice",
-      "documentNumber": "2026-26582"
-    },
-    {
       "id": "fr-pi-2026-26659",
       "kind": "public_inspection",
       "when": "2026-12-31",
@@ -2073,6 +360,1506 @@
       "documentNumber": "2026-26657"
     },
     {
+      "id": "fr-pi-2026-26584",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Part 121 Operating Requirements: Domestic, Flag and Supplemental Operations",
+      "summary": "Federal Aviation Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26584.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26584/agency-information-collection-activities-proposals-submissions-and-approvals-part-121-operating",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26584.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Aviation Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26584"
+    },
+    {
+      "id": "fr-pi-2026-26583",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Environmental Impact Statements; Availability, etc.: Granite Meadows Project, Payette National Forest, ID; Withdrawal",
+      "summary": "Forest Service",
+      "url": "https://public-inspection.federalregister.gov/2026-26583.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26583/environmental-impact-statements-availability-etc-granite-meadows-project-payette-national-forest-id",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26583.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Forest Service"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26583"
+    },
+    {
+      "id": "fr-pi-2026-26585",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "New Postal Products",
+      "summary": "Postal Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26585.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26585/new-postal-products",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26585.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Postal Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26585"
+    },
+    {
+      "id": "fr-pi-2026-26586",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Analysis of Proposed Consent Order to Aid Public Comment: MiMedx and Sanara",
+      "summary": "Federal Trade Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26586.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26586/analysis-of-proposed-consent-order-to-aid-public-comment-mimedx-and-sanara",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26586.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26586"
+    },
+    {
+      "id": "fr-pi-2026-26587",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Telehealth Network Grant Program Outcome Measures",
+      "summary": "Health Resources and Services Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26587.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26587/agency-information-collection-activities-proposals-submissions-and-approvals-telehealth-network",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26587.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Health Resources and Services Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26587"
+    },
+    {
+      "id": "fr-pi-2026-26588",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Voluntary Partner Surveys on HRSA Customer Service",
+      "summary": "Health Resources and Services Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26588.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26588/agency-information-collection-activities-proposals-submissions-and-approvals-voluntary-partner",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26588.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Health Resources and Services Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26588"
+    },
+    {
+      "id": "fr-pi-2026-26589",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Ryan White HIV/AIDS Program Client-Level Data Reporting System",
+      "summary": "Health Resources and Services Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26589.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26589/agency-information-collection-activities-proposals-submissions-and-approvals-ryan-white-hivaids",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26589.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Health Resources and Services Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26589"
+    },
+    {
+      "id": "fr-pi-2026-26590",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Aluminum Lithographic Printing Plates from the People's Republic of China",
+      "summary": "International Trade Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26590.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26590/antidumping-or-countervailing-duty-investigations-orders-or-reviews-aluminum-lithographic-printing",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26590.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "International Trade Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26590"
+    },
+    {
+      "id": "fr-pi-2026-26591",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Licenses; Exemptions, Applications, Amendments, etc.: Constellation Energy Generation LLC.; Clinton Site Early Site Permit",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26591.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26591/licenses-exemptions-applications-amendments-etc-constellation-energy-generation-llc-clinton-site",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26591.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26591"
+    },
+    {
+      "id": "fr-pi-2026-26592",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Environmental Impact Statements; Availability, etc.: Duke Energy Carolinas, LLC; Belews Creek, North Carolina Site, Early Site Permit",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26592.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26592/environmental-impact-statements-availability-etc-duke-energy-carolinas-llc-belews-creek-north",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26592.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26592"
+    },
+    {
+      "id": "fr-pi-2026-26593",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Self-Regulatory Organizations; Proposed Rule Changes: NYSE Arca, Inc.",
+      "summary": "Securities and Exchange Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26593.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26593/self-regulatory-organizations-proposed-rule-changes-nyse-arca-inc",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26593.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26593"
+    },
+    {
+      "id": "fr-pi-2026-26594",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Endorsement of American Society of Mechanical Engineers Code Case N-883-2",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26594.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26594/endorsement-of-american-society-of-mechanical-engineers-code-case-n-883-2",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26594.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Proposed Rule",
+      "documentNumber": "2026-26594"
+    },
+    {
+      "id": "fr-pi-2026-26596",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Request for Information: Program Circular, 7014, Report on 30 CFR Part 50",
+      "summary": "Mine Safety and Health Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26596.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26596/request-for-information-program-circular-7014-report-on-30-cfr-part-50",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26596.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Mine Safety and Health Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26596"
+    },
+    {
+      "id": "fr-pi-2026-26597",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Exemption: Vistra Operations Co., LLC; Comanche Peak Nuclear Power Plant and Perry Nuclear Power Plant; Independent Spent Fuel Storage Installations",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26597.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26597/exemption-vistra-operations-co-llc-comanche-peak-nuclear-power-plant-and-perry-nuclear-power-plant",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26597.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26597"
+    },
+    {
+      "id": "fr-pi-2026-26598",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Exemption: Trackage Rights; BNSF Railway Co.; Union Pacific Railroad Co.",
+      "summary": "Surface Transportation Board",
+      "url": "https://public-inspection.federalregister.gov/2026-26598.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26598/exemption-trackage-rights-bnsf-railway-co-union-pacific-railroad-co",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26598.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Surface Transportation Board"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26598"
+    },
+    {
+      "id": "fr-pi-2026-26599",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Roster of Arbitrators; Annual Update",
+      "summary": "Surface Transportation Board",
+      "url": "https://public-inspection.federalregister.gov/2026-26599.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26599/roster-of-arbitrators-annual-update",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26599.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Surface Transportation Board"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26599"
+    },
+    {
+      "id": "fr-pi-2026-26601",
+      "kind": "public_inspection",
+      "when": null,
+      "until": null,
+      "filedAt": null,
+      "title": "Roster of Arbitrators; Annual Update",
+      "summary": "Surface Transportation Board",
+      "url": "https://public-inspection.federalregister.gov/2026-26601.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26601/roster-of-arbitrators-annual-update",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26601.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Surface Transportation Board"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26601"
+    },
+    {
+      "id": "fr-pi-2026-26602",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: State Veterans Homes Construction and Acquisition Grant Program",
+      "summary": "Veterans Affairs Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26602.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26602/agency-information-collection-activities-proposals-submissions-and-approvals-state-veterans-homes",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26602.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Veterans Affairs Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26602"
+    },
+    {
+      "id": "fr-pi-2026-26603",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Facility Operating Licenses: Surry Power Station, Units 1 and 2; North Anna Power Station, Units 1 and 2; Virgil C. Summer Nuclear Station, Unit 1; et al.",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26603.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26603/facility-operating-licenses-surry-power-station-units-1-and-2-north-anna-power-station-units-1-and-2",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26603.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26603"
+    },
+    {
+      "id": "fr-pi-2026-26604",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Monthly Progress Report-Veteran Readiness and Employment",
+      "summary": "Veterans Affairs Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26604.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26604/agency-information-collection-activities-proposals-submissions-and-approvals-monthly-progress",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26604.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Veterans Affairs Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26604"
+    },
+    {
+      "id": "fr-pi-2026-26605",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Safety Zone: San Francisco New Year's Eve Fireworks, San Francisco, CA",
+      "summary": "Coast Guard",
+      "url": "https://public-inspection.federalregister.gov/2026-26605.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26605/safety-zone-san-francisco-new-years-eve-fireworks-san-francisco-ca",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26605.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Coast Guard"
+      ],
+      "documentType": "Rule",
+      "documentNumber": "2026-26605"
+    },
+    {
+      "id": "fr-pi-2026-26606",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Procurement List; Additions and Deletions",
+      "summary": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+      "url": "https://public-inspection.federalregister.gov/2026-26606.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26606/procurement-list-additions-and-deletions",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26606.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Committee for Purchase From People Who Are Blind or Severely Disabled"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26606"
+    },
+    {
+      "id": "fr-pi-2026-26607",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Procurement List; Additions and Deletions",
+      "summary": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+      "url": "https://public-inspection.federalregister.gov/2026-26607.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26607/procurement-list-additions-and-deletions",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26607.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Committee for Purchase From People Who Are Blind or Severely Disabled"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26607"
+    },
+    {
+      "id": "fr-pi-2026-26608",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+      "summary": "International Trade Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26608.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26608/investigations-determinations-modifications-and-rulings-etc-certain-semiconductor-devices-products",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26608.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "International Trade Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26608"
+    },
+    {
+      "id": "fr-pi-2026-26609",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: Alabama",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26609.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26609/disaster-declaration-alabama",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26609.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26609"
+    },
+    {
+      "id": "fr-pi-2026-26610",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Petition for Alien Fiance(e)",
+      "summary": "U.S. Citizenship and Immigration Services",
+      "url": "https://public-inspection.federalregister.gov/2026-26610.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26610/agency-information-collection-activities-proposals-submissions-and-approvals-petition-for-alien",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26610.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26610"
+    },
+    {
+      "id": "fr-pi-2026-26611",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: California",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26611.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26611/disaster-declaration-california",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26611.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26611"
+    },
+    {
+      "id": "fr-pi-2026-26612",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: California",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26612.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26612/disaster-declaration-california",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26612.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26612"
+    },
+    {
+      "id": "fr-pi-2026-26613",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: California",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26613.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26613/disaster-declaration-california",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26613.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26613"
+    },
+    {
+      "id": "fr-pi-2026-26614",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "summary": "Internal Revenue Service",
+      "url": "https://public-inspection.federalregister.gov/2026-26614.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26614/limitation-on-deduction-for-business-interest-expense",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26614.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Internal Revenue Service"
+      ],
+      "documentType": "Proposed Rule",
+      "documentNumber": "2026-26614"
+    },
+    {
+      "id": "fr-pi-2026-26615",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "summary": "Internal Revenue Service",
+      "url": "https://public-inspection.federalregister.gov/2026-26615.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26615/limitation-on-deduction-for-business-interest-expense",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26615.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Internal Revenue Service"
+      ],
+      "documentType": "Rule",
+      "documentNumber": "2026-26615"
+    },
+    {
+      "id": "fr-pi-2026-26616",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: Florida",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26616.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26616/disaster-declaration-florida",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26616.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26616"
+    },
+    {
+      "id": "fr-pi-2026-26617",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Disaster Declaration: Florida; Public Assistance Only",
+      "summary": "Small Business Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26617.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26617/disaster-declaration-florida-public-assistance-only",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26617.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Small Business Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26617"
+    },
+    {
+      "id": "fr-pi-2026-26618",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Disaster Recovery Grant Reporting System",
+      "summary": "Housing and Urban Development Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26618.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26618/agency-information-collection-activities-proposals-submissions-and-approvals-disaster-recovery-grant",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26618.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Housing and Urban Development Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26618"
+    },
+    {
+      "id": "fr-pi-2026-26619",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "summary": "Railroad Retirement Board",
+      "url": "https://public-inspection.federalregister.gov/2026-26619.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26619/agency-information-collection-activities-proposals-submissions-and-approvals",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26619.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Railroad Retirement Board"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26619"
+    },
+    {
+      "id": "fr-pi-2026-26620",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Request for Information: Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence",
+      "summary": "Food and Drug Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26620.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26620/request-for-information-patient-level-data-for-drugs-and-biological-products-submissions-containing",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26620.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Food and Drug Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26620"
+    },
+    {
+      "id": "fr-pi-2026-26621",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Environmental Impact Statements; Availability, etc.",
+      "summary": "Environmental Protection Agency",
+      "url": "https://public-inspection.federalregister.gov/2026-26621.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26621/environmental-impact-statements-availability-etc",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26621.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26621"
+    },
+    {
+      "id": "fr-pi-2026-26622",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Guidance: Animal Drug User Fees and Fee Waivers and Reductions",
+      "summary": "Food and Drug Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26622.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26622/guidance-animal-drug-user-fees-and-fee-waivers-and-reductions",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26622.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Food and Drug Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26622"
+    },
+    {
+      "id": "fr-pi-2026-26623",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Combined Filings",
+      "summary": "Federal Energy Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26623.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26623/combined-filings",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26623.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Energy Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26623"
+    },
+    {
+      "id": "fr-pi-2026-26624",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Combined Filings",
+      "summary": "Federal Energy Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26624.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26624/combined-filings",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26624.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Energy Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26624"
+    },
+    {
+      "id": "fr-pi-2026-26625",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Combined Filings",
+      "summary": "Federal Energy Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26625.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26625/combined-filings",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26625.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Energy Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26625"
+    },
+    {
+      "id": "fr-pi-2026-26626",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Request under Blanket Authorization: National Fuel Gas Supply Corp.",
+      "summary": "Federal Energy Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26626.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26626/request-under-blanket-authorization-national-fuel-gas-supply-corp",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26626.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Energy Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26626"
+    },
+    {
+      "id": "fr-pi-2026-26627",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Application: Alabama Power Co.",
+      "summary": "Federal Energy Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26627.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26627/application-alabama-power-co",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26627.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Energy Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26627"
+    },
+    {
+      "id": "fr-pi-2026-26628",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Safety Standard for Bicycle Helmets",
+      "summary": "Consumer Product Safety Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26628.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26628/agency-information-collection-activities-proposals-submissions-and-approvals-safety-standard-for",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26628.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26628"
+    },
+    {
+      "id": "fr-pi-2026-26629",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Lease for Sale: Falkirk Mining Co., Falkirk Mine Lease-by-Application NDMT 106782389, McLean County, ND",
+      "summary": "Land Management Bureau",
+      "url": "https://public-inspection.federalregister.gov/2026-26629.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26629/lease-for-sale-falkirk-mining-co-falkirk-mine-lease-by-application-ndmt-106782389-mclean-county-nd",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26629.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Land Management Bureau"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26629"
+    },
+    {
+      "id": "fr-pi-2026-26630",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Standard for All-Terrain Vehicles",
+      "summary": "Consumer Product Safety Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26630.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26630/agency-information-collection-activities-proposals-submissions-and-approvals-standard-for",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26630.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26630"
+    },
+    {
+      "id": "fr-pi-2026-26631",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Procedures for the Export of Noncomplying Products",
+      "summary": "Consumer Product Safety Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26631.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26631/agency-information-collection-activities-proposals-submissions-and-approvals-procedures-for-the",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26631.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26631"
+    },
+    {
+      "id": "fr-pi-2026-26632",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Safety Standard for Multi-Purpose Lighters",
+      "summary": "Consumer Product Safety Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26632.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26632/agency-information-collection-activities-proposals-submissions-and-approvals-safety-standard-for",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26632.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26632"
+    },
+    {
+      "id": "fr-pi-2026-26633",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Registrant Record of Controlled Substances Destroyed",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26633.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26633/agency-information-collection-activities-proposals-submissions-and-approvals-registrant-record-of",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26633.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26633"
+    },
+    {
+      "id": "fr-pi-2026-26634",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Controlled Substances Import/Export Declaration",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26634.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26634/agency-information-collection-activities-proposals-submissions-and-approvals-controlled-substances",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26634.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26634"
+    },
+    {
+      "id": "fr-pi-2026-26635",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Permit to Import Controlled Substances for Domestic and/or Scientific Purposes pursuant to 21 U.S.C 952",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26635.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26635/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-permit",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26635.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26635"
+    },
+    {
+      "id": "fr-pi-2026-26637",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Regulated Transactions in Tableting/Encapsulating Machines",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26637.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26637/agency-information-collection-activities-proposals-submissions-and-approvals-regulated-transactions",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26637.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26637"
+    },
+    {
+      "id": "fr-pi-2026-26636",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Import/Export Declaration for List I and List II Chemicals",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26636.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26636/agency-information-collection-activities-proposals-submissions-and-approvals-importexport",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26636.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26636"
+    },
+    {
+      "id": "fr-pi-2026-26638",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Report of Theft or Loss of Controlled Substance; Report of Loss or Disappearance of Listed Chemicals",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26638.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26638/agency-information-collection-activities-proposals-submissions-and-approvals-report-of-theft-or-loss",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26638.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26638"
+    },
+    {
+      "id": "fr-pi-2026-26639",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Application for Permit to Export Controlled Substances, Application for Permit to Export Controlled Substances for Subsequent Reexport",
+      "summary": "Justice Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26639.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26639/agency-information-collection-activities-proposals-submissions-and-approvals-application-for-permit",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26639.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Justice Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26639"
+    },
+    {
+      "id": "fr-pi-2026-26640",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Safety Zone: Acushnet River, New Bedford, MA",
+      "summary": "Coast Guard",
+      "url": "https://public-inspection.federalregister.gov/2026-26640.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26640/safety-zone-acushnet-river-new-bedford-ma",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26640.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Coast Guard"
+      ],
+      "documentType": "Rule",
+      "documentNumber": "2026-26640"
+    },
+    {
+      "id": "fr-pi-2026-26641",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Safety Zone: Providence Fireworks, Providence, RI",
+      "summary": "Coast Guard",
+      "url": "https://public-inspection.federalregister.gov/2026-26641.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26641/safety-zone-providence-fireworks-providence-ri",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26641.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Coast Guard"
+      ],
+      "documentType": "Rule",
+      "documentNumber": "2026-26641"
+    },
+    {
+      "id": "fr-pi-2026-26642",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "New Postal Products",
+      "summary": "Postal Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26642.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26642/new-postal-products",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26642.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Postal Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26642"
+    },
+    {
+      "id": "fr-pi-2026-26643",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Change in Bank Control: Acquisitions of Shares of a Bank or Bank Holding Company",
+      "summary": "Federal Reserve System",
+      "url": "https://public-inspection.federalregister.gov/2026-26643.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26643/change-in-bank-control-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26643.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Reserve System"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26643"
+    },
+    {
+      "id": "fr-pi-2026-26644",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "summary": "Federal Reserve System",
+      "url": "https://public-inspection.federalregister.gov/2026-26644.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26644/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26644.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Reserve System"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26644"
+    },
+    {
+      "id": "fr-pi-2026-26645",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Application: Segall Bryant and Hamill Trust and Segall Bryant and Hamill, LLC",
+      "summary": "Securities and Exchange Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26645.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26645/application-segall-bryant-and-hamill-trust-and-segall-bryant-and-hamill-llc",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26645.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26645"
+    },
+    {
+      "id": "fr-pi-2026-26646",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Permits; Applications, Issuances, etc.: Endangered Species; File No. 50155",
+      "summary": "National Oceanic and Atmospheric Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26646.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26646/permits-applications-issuances-etc-endangered-species-file-no-50155",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26646.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26646"
+    },
+    {
+      "id": "fr-pi-2026-26647",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Application: Unified Series Trust and OneAscent Investment Solutions, LLC",
+      "summary": "Securities and Exchange Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26647.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26647/application-unified-series-trust-and-oneascent-investment-solutions-llc",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26647.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26647"
+    },
+    {
+      "id": "fr-pi-2026-26648",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Importation or Exportation of Liquified Natural Gas or Electric Energy; Applications, Authorizations, etc.: Rio Grande LNG, LLC",
+      "summary": "Energy Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26648.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26648/importation-or-exportation-of-liquified-natural-gas-or-electric-energy-applications-authorizations",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26648.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Energy Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26648"
+    },
+    {
+      "id": "fr-pi-2026-26649",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Change in Control: Cameron LNG, LLC; ECA Liquefaction, S. de R.L. de C.V.; Energia Costa Azul, S. de R.L. de C.V.; et al.",
+      "summary": "Energy Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26649.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26649/change-in-control-cameron-lng-llc-eca-liquefaction-s-de-rl-de-cv-energia-costa-azul-s-de-rl-de-cv-et",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26649.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Energy Department"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26649"
+    },
+    {
+      "id": "fr-pi-2026-26650",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Evaluation Surveys for NASA STEM Gateway",
+      "summary": "National Aeronautics and Space Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26650.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26650/agency-information-collection-activities-proposals-submissions-and-approvals-evaluation-surveys-for",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26650.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26650"
+    },
+    {
+      "id": "fr-pi-2026-26651",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Exemption Application: Qualification of Drivers; Implantable Cardioverter Defibrillator",
+      "summary": "Federal Motor Carrier Safety Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26651.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26651/exemption-application-qualification-of-drivers-implantable-cardioverter-defibrillator",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26651.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26651"
+    },
+    {
+      "id": "fr-pi-2026-26652",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Environmental Impact Statements; Availability, etc.: Proposed Pink Mountain Limestone Quarry Project, Moapa Valley, Clark County, NV",
+      "summary": "Land Management Bureau",
+      "url": "https://public-inspection.federalregister.gov/2026-26652.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26652/environmental-impact-statements-availability-etc-proposed-pink-mountain-limestone-quarry-project",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26652.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Land Management Bureau"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26652"
+    },
+    {
+      "id": "fr-pi-2026-26653",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Granting of Requests for Early Termination of the Waiting Period under the Premerger Notification Rules",
+      "summary": "Federal Trade Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26653.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26653/granting-of-requests-for-early-termination-of-the-waiting-period-under-the-premerger-notification",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26653.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26653"
+    },
+    {
+      "id": "fr-pi-2026-26654",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Requests for Nominations: National Volcano Early Warning System Advisory Committee",
+      "summary": "Geological Survey",
+      "url": "https://public-inspection.federalregister.gov/2026-26654.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26654/requests-for-nominations-national-volcano-early-warning-system-advisory-committee",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26654.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Geological Survey"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26654"
+    },
+    {
+      "id": "fr-pi-2026-26655",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: National Cooperative Geologic Mapping Program (EDMAP and STATEMAP)",
+      "summary": "Geological Survey",
+      "url": "https://public-inspection.federalregister.gov/2026-26655.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26655/agency-information-collection-activities-proposals-submissions-and-approvals-national-cooperative",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26655.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Geological Survey"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26655"
+    },
+    {
+      "id": "fr-pi-2026-26656",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings under the Equal Access to Justice Act",
+      "summary": "Commerce Department",
+      "url": "https://public-inspection.federalregister.gov/2026-26656.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26656.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Commerce Department"
+      ],
+      "documentType": "Rule",
+      "documentNumber": "2026-26656"
+    },
+    {
+      "id": "fr-pi-2026-26658",
+      "kind": "public_inspection",
+      "when": "2026-12-31",
+      "until": null,
+      "filedAt": "2026-12-30T08:45:00.000-05:00",
+      "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from France",
+      "summary": "International Trade Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26658.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26658/antidumping-or-countervailing-duty-investigations-orders-or-reviews-strontium-chromate-from-france",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26658.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "International Trade Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26658"
+    },
+    {
+      "id": "fr-pi-2026-26678",
+      "kind": "public_inspection",
+      "when": "2027-01-04",
+      "until": null,
+      "filedAt": "2026-12-30T11:15:00.000-05:00",
+      "title": "Meetings; Sunshine Act",
+      "summary": "Nuclear Regulatory Commission",
+      "url": "https://public-inspection.federalregister.gov/2026-26678.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26678/meetings-sunshine-act",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26678.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26678"
+    },
+    {
+      "id": "fr-pi-2026-26686",
+      "kind": "public_inspection",
+      "when": "2027-01-04",
+      "until": null,
+      "filedAt": "2026-12-30T11:15:00.000-05:00",
+      "title": "Hearings, Meetings, Proceedings, etc.: Operating Limitations at San Diego International Airport",
+      "summary": "Federal Aviation Administration",
+      "url": "https://public-inspection.federalregister.gov/2026-26686.pdf",
+      "htmlUrl": "https://www.federalregister.gov/public-inspection/2026-26686/hearings-meetings-proceedings-etc-operating-limitations-at-san-diego-international-airport",
+      "pdfUrl": "https://public-inspection.federalregister.gov/2026-26686.pdf",
+      "source": "Federal Register public inspection (PDF)",
+      "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Aviation Administration"
+      ],
+      "documentType": "Notice",
+      "documentNumber": "2026-26686"
+    },
+    {
       "id": "fr-pres-2026-25792",
       "kind": "presidential_doc",
       "when": "2026-12-17",
@@ -2105,22 +1892,6 @@
       "documentType": "Presidential Document"
     },
     {
-      "id": "fr-pres-2026-25588",
-      "kind": "presidential_doc",
-      "when": "2026-12-15",
-      "until": null,
-      "signedAt": null,
-      "title": "Protecting Americans From Foreign Extremism",
-      "summary": "Presidential Document",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25588.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25588.pdf",
-      "source": "Federal Register presidential documents (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/presidential-documents",
-      "urgency": "recent",
-      "documentType": "Presidential Document"
-    },
-    {
       "id": "fr-pres-2026-25681",
       "kind": "presidential_doc",
       "when": "2026-12-16",
@@ -2135,6 +1906,25 @@
       "sourceUrl": "https://www.federalregister.gov/presidential-documents",
       "urgency": "recent",
       "documentType": "Presidential Document"
+    },
+    {
+      "id": "fr-comment-2026-26492",
+      "kind": "comment_deadline",
+      "when": "2027-01-14",
+      "until": "2027-01-14",
+      "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+      "summary": "Federal Communications Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26492.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26492.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "documentNumber": "2026-26492",
+      "documentType": "Proposed Rule"
     },
     {
       "id": "fr-comment-2026-26227",
@@ -2659,25 +2449,6 @@
         "Postal Service"
       ],
       "documentNumber": "2026-25538",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-25485",
-      "kind": "comment_deadline",
-      "when": "2026-12-29",
-      "until": "2026-12-29",
-      "title": "Notification of Availability and Request for Comment: Revision to the Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards",
-      "summary": "Consumer Product Safety Commission",
-      "url": "http://www.regulations.gov/commenton/CPSC-2024-0034-0003",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/15/2026-25485/notification-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25485.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Consumer Product Safety Commission"
-      ],
-      "documentNumber": "2026-25485",
       "documentType": "Proposed Rule"
     },
     {
