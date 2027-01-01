@@ -80,16 +80,16 @@
     },
     "heat": {
       "kind": "events",
-      "enrichedAt": "2026-12-31T20:57:06.933Z",
-      "asOf": "2026-12-31T20:56:53.138Z",
-      "nodesWithHeat": 91,
-      "nodesWithDirectHeat": 49,
-      "rawEventCount": 208,
+      "enrichedAt": "2027-01-01T21:22:20.590Z",
+      "asOf": "2027-01-01T21:22:03.230Z",
+      "nodesWithHeat": 90,
+      "nodesWithDirectHeat": 48,
+      "rawEventCount": 205,
       "matched": {
-        "chamber": 17,
-        "presidential": 1,
+        "chamber": 19,
+        "presidential": 0,
         "publicInspection": 45,
-        "commentDeadlines": 136,
+        "commentDeadlines": 132,
         "sunshine": 0,
         "hearings": 0,
         "scotus": 1
@@ -100,7 +100,7 @@
       "sources": {
         "senateFloor": {
           "ok": true,
-          "count": 0,
+          "count": 2,
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
         },
         "houseClerk": {
@@ -120,37 +120,37 @@
         },
         "presidential": {
           "ok": true,
-          "count": 1,
-          "since": "2026-12-17",
+          "count": 0,
+          "since": "2026-12-18",
           "url": "https://www.federalregister.gov/presidential-documents"
         },
         "commentDeadlines": {
           "ok": true,
-          "count": 142,
-          "start": "2026-12-31",
-          "end": "2027-01-29",
+          "count": 138,
+          "start": "2027-01-01",
+          "end": "2027-01-30",
           "type": "PRORULE",
           "url": "https://www.federalregister.gov/"
         },
         "sunshine": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-31",
-          "end": "2027-01-29",
+          "start": "2027-01-01",
+          "end": "2027-01-30",
           "url": "https://www.federalregister.gov/"
         },
         "senateHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-31",
-          "end": "2027-01-29",
+          "start": "2027-01-01",
+          "end": "2027-01-30",
           "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
         },
         "houseHearings": {
           "ok": true,
           "count": 0,
-          "start": "2026-12-31",
-          "end": "2027-01-29",
+          "start": "2027-01-01",
+          "end": "2027-01-30",
           "congress": 119,
           "calendarIds": 0,
           "skipped404": [],
@@ -159,8 +159,8 @@
         "scotus": {
           "ok": true,
           "count": 1,
-          "start": "2026-12-31",
-          "end": "2027-01-29",
+          "start": "2027-01-01",
+          "end": "2027-01-30",
           "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
         }
       },
@@ -208,8 +208,8 @@
       "note": "Synthetic root. Crosswalk branches attach under Parent=[Branch]."
     },
     "heat": {
-      "asOf": "2026-12-31T20:56:53.138Z",
-      "count": 189,
+      "asOf": "2027-01-01T21:22:03.230Z",
+      "count": 186,
       "rolledUp": true,
       "events": [
         {
@@ -355,8 +355,8 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-31T20:56:53.138Z",
-          "count": 137,
+          "asOf": "2027-01-01T21:22:03.230Z",
+          "count": 130,
           "rolledUp": true,
           "events": [
             {
@@ -2236,28 +2236,7 @@
               "sam": null,
               "usgm": null
             },
-            "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 1,
-              "rolledUp": false,
-              "events": [
-                {
-                  "id": "fr-pres-2026-25792",
-                  "kind": "presidential_doc",
-                  "when": "2026-12-17",
-                  "until": null,
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-                  "summary": "Presidential Document",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25792.pdf",
-                  "source": "Federal Register presidential documents (PDF)",
-                  "sourceUrl": "https://www.federalregister.gov/presidential-documents",
-                  "urgency": "recent",
-                  "bill": null
-                }
-              ]
-            },
+            "heat": null,
             "children": [
               {
                 "id": "gsa-42",
@@ -3180,8 +3159,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 3,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 2,
               "rolledUp": true,
               "events": [
                 {
@@ -3209,21 +3188,6 @@
                   "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
                   "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
                   "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24771",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-31",
-                  "until": "2026-12-31",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Horse Protection",
-                  "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -3282,8 +3246,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
-                  "count": 3,
+                  "asOf": "2027-01-01T21:22:03.230Z",
+                  "count": 2,
                   "rolledUp": true,
                   "events": [
                     {
@@ -3311,21 +3275,6 @@
                       "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
                       "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
                       "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24771",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-31",
-                      "until": "2026-12-31",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Horse Protection",
-                      "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
                       "source": "Federal Register proposed rule (comments close)",
                       "sourceUrl": "https://www.federalregister.gov/",
                       "urgency": "upcoming",
@@ -3358,8 +3307,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
-                      "count": 3,
+                      "asOf": "2027-01-01T21:22:03.230Z",
+                      "count": 2,
                       "rolledUp": true,
                       "events": [
                         {
@@ -3387,21 +3336,6 @@
                           "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
                           "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
                           "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24771",
-                          "kind": "comment_deadline",
-                          "when": "2026-12-31",
-                          "until": "2026-12-31",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Horse Protection",
-                          "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
                           "source": "Federal Register proposed rule (comments close)",
                           "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
@@ -4655,8 +4589,8 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
-                          "count": 3,
+                          "asOf": "2027-01-01T21:22:03.230Z",
+                          "count": 2,
                           "rolledUp": true,
                           "events": [
                             {
@@ -4684,21 +4618,6 @@
                               "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
                               "summary": "Agriculture Department, Agricultural Marketing Service (from lower in the map)",
                               "url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-24771",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Horse Protection",
-                              "summary": "Agriculture Department, Animal and Plant Health Inspection Service (from lower in the map)",
-                              "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
                               "source": "Federal Register proposed rule (comments close)",
                               "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
@@ -4731,7 +4650,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -4845,28 +4764,7 @@
                               "sam": null,
                               "usgm": null
                             },
-                            "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
-                              "count": 1,
-                              "rolledUp": false,
-                              "events": [
-                                {
-                                  "id": "fr-comment-2026-24771",
-                                  "kind": "comment_deadline",
-                                  "when": "2026-12-31",
-                                  "until": "2026-12-31",
-                                  "filedAt": null,
-                                  "signedAt": null,
-                                  "title": "Horse Protection",
-                                  "summary": "Agriculture Department, Animal and Plant Health Inspection Service",
-                                  "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
-                                  "source": "Federal Register proposed rule (comments close)",
-                                  "sourceUrl": "https://www.federalregister.gov/",
-                                  "urgency": "upcoming",
-                                  "bill": null
-                                }
-                              ]
-                            },
+                            "heat": null,
                             "children": [],
                             "spending": {
                               "obligatedAmount": 796102437.2,
@@ -5902,8 +5800,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 10,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 9,
               "rolledUp": true,
               "events": [
                 {
@@ -6023,8 +5921,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
-                  "count": 10,
+                  "asOf": "2027-01-01T21:22:03.230Z",
+                  "count": 9,
                   "rolledUp": true,
                   "events": [
                     {
@@ -6144,8 +6042,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
-                      "count": 10,
+                      "asOf": "2027-01-01T21:22:03.230Z",
+                      "count": 9,
                       "rolledUp": true,
                       "events": [
                         {
@@ -6265,8 +6163,8 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
-                          "count": 10,
+                          "asOf": "2027-01-01T21:22:03.230Z",
+                          "count": 9,
                           "rolledUp": true,
                           "events": [
                             {
@@ -7456,7 +7354,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 3,
                               "rolledUp": true,
                               "events": [
@@ -7592,7 +7490,7 @@
                                   }
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-31T20:56:53.138Z",
+                                  "asOf": "2027-01-01T21:22:03.230Z",
                                   "count": 3,
                                   "rolledUp": false,
                                   "events": [
@@ -7881,8 +7779,8 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
-                              "count": 7,
+                              "asOf": "2027-01-01T21:22:03.230Z",
+                              "count": 6,
                               "rolledUp": true,
                               "events": [
                                 {
@@ -7972,8 +7870,8 @@
                                   "usgm": null
                                 },
                                 "heat": {
-                                  "asOf": "2026-12-31T20:56:53.138Z",
-                                  "count": 7,
+                                  "asOf": "2027-01-01T21:22:03.230Z",
+                                  "count": 6,
                                   "rolledUp": true,
                                   "events": [
                                     {
@@ -8165,8 +8063,8 @@
                                       }
                                     },
                                     "heat": {
-                                      "asOf": "2026-12-31T20:56:53.138Z",
-                                      "count": 7,
+                                      "asOf": "2027-01-01T21:22:03.230Z",
+                                      "count": 6,
                                       "rolledUp": false,
                                       "events": [
                                         {
@@ -8254,21 +8152,6 @@
                                           "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
                                           "summary": "Commerce Department, National Oceanic and Atmospheric Administration",
                                           "url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001",
-                                          "source": "Federal Register proposed rule (comments close)",
-                                          "sourceUrl": "https://www.federalregister.gov/",
-                                          "urgency": "upcoming",
-                                          "bill": null
-                                        },
-                                        {
-                                          "id": "fr-comment-2026-24348",
-                                          "kind": "comment_deadline",
-                                          "when": "2026-12-31",
-                                          "until": "2026-12-31",
-                                          "filedAt": null,
-                                          "signedAt": null,
-                                          "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-                                          "summary": "Commerce Department, National Oceanic and Atmospheric Administration",
-                                          "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
                                           "source": "Federal Register proposed rule (comments close)",
                                           "sourceUrl": "https://www.federalregister.gov/",
                                           "urgency": "upcoming",
@@ -22463,7 +22346,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -22569,7 +22452,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 5,
                   "rolledUp": true,
                   "events": [
@@ -22675,7 +22558,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 1,
                       "rolledUp": true,
                       "events": [
@@ -23639,7 +23522,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -23685,7 +23568,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -25283,7 +25166,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 4,
                       "rolledUp": false,
                       "events": [
@@ -25600,7 +25483,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 10,
               "rolledUp": false,
               "events": [
@@ -25647,7 +25530,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 9,
                   "rolledUp": true,
                   "events": [
@@ -25793,7 +25676,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 1,
                       "rolledUp": false,
                       "events": [
@@ -26129,7 +26012,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 3,
                       "rolledUp": false,
                       "events": [
@@ -27534,7 +27417,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 5,
                       "rolledUp": false,
                       "events": [
@@ -27866,8 +27749,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 5,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 3,
               "rolledUp": true,
               "events": [
                 {
@@ -27914,36 +27797,6 @@
                   "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                   "urgency": "upcoming",
                   "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-25564",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-31",
-                  "until": "2026-12-31",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-                  "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
-                },
-                {
-                  "id": "fr-comment-2026-24354",
-                  "kind": "comment_deadline",
-                  "when": "2026-12-31",
-                  "until": "2026-12-31",
-                  "filedAt": null,
-                  "signedAt": null,
-                  "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-                  "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                  "url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-                  "source": "Federal Register proposed rule (comments close)",
-                  "sourceUrl": "https://www.federalregister.gov/",
-                  "urgency": "upcoming",
-                  "bill": null
                 }
               ]
             },
@@ -27972,8 +27825,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
-                  "count": 5,
+                  "asOf": "2027-01-01T21:22:03.230Z",
+                  "count": 3,
                   "rolledUp": true,
                   "events": [
                     {
@@ -28020,36 +27873,6 @@
                       "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
                       "urgency": "upcoming",
                       "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-25564",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-31",
-                      "until": "2026-12-31",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-                      "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
-                    },
-                    {
-                      "id": "fr-comment-2026-24354",
-                      "kind": "comment_deadline",
-                      "when": "2026-12-31",
-                      "until": "2026-12-31",
-                      "filedAt": null,
-                      "signedAt": null,
-                      "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-                      "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                      "url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-                      "source": "Federal Register proposed rule (comments close)",
-                      "sourceUrl": "https://www.federalregister.gov/",
-                      "urgency": "upcoming",
-                      "bill": null
                     }
                   ]
                 },
@@ -28078,8 +27901,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
-                      "count": 5,
+                      "asOf": "2027-01-01T21:22:03.230Z",
+                      "count": 3,
                       "rolledUp": true,
                       "events": [
                         {
@@ -28124,36 +27947,6 @@
                           "url": "https://public-inspection.federalregister.gov/2026-26697.pdf",
                           "source": "Federal Register public inspection (PDF)",
                           "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-25564",
-                          "kind": "comment_deadline",
-                          "when": "2026-12-31",
-                          "until": "2026-12-31",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-                          "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
-                          "urgency": "upcoming",
-                          "bill": null
-                        },
-                        {
-                          "id": "fr-comment-2026-24354",
-                          "kind": "comment_deadline",
-                          "when": "2026-12-31",
-                          "until": "2026-12-31",
-                          "filedAt": null,
-                          "signedAt": null,
-                          "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-                          "summary": "Homeland Security Department, Coast Guard (from lower in the map)",
-                          "url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-                          "source": "Federal Register proposed rule (comments close)",
-                          "sourceUrl": "https://www.federalregister.gov/",
                           "urgency": "upcoming",
                           "bill": null
                         }
@@ -29539,7 +29332,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -29612,8 +29405,8 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
-                          "count": 3,
+                          "asOf": "2027-01-01T21:22:03.230Z",
+                          "count": 1,
                           "rolledUp": false,
                           "events": [
                             {
@@ -29628,36 +29421,6 @@
                               "url": "https://public-inspection.federalregister.gov/2026-26697.pdf",
                               "source": "Federal Register public inspection (PDF)",
                               "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-25564",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-                              "summary": "Homeland Security Department, Coast Guard",
-                              "url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-24354",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-                              "summary": "Homeland Security Department, Coast Guard",
-                              "url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
                               "bill": null
                             }
@@ -29715,7 +29478,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -34015,7 +33778,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 6,
               "rolledUp": true,
               "events": [
@@ -34136,7 +33899,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 6,
                   "rolledUp": true,
                   "events": [
@@ -34257,7 +34020,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 6,
                       "rolledUp": true,
                       "events": [
@@ -34650,7 +34413,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -34790,7 +34553,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -34973,7 +34736,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -36170,7 +35933,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -38505,7 +38268,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 13,
               "rolledUp": true,
               "events": [
@@ -38626,7 +38389,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 13,
                   "rolledUp": true,
                   "events": [
@@ -38747,7 +38510,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 13,
                       "rolledUp": true,
                       "events": [
@@ -38868,7 +38631,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 11,
                           "rolledUp": true,
                           "events": [
@@ -39123,7 +38886,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 11,
                               "rolledUp": false,
                               "events": [
@@ -39691,7 +39454,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -39759,7 +39522,7 @@
                               }
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -40065,7 +39828,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": true,
                           "events": [
@@ -40196,7 +39959,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 1,
                               "rolledUp": false,
                               "events": [
@@ -41041,7 +40804,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 5,
               "rolledUp": true,
               "events": [
@@ -41147,7 +40910,7 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 5,
                   "rolledUp": true,
                   "events": [
@@ -41305,7 +41068,7 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 5,
                       "rolledUp": true,
                       "events": [
@@ -41753,7 +41516,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -42260,7 +42023,7 @@
                           "usgm": null
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 2,
                           "rolledUp": true,
                           "events": [
@@ -42373,7 +42136,7 @@
                               "usgm": null
                             },
                             "heat": {
-                              "asOf": "2026-12-31T20:56:53.138Z",
+                              "asOf": "2027-01-01T21:22:03.230Z",
                               "count": 2,
                               "rolledUp": false,
                               "events": [
@@ -42804,7 +42567,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -43223,8 +42986,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 60,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 57,
               "rolledUp": true,
               "events": [
                 {
@@ -43344,8 +43107,8 @@
                   "usgm": null
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
-                  "count": 60,
+                  "asOf": "2027-01-01T21:22:03.230Z",
+                  "count": 57,
                   "rolledUp": true,
                   "events": [
                     {
@@ -43465,8 +43228,8 @@
                       "usgm": null
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
-                      "count": 58,
+                      "asOf": "2027-01-01T21:22:03.230Z",
+                      "count": 55,
                       "rolledUp": true,
                       "events": [
                         {
@@ -43856,7 +43619,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -43938,7 +43701,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -44036,7 +43799,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 9,
                           "rolledUp": false,
                           "events": [
@@ -44341,7 +44104,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 3,
                           "rolledUp": false,
                           "events": [
@@ -44666,7 +44429,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 2,
                           "rolledUp": false,
                           "events": [
@@ -44863,8 +44626,8 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
-                          "count": 41,
+                          "asOf": "2027-01-01T21:22:03.230Z",
+                          "count": 38,
                           "rolledUp": false,
                           "events": [
                             {
@@ -45436,51 +45199,6 @@
                               "sourceUrl": "https://www.federalregister.gov/",
                               "urgency": "upcoming",
                               "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-23229",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; Dassault Aviation Airplanes",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-13815-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-23213",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-13816-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
-                            },
-                            {
-                              "id": "fr-comment-2026-23212",
-                              "kind": "comment_deadline",
-                              "when": "2026-12-31",
-                              "until": "2026-12-31",
-                              "filedAt": null,
-                              "signedAt": null,
-                              "title": "Airworthiness Directives; Airbus Helicopters",
-                              "summary": "Transportation Department, Federal Aviation Administration",
-                              "url": "http://www.regulations.gov/commenton/FAA-2026-13814-0001",
-                              "source": "Federal Register proposed rule (comments close)",
-                              "sourceUrl": "https://www.federalregister.gov/",
-                              "urgency": "upcoming",
-                              "bill": null
                             }
                           ]
                         },
@@ -45642,7 +45360,7 @@
                           }
                         },
                         "heat": {
-                          "asOf": "2026-12-31T20:56:53.138Z",
+                          "asOf": "2027-01-01T21:22:03.230Z",
                           "count": 1,
                           "rolledUp": false,
                           "events": [
@@ -45859,7 +45577,7 @@
                       }
                     },
                     "heat": {
-                      "asOf": "2026-12-31T20:56:53.138Z",
+                      "asOf": "2027-01-01T21:22:03.230Z",
                       "count": 2,
                       "rolledUp": false,
                       "events": [
@@ -48000,8 +47718,8 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 15,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 16,
               "rolledUp": false,
               "events": [
                 {
@@ -48089,6 +47807,21 @@
                   "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
                   "summary": "Environmental Protection Agency",
                   "url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-10726-0001",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-26674",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-19",
+                  "until": "2027-01-19",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Air Plan Approval; Missouri; Redesignation of the Missouri Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards; Extension of Comment Period",
+                  "summary": "Environmental Protection Agency",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26674.pdf",
                   "source": "Federal Register proposed rule (comments close)",
                   "sourceUrl": "https://www.federalregister.gov/",
                   "urgency": "upcoming",
@@ -50057,7 +49790,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -51252,7 +50985,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -52015,7 +51748,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-31T20:56:53.138Z",
+          "asOf": "2027-01-01T21:22:03.230Z",
           "count": 1,
           "rolledUp": true,
           "events": [
@@ -52624,7 +52357,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -53726,8 +53459,8 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-31T20:56:53.138Z",
-          "count": 13,
+          "asOf": "2027-01-01T21:22:03.230Z",
+          "count": 15,
           "rolledUp": true,
           "events": [
             {
@@ -53742,6 +53475,21 @@
               "url": "https://public-inspection.federalregister.gov/2026-26687.pdf",
               "source": "Federal Register public inspection (PDF)",
               "sourceUrl": "https://www.federalregister.gov/public-inspection/current",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "senate-next-2027-01-03T11:45:00-05:00",
+              "kind": "floor_session",
+              "when": "2027-01-03T11:45:00-05:00",
+              "until": null,
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Senate next convenes",
+              "summary": "Activity lower in this branch",
+              "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+              "source": "Senate.gov floor schedule XML",
+              "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
               "urgency": "upcoming",
               "bill": null
             },
@@ -54384,10 +54132,25 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 12,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 14,
               "rolledUp": true,
               "events": [
+                {
+                  "id": "senate-next-2027-01-03T11:45:00-05:00",
+                  "kind": "floor_session",
+                  "when": "2027-01-03T11:45:00-05:00",
+                  "until": null,
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Senate next convenes",
+                  "summary": "Activity lower in this branch",
+                  "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                  "source": "Senate.gov floor schedule XML",
+                  "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "house-next-2027-01-03T16:00:00.000Z",
                   "kind": "floor_session",
@@ -54447,6 +54210,21 @@
                   "sourceUrl": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
                   "urgency": "upcoming",
                   "bill": "S. 3467"
+                },
+                {
+                  "id": "senate-floor-2026-12-31T12:00:00-05:00",
+                  "kind": "floor_session",
+                  "when": "2026-12-31T12:00:00-05:00",
+                  "until": "2026-12-31T12:00:45-05:00",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Senate floor (recent)",
+                  "summary": "Has adjourned (from lower in the map)",
+                  "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                  "source": "Senate.gov floor schedule XML",
+                  "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                  "urgency": "recent",
+                  "bill": null
                 }
               ]
             },
@@ -54585,7 +54363,7 @@
                   }
                 },
                 "heat": {
-                  "asOf": "2026-12-31T20:56:53.138Z",
+                  "asOf": "2027-01-01T21:22:03.230Z",
                   "count": 12,
                   "rolledUp": false,
                   "events": [
@@ -54900,7 +54678,43 @@
                     "govinfoUrl": "https://www.govinfo.gov/app/collection/govman"
                   }
                 },
-                "heat": null,
+                "heat": {
+                  "asOf": "2027-01-01T21:22:03.230Z",
+                  "count": 2,
+                  "rolledUp": false,
+                  "events": [
+                    {
+                      "id": "senate-next-2027-01-03T11:45:00-05:00",
+                      "kind": "floor_session",
+                      "when": "2027-01-03T11:45:00-05:00",
+                      "until": null,
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Senate next convenes",
+                      "summary": "",
+                      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                      "source": "Senate.gov floor schedule XML",
+                      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                      "urgency": "upcoming",
+                      "bill": null
+                    },
+                    {
+                      "id": "senate-floor-2026-12-31T12:00:00-05:00",
+                      "kind": "floor_session",
+                      "when": "2026-12-31T12:00:00-05:00",
+                      "until": "2026-12-31T12:00:45-05:00",
+                      "filedAt": null,
+                      "signedAt": null,
+                      "title": "Senate floor (recent)",
+                      "summary": "Has adjourned",
+                      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+                      "source": "Senate.gov floor schedule XML",
+                      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+                      "urgency": "recent",
+                      "bill": null
+                    }
+                  ]
+                },
                 "children": []
               }
             ],
@@ -55323,7 +55137,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -55861,10 +55675,40 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-31T20:56:53.138Z",
-          "count": 34,
+          "asOf": "2027-01-01T21:22:03.230Z",
+          "count": 36,
           "rolledUp": true,
           "events": [
+            {
+              "id": "fr-comment-2026-26475",
+              "kind": "comment_deadline",
+              "when": "2027-01-28",
+              "until": "2027-01-28",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+              "summary": "Federal Communications Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26475.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
+            {
+              "id": "fr-comment-2026-26474",
+              "kind": "comment_deadline",
+              "when": "2027-01-28",
+              "until": "2027-01-28",
+              "filedAt": null,
+              "signedAt": null,
+              "title": "Numbering Policies for Modern Communications",
+              "summary": "Federal Communications Commission (from lower in the map)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26474.pdf",
+              "source": "Federal Register proposed rule (comments close)",
+              "sourceUrl": "https://www.federalregister.gov/",
+              "urgency": "upcoming",
+              "bill": null
+            },
             {
               "id": "fr-comment-2026-25740",
               "kind": "comment_deadline",
@@ -55911,21 +55755,6 @@
               "bill": null
             },
             {
-              "id": "fr-comment-2026-25976",
-              "kind": "comment_deadline",
-              "when": "2027-01-20",
-              "until": "2027-01-20",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
-              "summary": "Federal Communications Commission (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25976.pdf",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
               "id": "fr-comment-2026-25981",
               "kind": "comment_deadline",
               "when": "2027-01-19",
@@ -55935,21 +55764,6 @@
               "title": "Federal Sector Labor Arbitration; Correction and Extension of Comment Period",
               "summary": "Federal Mediation and Conciliation Service (from lower in the map)",
               "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25981.pdf",
-              "source": "Federal Register proposed rule (comments close)",
-              "sourceUrl": "https://www.federalregister.gov/",
-              "urgency": "upcoming",
-              "bill": null
-            },
-            {
-              "id": "fr-comment-2026-23555",
-              "kind": "comment_deadline",
-              "when": "2027-01-19",
-              "until": "2027-01-19",
-              "filedAt": null,
-              "signedAt": null,
-              "title": "Executive Compensation Disclosure Reform",
-              "summary": "Securities and Exchange Commission (from lower in the map)",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23555.pdf",
               "source": "Federal Register proposed rule (comments close)",
               "sourceUrl": "https://www.federalregister.gov/",
               "urgency": "upcoming",
@@ -57205,10 +57019,40 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
-              "count": 9,
+              "asOf": "2027-01-01T21:22:03.230Z",
+              "count": 11,
               "rolledUp": false,
               "events": [
+                {
+                  "id": "fr-comment-2026-26475",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-28",
+                  "until": "2027-01-28",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+                  "summary": "Federal Communications Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26475.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
+                {
+                  "id": "fr-comment-2026-26474",
+                  "kind": "comment_deadline",
+                  "when": "2027-01-28",
+                  "until": "2027-01-28",
+                  "filedAt": null,
+                  "signedAt": null,
+                  "title": "Numbering Policies for Modern Communications",
+                  "summary": "Federal Communications Commission",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26474.pdf",
+                  "source": "Federal Register proposed rule (comments close)",
+                  "sourceUrl": "https://www.federalregister.gov/",
+                  "urgency": "upcoming",
+                  "bill": null
+                },
                 {
                   "id": "fr-comment-2026-25740",
                   "kind": "comment_deadline",
@@ -58241,7 +58085,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -58584,7 +58428,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -58990,7 +58834,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 5,
               "rolledUp": false,
               "events": [
@@ -60041,7 +59885,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -64268,7 +64112,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 6,
               "rolledUp": false,
               "events": [
@@ -64593,7 +64437,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 1,
               "rolledUp": false,
               "events": [
@@ -65494,7 +65338,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -65976,7 +65820,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 7,
               "rolledUp": false,
               "events": [
@@ -66780,7 +66624,7 @@
           "usgm": null
         },
         "heat": {
-          "asOf": "2026-12-31T20:56:53.138Z",
+          "asOf": "2027-01-01T21:22:03.230Z",
           "count": 4,
           "rolledUp": true,
           "events": [
@@ -67702,7 +67546,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [
@@ -70422,7 +70266,7 @@
               }
             },
             "heat": {
-              "asOf": "2026-12-31T20:56:53.138Z",
+              "asOf": "2027-01-01T21:22:03.230Z",
               "count": 2,
               "rolledUp": false,
               "events": [

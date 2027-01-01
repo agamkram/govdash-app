@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-31T20:56:53.138Z",
+  "fetchedAt": "2027-01-01T21:22:03.230Z",
   "sources": {
     "senateFloor": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "url": "https://www.senate.gov/legislative/schedule/floor_schedule.xml"
     },
     "houseClerk": {
@@ -23,37 +23,37 @@
     },
     "presidential": {
       "ok": true,
-      "count": 1,
-      "since": "2026-12-17",
+      "count": 0,
+      "since": "2026-12-18",
       "url": "https://www.federalregister.gov/presidential-documents"
     },
     "commentDeadlines": {
       "ok": true,
-      "count": 142,
-      "start": "2026-12-31",
-      "end": "2027-01-29",
+      "count": 138,
+      "start": "2027-01-01",
+      "end": "2027-01-30",
       "type": "PRORULE",
       "url": "https://www.federalregister.gov/"
     },
     "sunshine": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-31",
-      "end": "2027-01-29",
+      "start": "2027-01-01",
+      "end": "2027-01-30",
       "url": "https://www.federalregister.gov/"
     },
     "senateHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-31",
-      "end": "2027-01-29",
+      "start": "2027-01-01",
+      "end": "2027-01-30",
       "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
     },
     "houseHearings": {
       "ok": true,
       "count": 0,
-      "start": "2026-12-31",
-      "end": "2027-01-29",
+      "start": "2027-01-01",
+      "end": "2027-01-30",
       "congress": 119,
       "calendarIds": 0,
       "skipped404": [],
@@ -62,12 +62,38 @@
     "scotus": {
       "ok": true,
       "count": 1,
-      "start": "2026-12-31",
-      "end": "2027-01-29",
+      "start": "2027-01-01",
+      "end": "2027-01-30",
       "url": "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx"
     }
   },
   "events": [
+    {
+      "id": "senate-floor-2026-12-31T12:00:00-05:00",
+      "kind": "floor_session",
+      "chamber": "Senate",
+      "when": "2026-12-31T12:00:00-05:00",
+      "until": "2026-12-31T12:00:45-05:00",
+      "title": "Senate floor (recent)",
+      "summary": "Has adjourned",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "source": "Senate.gov floor schedule XML",
+      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+      "urgency": "recent"
+    },
+    {
+      "id": "senate-next-2027-01-03T11:45:00-05:00",
+      "kind": "floor_session",
+      "chamber": "Senate",
+      "when": "2027-01-03T11:45:00-05:00",
+      "until": null,
+      "title": "Senate next convenes",
+      "summary": "",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "source": "Senate.gov floor schedule XML",
+      "sourceUrl": "https://www.senate.gov/legislative/schedule/floor_schedule.xml",
+      "urgency": "upcoming"
+    },
     {
       "id": "house-next-2027-01-03T16:00:00.000Z",
       "kind": "floor_session",
@@ -1246,20 +1272,23 @@
       "documentNumber": "2026-26711"
     },
     {
-      "id": "fr-pres-2026-25792",
-      "kind": "presidential_doc",
-      "when": "2026-12-17",
-      "until": null,
-      "signedAt": null,
-      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-      "summary": "Presidential Document",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25792.pdf",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25792.pdf",
-      "source": "Federal Register presidential documents (PDF)",
-      "sourceUrl": "https://www.federalregister.gov/presidential-documents",
-      "urgency": "recent",
-      "documentType": "Presidential Document"
+      "id": "fr-comment-2026-26674",
+      "kind": "comment_deadline",
+      "when": "2027-01-19",
+      "until": "2027-01-19",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards; Extension of Comment Period",
+      "summary": "Environmental Protection Agency",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26674.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2027/01/04/2026-26674/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26674.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "documentNumber": "2026-26674",
+      "documentType": "Proposed Rule"
     },
     {
       "id": "fr-comment-2026-26492",
@@ -1278,6 +1307,44 @@
         "Federal Communications Commission"
       ],
       "documentNumber": "2026-26492",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26475",
+      "kind": "comment_deadline",
+      "when": "2027-01-28",
+      "until": "2027-01-28",
+      "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+      "summary": "Federal Communications Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26475.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26475.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "documentNumber": "2026-26475",
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-comment-2026-26474",
+      "kind": "comment_deadline",
+      "when": "2027-01-28",
+      "until": "2027-01-28",
+      "title": "Numbering Policies for Modern Communications",
+      "summary": "Federal Communications Commission",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26474.pdf",
+      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26474.pdf",
+      "source": "Federal Register proposed rule (comments close)",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "urgency": "upcoming",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "documentNumber": "2026-26474",
       "documentType": "Proposed Rule"
     },
     {
@@ -1727,26 +1794,6 @@
         "Environmental Protection Agency"
       ],
       "documentNumber": "2026-25625",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-25564",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-      "summary": "Homeland Security Department, Coast Guard",
-      "url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25564/safety-zone-red-bull-wings-cup-world-final-miami-beach-miami-fl",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25564.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Homeland Security Department",
-        "Coast Guard"
-      ],
-      "documentNumber": "2026-25564",
       "documentType": "Proposed Rule"
     },
     {
@@ -2338,26 +2385,6 @@
       "documentType": "Proposed Rule"
     },
     {
-      "id": "fr-comment-2026-24771",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Horse Protection",
-      "summary": "Agriculture Department, Animal and Plant Health Inspection Service",
-      "url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Agriculture Department",
-        "Animal and Plant Health Inspection Service"
-      ],
-      "documentNumber": "2026-24771",
-      "documentType": "Proposed Rule"
-    },
-    {
       "id": "fr-comment-2026-24753",
       "kind": "comment_deadline",
       "when": "2027-01-21",
@@ -2686,46 +2713,6 @@
         "Merit Systems Protection Board"
       ],
       "documentNumber": "2026-24397",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-24354",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-      "summary": "Homeland Security Department, Coast Guard",
-      "url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/01/2026-24354/safety-zone-charleston-captain-of-the-port-zone-charleston-sc",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24354.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Homeland Security Department",
-        "Coast Guard"
-      ],
-      "documentNumber": "2026-24354",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-24348",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-      "summary": "Commerce Department, National Oceanic and Atmospheric Administration",
-      "url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24348.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Commerce Department",
-        "National Oceanic and Atmospheric Administration"
-      ],
-      "documentNumber": "2026-24348",
       "documentType": "Proposed Rule"
     },
     {
@@ -3757,66 +3744,6 @@
         "Food and Drug Administration"
       ],
       "documentNumber": "2026-23351",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-23229",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Airworthiness Directives; Dassault Aviation Airplanes",
-      "summary": "Transportation Department, Federal Aviation Administration",
-      "url": "http://www.regulations.gov/commenton/FAA-2026-13815-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/16/2026-23229/airworthiness-directives-dassault-aviation-airplanes",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23229.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Transportation Department",
-        "Federal Aviation Administration"
-      ],
-      "documentNumber": "2026-23229",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-23213",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
-      "summary": "Transportation Department, Federal Aviation Administration",
-      "url": "http://www.regulations.gov/commenton/FAA-2026-13816-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/16/2026-23213/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23213.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Transportation Department",
-        "Federal Aviation Administration"
-      ],
-      "documentNumber": "2026-23213",
-      "documentType": "Proposed Rule"
-    },
-    {
-      "id": "fr-comment-2026-23212",
-      "kind": "comment_deadline",
-      "when": "2026-12-31",
-      "until": "2026-12-31",
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "summary": "Transportation Department, Federal Aviation Administration",
-      "url": "http://www.regulations.gov/commenton/FAA-2026-13814-0001",
-      "htmlUrl": "https://www.federalregister.gov/documents/2026/11/16/2026-23212/airworthiness-directives-airbus-helicopters",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23212.pdf",
-      "source": "Federal Register proposed rule (comments close)",
-      "sourceUrl": "https://www.federalregister.gov/",
-      "urgency": "upcoming",
-      "agencies": [
-        "Transportation Department",
-        "Federal Aviation Administration"
-      ],
-      "documentNumber": "2026-23212",
       "documentType": "Proposed Rule"
     },
     {
